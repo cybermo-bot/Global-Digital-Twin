@@ -1,0 +1,54 @@
+{
+  "name": "sentinel-one-health-twin",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Sentinel: a One Health digital twin of West Nile virus in the lower Medjerda valley and Tunis lagoon wetlands, running live in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run gen && vite build",
+    "gen": "node scripts/gen-credits.mjs && node scripts/gen-sources-md.mjs",
+    "demo": "node server/server.mjs",
+    "start": "npm run build && npm run demo",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "lint:emdash": "node scripts/check-emdash.mjs",
+    "check:sources": "node scripts/check-sources.mjs",
+    "check": "npm run lint:emdash && npm run check:sources && npm run typecheck && npm run test",
+    "calibrate": "tsx scripts/calibrate.ts",
+    "backtest": "tsx scripts/backtest.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@fontsource/ibm-plex-sans-arabic": "5.3.0",
+    "@preact/signals": "2.11.4",
+    "d3": "7.9.2",
+    "gsap": "3.15.1",
+    "postprocessing": "6.39.6",
+    "preact": "10.29.8",
+    "qrcode": "1.5.4",
+    "three": "0.187.0",
+    "troika-three-text": "0.53.1",
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@preact/preset-vite": "2.10.6",
+    "@types/d3": "7.4.3",
+    "@types/node": "22.20.5",
+    "@types/qrcode": "1.5.6",
+    "@types/three": "0.187.0",
+    "@types/ws": "8.18.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.1"
+  }
+}

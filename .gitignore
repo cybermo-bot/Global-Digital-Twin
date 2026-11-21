@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+test-results/
+playwright-report/
+data-pipeline/.venv/
+data-pipeline/cache/
+data-pipeline/__pycache__/
+assets/original/**
+!assets/original/README.md
+tools/gltf-transform/node_modules/
+video/out/
+video/frames/
+.vite/

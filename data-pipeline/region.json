@@ -1,0 +1,31 @@
+{
+  "id": "lower-medjerda-tunis-wetlands",
+  "name": "Lower Medjerda valley and Tunis lagoon wetlands",
+  "country": "Tunisia",
+  "bbox": [9.40, 36.55, 10.60, 37.35],
+  "bboxOrder": "west, south, east, north (decimal degrees, WGS84)",
+  "grid": {
+    "dLon": 0.0125,
+    "dLat": 0.01,
+    "nx": 96,
+    "ny": 80,
+    "origin": "north-west corner, row-major, row 0 = northernmost",
+    "approxCellKm": 1.11
+  },
+  "landmarks": [
+    { "name": "Lake Ichkeul", "lon": 9.67, "lat": 37.16 },
+    { "name": "Bizerte lagoon", "lon": 9.85, "lat": 37.20 },
+    { "name": "Ghar el Melh lagoon", "lon": 10.18, "lat": 37.13 },
+    { "name": "Sebkhet Ariana", "lon": 10.25, "lat": 36.93 },
+    { "name": "Lake of Tunis", "lon": 10.25, "lat": 36.80 },
+    { "name": "Sebkhet Sijoumi", "lon": 10.13, "lat": 36.76 },
+    { "name": "Medjerda river mouth", "lon": 10.20, "lat": 37.05 }
+  ],
+  "villageCandidates": [
+    { "name": "Kalaat el Andalous", "lon": 10.118, "lat": 37.064 },
+    { "name": "Utique", "lon": 10.058, "lat": 37.055 },
+    { "name": "Raoued", "lon": 10.185, "lat": 36.955 }
+  ],
+  "villageSizeKm": 3.0,
+  "years": { "first": 2005, "last": 2026 }
+}
