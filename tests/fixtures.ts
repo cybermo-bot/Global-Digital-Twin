@@ -21,6 +21,7 @@ export function testParams(): ModelParams {
     mosq: {
       eipStages: 3,
       sexRatio: 0.5,
+      stage: { eggFrac: 0.12, larvaFrac: 0.73, pupaFrac: 0.15, eggMortShare: 0.1, larvaMortShare: 0.75, pupaMortShare: 0.15 },
       K0: 2e5,
       birdFeedFraction: 0.7,
       dispersal: 0.05,

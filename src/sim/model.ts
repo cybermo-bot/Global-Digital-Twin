@@ -21,6 +21,11 @@ import type {
   World,
 } from './types';
 
+/** Culex larvae pass through four instars (standard mosquito biology). */
+const LARVAL_INSTARS = 4;
+/** Daily mortality of immatures when it is too cold to develop at all (ASSUMED floor, documented in model-spec). */
+const COLD_IMMATURE_MORTALITY = 0.05;
+
 const DEFAULT_OPTIONS: RunOptions = { storeCells: true, spinupDays: 365 };
 
 /** Precomputed inverse-distance weights from each land cell to its 4 nearest weather points. */
@@ -251,7 +256,9 @@ export function runSeason(
   }
 
   // ---------- state ----------
-  const M = new Float64Array(nL); // aquatic
+  const ME = new Float64Array(nL); // eggs
+  const ML = new Float64Array(nL * LARVAL_INSTARS); // larvae, four instars
+  const MP = new Float64Array(nL); // pupae
   const AS = new Float64Array(nL); // susceptible adult females
   const AE = new Int32Array(nL * k); // exposed stages
   const AI = new Int32Array(nL); // infectious
@@ -285,7 +292,7 @@ export function runSeason(
     const hum = world.humans[c] * (1 - P.human.initialSeroprevalence);
     for (let a = 0; a < nAge; a++) US[c * nAge + a] = hum * P.human.ageShares[a];
     const K = P.mosq.K0 * (Hperm[c] + Htemp[c] * P.env.rainHabitatGain * 0.5);
-    M[c] = 0.5 * K;
+    for (let s = 0; s < LARVAL_INSTARS; s++) ML[c * LARVAL_INSTARS + s] = (0.5 * K) / LARVAL_INSTARS;
     AS[c] = 0.05 * K;
   }
 
@@ -388,17 +395,49 @@ export function runSeason(
     const K = Math.max(1e-6, P.mosq.K0 * (Hperm[c] + P.env.rainHabitatGain * (R14c[c] / P.env.rainRef) * Htemp[c]));
     let Aall = AS[c] + AI[c];
     for (let s = 0; s < k; s++) Aall += AE[c * k + s];
-    // Aquatic stages.
-    const muAq = pEA > 1e-6 && MDR > 0 ? -Math.log(pEA) * MDR : 1.0;
-    const loss = MDR + muAq;
-    const surv = Math.exp(-loss);
-    const emergeFrac = loss > 0 ? (MDR / loss) * (1 - surv) : 0;
-    let m = M[c];
-    if (larviKill > 0) m *= 1 - larviKill;
-    const emerge = m * emergeFrac;
+    // Aquatic stages: eggs, four larval instars, pupae. Stage s takes a fraction f_s of the total
+    // immature development time 1/MDR(T) (the larval fraction is split evenly over the instars, an
+    // Erlang chain, so new larvae take realistic time to pupate) and a share w_s of the total
+    // immature mortality -ln(pEA(T)), so the product of stage survivals equals pEA(T).
+    // Density dependence is habitat limitation: eggs hatch only into free larval habitat,
+    // hatch * (1 - L/K), so total larvae stay below K. Each stage is integrated exactly over the
+    // day with its inflow held constant (linear ODEs), so nothing can overshoot.
+    const st = P.mosq.stage;
+    const Q = pEA > 1e-9 ? -Math.log(pEA) : 20;
+    const devOk = MDR > 1e-9;
+    const rE = devOk ? MDR / st.eggFrac : 0;
+    const rL = devOk ? (MDR / st.larvaFrac) * LARVAL_INSTARS : 0;
+    const rP = devOk ? MDR / st.pupaFrac : 0;
+    // With no development (too cold), immatures still die at a floor rate.
+    const muE = devOk ? st.eggMortShare * Q * rE : COLD_IMMATURE_MORTALITY;
+    const muL = devOk ? (st.larvaMortShare / LARVAL_INSTARS) * Q * rL : COLD_IMMATURE_MORTALITY;
+    const muP = devOk ? st.pupaMortShare * Q * rP : COLD_IMMATURE_MORTALITY;
     const eggs = P.mosq.sexRatio * EFD * al * Aall;
-    m = m * surv + eggs * Math.max(0, 1 - m / K);
-    M[c] = m;
+    const eggStep = stageStep(ME[c], eggs, rE + muE);
+    ME[c] = eggStep.x;
+    const hatch = rE * eggStep.avg;
+    const kill = larviKill > 0 ? 1 - larviKill : 1;
+    const o = c * LARVAL_INSTARS;
+    let Lrest = 0;
+    for (let s = 1; s < LARVAL_INSTARS; s++) {
+      ML[o + s] *= kill;
+      Lrest += ML[o + s];
+    }
+    ML[o] *= kill;
+    // First instar: dL1/dt = hatch (1 - (L1 + Lrest)/K) - lam L1, linear in L1.
+    const free = Math.max(0, 1 - Lrest / K);
+    let inflow = hatch * free;
+    let step = stageStep(ML[o], inflow, rL + muL + hatch / K);
+    ML[o] = step.x;
+    for (let s = 1; s < LARVAL_INSTARS; s++) {
+      inflow = rL * step.avg;
+      step = stageStep(ML[o + s], inflow, rL + muL);
+      ML[o + s] = step.x;
+    }
+    const pupate = rL * step.avg;
+    const pupStep = stageStep(MP[c], pupate, rP + muP);
+    MP[c] = pupStep.x;
+    const emerge = rP * pupStep.avg;
     // Adult survival: active fraction dies at 1/lf, diapausing fraction at the diapause mortality.
     const muActive = lf > 0.5 ? 1 / lf : 2.0;
     const muA = al * muActive + (1 - al) * P.mosq.diapause.mortality;
@@ -484,6 +523,7 @@ export function runSeason(
     let sumSuit = 0;
     let deadBirdsToday = 0;
     let sumA = 0;
+    let sumActive = 0;
     let sumAI = 0;
     let sumM = 0;
 
@@ -606,15 +646,15 @@ export function runSeason(
         if (newU > 0) {
           for (let a = 0; a < nAge; a++) ageProbs[a] = US[c * nAge + a] / NHtot;
           r.multinomial(newU, ageProbs, tmpAge);
-          humanCumInf[c] += newU;
-          totals.hInf += newU;
-          daily.humanInfections[d] += newU;
           const gov = world.governorate[c];
-          if (gov >= 0) govInf[gov] += newU;
           for (let a = 0; a < nAge; a++) {
             const n = Math.min(tmpAge[a], Math.floor(US[c * nAge + a]));
             if (n <= 0) continue;
             US[c * nAge + a] -= n;
+            humanCumInf[c] += n;
+            totals.hInf += n;
+            daily.humanInfections[d] += n;
+            if (gov >= 0) govInf[gov] += n;
             const pN = pNeuroAge[a];
             const neuro = r.binomial(n, pN);
             const fever = r.binomial(n - neuro, Math.min(1, P.human.pFever / Math.max(1e-9, 1 - pN)));
@@ -660,8 +700,10 @@ export function runSeason(
       let Aall = AS[c] + AI[c];
       for (let s = 0; s < k; s++) Aall += AE[c * k + s];
       sumA += Aall;
+      sumActive += Aall * alpha[c];
       sumAI += AI[c];
-      sumM += M[c];
+      sumM += ME[c] + MP[c];
+      for (let s = 0; s < LARVAL_INSTARS; s++) sumM += ML[c * LARVAL_INSTARS + s];
     }
 
     // Migrant birds can be infected by local mosquitoes.
@@ -706,6 +748,7 @@ export function runSeason(
     daily.activity[d] = sumAct / nL;
     daily.suitability[d] = sumSuit / nL;
     daily.mosqAdults[d] = sumA;
+    daily.mosqActive[d] = sumActive;
     daily.mosqInfectious[d] = sumAI;
     daily.mosqAquatic[d] = sumM;
     daily.mosqInfRate[d] = sumA > 0 ? (1000 * sumAI) / sumA : 0;
@@ -763,7 +806,7 @@ export function runSeason(
       peakWeekReported = w + 1;
     }
   }
-  const weeklyMosq = weekly(daily.mosqAdults);
+  const weeklyMosq = weekly(daily.mosqActive);
   let peakWeekMosquito = 1;
   for (let w = 0; w < weeklyMosq.length; w++) if (weeklyMosq[w] > weeklyMosq[peakWeekMosquito - 1]) peakWeekMosquito = w + 1;
   if (peakWeekReported !== null) events.push({ day: (peakWeekReported - 1) * 7, kind: 'peakReported' });
@@ -874,20 +917,23 @@ export function runSeason(
       for (let j = 0; j < 8; j++) if (world.neighbours[c * 8 + j] >= 0) nn++;
       if (nn === 0) continue;
       dI[c] -= movers;
-      for (let m = 0; m < movers; m++) {
-        let pick = Math.floor(r.next() * nn);
-        for (let j = 0; j < 8; j++) {
-          const nb = world.neighbours[c * 8 + j];
-          if (nb < 0) continue;
-          if (pick === 0) {
-            dI[nb] += 1;
-            break;
-          }
-          pick--;
-        }
-      }
+      splitMovers(r, c, movers, nn);
     }
     for (let c = 0; c < nL; c++) x[c] += dI[c];
+  }
+
+  /** Spread movers evenly at random over the land neighbours (sequential binomial multinomial). */
+  function splitMovers(r: KeyedRng, c: number, movers: number, nn: number) {
+    let left = movers;
+    let slots = nn;
+    for (let j = 0; j < 8 && left > 0; j++) {
+      const nb = world.neighbours[c * 8 + j];
+      if (nb < 0) continue;
+      const take = slots === 1 ? left : r.binomial(left, 1 / slots);
+      dI[nb] += take;
+      left -= take;
+      slots--;
+    }
   }
 
   function disperseStage(x: Int32Array, s: number, frac: number, d: number) {
@@ -903,21 +949,18 @@ export function runSeason(
       for (let j = 0; j < 8; j++) if (world.neighbours[c * 8 + j] >= 0) nn++;
       if (nn === 0) continue;
       dI[c] -= movers;
-      for (let m = 0; m < movers; m++) {
-        let pick = Math.floor(r.next() * nn);
-        for (let j = 0; j < 8; j++) {
-          const nb = world.neighbours[c * 8 + j];
-          if (nb < 0) continue;
-          if (pick === 0) {
-            dI[nb] += 1;
-            break;
-          }
-          pick--;
-        }
-      }
+      splitMovers(r, c, movers, nn);
     }
     for (let c = 0; c < nL; c++) x[c * k + s] += dI[c];
   }
+}
+
+/** Exact one-day solution of dx/dt = inflow - lambda x: end value and day-average. */
+function stageStep(x0: number, inflow: number, lambda: number): { x: number; avg: number } {
+  if (!(lambda > 0)) return { x: x0 + inflow, avg: x0 + inflow / 2 };
+  const xs = inflow / lambda;
+  const e = Math.exp(-lambda);
+  return { x: xs + (x0 - xs) * e, avg: xs + ((x0 - xs) * (1 - e)) / lambda };
 }
 
 function makeDaily(n: number): DailySeries {
@@ -927,6 +970,7 @@ function makeDaily(n: number): DailySeries {
     rain: f(),
     activity: f(),
     mosqAdults: f(),
+    mosqActive: f(),
     mosqInfectious: f(),
     mosqAquatic: f(),
     mosqInfRate: f(),

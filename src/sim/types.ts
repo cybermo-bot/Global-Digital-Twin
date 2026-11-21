@@ -85,6 +85,15 @@ export interface ModelParams {
   mosq: {
     eipStages: number;
     sexRatio: number;
+    /** Aquatic stage structure: share of development time and of immature mortality per stage. */
+    stage: {
+      eggFrac: number;
+      larvaFrac: number;
+      pupaFrac: number;
+      eggMortShare: number;
+      larvaMortShare: number;
+      pupaMortShare: number;
+    };
     K0: number;
     birdFeedFraction: number;
     dispersal: number;
@@ -216,6 +225,8 @@ export interface DailySeries {
   rain: Float32Array;
   activity: Float32Array;
   mosqAdults: Float32Array;
+  /** Host-seeking (non-diapausing) adult females. */
+  mosqActive: Float32Array;
   mosqInfectious: Float32Array;
   mosqAquatic: Float32Array;
   /** Infectious females per 1000 females. */

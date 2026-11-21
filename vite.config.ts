@@ -15,9 +15,9 @@ export default defineConfig({
     chunkSizeWarningLimit: 2500,
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        phone: resolve(__dirname, 'phone.html'),
-        landing: resolve(__dirname, 'landing/index.html'),
+        main: resolve(import.meta.dirname, 'index.html'),
+        phone: resolve(import.meta.dirname, 'phone.html'),
+        landing: resolve(import.meta.dirname, 'landing/index.html'),
       },
     },
   },
