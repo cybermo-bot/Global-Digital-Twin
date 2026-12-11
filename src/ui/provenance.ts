@@ -2,7 +2,7 @@
 
 import { runtime } from '../runtime';
 
-export type Status = 'CITED' | 'DATA' | 'ASSUMED' | 'CALIBRATED' | 'SYNTHETIC';
+export type Status = 'CITED' | 'DATA' | 'ASSUMED' | 'CALIBRATED' | 'DERIVED' | 'SYNTHETIC';
 
 export interface Provenance {
   key: string;

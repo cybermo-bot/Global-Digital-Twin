@@ -275,55 +275,40 @@ export function statesAt(
   out: Uint8Array,
   viraemia: number,
 ): Uint8Array {
-  const cells = result.cells;
-  const nL = result.nLand;
-  for (let i = 0; i < set.count; i++) {
-    const sp = set.species[i];
-    if (sp === Species.Mosquito) {
-      if (!cells) {
-        out[i] = AState.S;
-        continue;
-      }
-      const c = set.cell[i];
-      const dens = cells.mosqDensity[day * nL + c];
-      const peak = mosquitoPeak(result, c);
-      if (!(peak > 0) || set.rank2[i] > dens / peak) {
-        out[i] = AState.Hidden;
-        continue;
-      }
-      const prev = dens > 0 ? cells.mosqInfDensity[day * nL + c] / dens : 0;
-      out[i] = set.rank[i] < prev ? AState.I : AState.S;
-      continue;
-    }
-    if (set.baseClass[i] === 1) {
-      out[i] = AState.R;
-      continue;
-    }
-    if (set.baseClass[i] === 2) {
-      out[i] = AState.V;
-      continue;
-    }
-    const t = infDay[i];
-    if (t < 0 || day < t) {
-      out[i] = AState.S;
-      continue;
-    }
-    const since = day - t;
-    if (sp === Species.Human) {
-      const o = set.outcome[i];
-      const vir = viraemia;
-      if (since < set.latent[i]) out[i] = AState.E;
-      else if (o === HumanOutcome.Asymptomatic) out[i] = since < vir ? AState.I : AState.R;
-      else if (o === HumanOutcome.Fever) out[i] = since < set.latent[i] + set.duration[i] ? AState.Fever : AState.R;
-      else if (since < set.latent[i] + set.duration[i]) out[i] = AState.Neuro;
-      else out[i] = o === HumanOutcome.NeuroDied ? AState.Dead : AState.R;
-    } else {
-      if (since < set.latent[i]) out[i] = AState.E;
-      else if (since < set.latent[i] + set.duration[i]) out[i] = AState.I;
-      else out[i] = set.outcome[i] === (sp === Species.Horse ? 2 : 1) ? AState.Dead : AState.R;
-    }
-  }
+  for (let i = 0; i < set.count; i++) out[i] = agentState(set, infDay, result, day, i, viraemia);
   return out;
+}
+
+/** Display state (AState) of one agent on day d. */
+export function agentState(set: AgentSet, infDay: Int16Array, result: SimResult, day: number, i: number, viraemia: number): number {
+  const sp = set.species[i];
+  if (sp === Species.Mosquito) {
+    const cells = result.cells;
+    if (!cells) return AState.S;
+    const nL = result.nLand;
+    const c = set.cell[i];
+    const dens = cells.mosqDensity[day * nL + c];
+    const peak = mosquitoPeak(result, c);
+    if (!(peak > 0) || set.rank2[i] > dens / peak) return AState.Hidden;
+    const prev = dens > 0 ? cells.mosqInfDensity[day * nL + c] / dens : 0;
+    return set.rank[i] < prev ? AState.I : AState.S;
+  }
+  if (set.baseClass[i] === 1) return AState.R;
+  if (set.baseClass[i] === 2) return AState.V;
+  const t = infDay[i];
+  if (t < 0 || day < t) return AState.S;
+  const since = day - t;
+  if (sp === Species.Human) {
+    const o = set.outcome[i];
+    if (since < set.latent[i]) return AState.E;
+    if (o === HumanOutcome.Asymptomatic) return since < viraemia ? AState.I : AState.R;
+    if (o === HumanOutcome.Fever) return since < set.latent[i] + set.duration[i] ? AState.Fever : AState.R;
+    if (since < set.latent[i] + set.duration[i]) return AState.Neuro;
+    return o === HumanOutcome.NeuroDied ? AState.Dead : AState.R;
+  }
+  if (since < set.latent[i]) return AState.E;
+  if (since < set.latent[i] + set.duration[i]) return AState.I;
+  return set.outcome[i] === (sp === Species.Horse ? 2 : 1) ? AState.Dead : AState.R;
 }
 
 const peakCache = new WeakMap<SimResult, Float32Array>();
