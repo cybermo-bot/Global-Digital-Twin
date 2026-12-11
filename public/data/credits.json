@@ -1026,6 +1026,12 @@
  ],
  "software": [
   {
+   "name": "@anthropic-ai/sdk",
+   "version": "1.20.0",
+   "licence": "Apache-2.0",
+   "url": null
+  },
+  {
    "name": "@fontsource-variable/markazi-text",
    "version": "5.3.0",
    "licence": "OFL-1.1",

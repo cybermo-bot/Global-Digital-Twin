@@ -3,8 +3,8 @@
  "files": [
   {
    "path": "credits.json",
-   "bytes": 54660,
-   "sha256": "a67e5f0e307c4590746cfbf7a65de109c3434e013719a77a311f4cabd99444a3"
+   "bytes": 54768,
+   "sha256": "39c1905e3543b8724f71f51fd9b724ea19ab140993eb877cad120ce89275d19d"
   },
   {
    "path": "neuro/connectome.bin",
