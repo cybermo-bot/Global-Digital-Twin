@@ -1,918 +1,956 @@
 {
-  "generated": "2026-11-21",
-  "assets": [
-    {
-      "id": "anatomy.body",
-      "slot": "anatomy.body",
-      "title": "Body shell (skin) with skull, mandible, teeth, hyoid and vertebral column",
-      "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
-      "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
-      "downloadUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/Regions%20of%20human%20body100.fbx ; https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/SkeletalSystem100.fbx",
-      "version": "git commit 6c7f9016bd5899ac8edafd31b9900c151df42ed6, fetched 2026-11-21",
-      "licence": "CC-BY-SA-4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for Sentinel (selection, decimation, materials, skin regions welded into one surface); this derivative is shared under CC BY-SA 4.0.",
-      "originalPath": [
-        "assets/original/anatomy.zanatomy/Regions of human body100.fbx",
-        "assets/original/anatomy.zanatomy/SkeletalSystem100.fbx"
-      ],
-      "optimisedPath": "assets/optimised/anatomy.body/anatomy.body.glb",
-      "previewPath": "assets/previews/anatomy.body.png",
-      "builder": "assets/tools/build_anatomy.py (mode body) then assets/tools/optimise_glb.py",
-      "triangles": 300254,
-      "structures": 78,
-      "structureGroups": "skin (1), skull (23), teeth (28), vertebral_column (26)",
-      "textures": [],
-      "animations": [],
-      "tier": "REALISTIC",
-      "scientific": "Adult male reference body (BodyParts3D). Skin is a single welded surface for a translucent silhouette around the CNS; skull bones are separate nodes for a cranial cutaway.",
-      "usage": "Nodes: Body > Skin (one mesh 'Skin'), Skull (each cranial bone, Mandible, Hyoid bone), Teeth (each tooth), Vertebral column (each vertebra, sacrum, coccyx). extras {structure, group, side, source} on every mesh; groups skin, skull, teeth, vertebral_column. Same frame as anatomy.cns (metres, +Y up, feet at y=0, faces +Z, height about 1.75 m). Render Skin as a translucent or fresnel shell; the skin is anatomically complete (includes external genitalia), so keep it translucent or crop below the chest in public-facing views.",
-      "vetting": {
-        "licence": "CC BY-SA 4.0 (LICENSE in the Z-Anatomy repo, copied to assets/original/anatomy.zanatomy/LICENSE; License.txt credits BodyParts3D CC BY-SA 2.1 JP). ShareAlike: this derived GLB must stay under CC BY-SA 4.0 with attribution; it does not force a licence on the app code that loads it (the GLB is a separate work), but publish the GLB itself with the notice and offer it for reuse.",
-        "safety": "FBX fetched by raw.githubusercontent.com at a pinned commit; sha256 in assets/tools/provenance.json; opened only in Blender (no scripts in FBX). Nothing executed.",
-        "technical": "78 mesh nodes, 300254 triangles (skin 90k after decimation of about 300 welded regions; each skull bone up to 14k; vertebrae 3.5k each). Bone sub-region duplicates (.i), muscle attachment markers (.o/.e), sinus and ethmoid air-cell volumes, label pins removed. Untextured PBR, doubleSided. meshopt GLB.",
-        "scientific": "Atlas bones with correct sutures and dentition; vertebral column aligned with the spinal cord and dura in anatomy.cns. Skin has no hair (scalp hair removed).",
-        "visual": "Clean museum-cast look: sutures, orbits, nasal cavity and teeth read well; skin is a smooth neutral sculpt (no pores), right for a translucent shell. Add a bone micro-normal (env.textures) for close-ups."
-      },
-      "status": "adopted",
-      "sha256Original": {
-        "Regions of human body100.fbx": "9d8da01d4719f9a61ee6ccfcaef85f788c4c67e9bcd74f5725c6946ab8b44199",
-        "SkeletalSystem100.fbx": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea"
-      },
-      "bytesOptimised": 2260708
-    },
-    {
-      "id": "anatomy.cns",
-      "slot": "anatomy.cns",
-      "title": "Central nervous system cutaway set (brain, spinal cord, meninges, circle of Willis, dural sinuses)",
-      "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
-      "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
-      "downloadUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/NervousSystem100.fbx ; https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/CardioVascular41.fbx",
-      "version": "git commit 6c7f9016bd5899ac8edafd31b9900c151df42ed6, fetched 2026-11-21",
-      "licence": "CC-BY-SA-4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for Sentinel (selection, decimation, materials, derived meninges envelopes); this derivative is shared under CC BY-SA 4.0.",
-      "originalPath": [
-        "assets/original/anatomy.zanatomy/NervousSystem100.fbx",
-        "assets/original/anatomy.zanatomy/CardioVascular41.fbx"
-      ],
-      "sha256Original": {
-        "NervousSystem100.fbx": "3ea1aad64956cad27348a27b8fb50494b7cc307c6bc77bee0810ec2a67dff2b1",
-        "CardioVascular41.fbx": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680"
-      },
-      "optimisedPath": "assets/optimised/anatomy.cns/anatomy.cns.glb",
-      "previewPath": "assets/previews/anatomy.cns.png",
-      "builder": "assets/tools/build_anatomy.py (mode cns) then assets/tools/optimise_glb.py",
-      "triangles": 776784,
-      "structures": 361,
-      "structureGroups": "arteries (70), basal_nuclei (11), brainstem (48), cerebellum (31), cortex (126), cranial_nerves (2), diencephalon (17), dural_sinuses (18), hippocampus (2), meninges (8), spinal_cord (11), ventricles (7), white_matter (10)",
-      "textures": [],
-      "animations": [],
-      "tier": "REALISTIC",
-      "scientific": "Adult human CNS from the BodyParts3D/Z-Anatomy atlas (Terminologia Anatomica names). Use for the neuroinvasion story: virus crossing at the blood-brain barrier (arteries, choroid plexus), spread to thalamus, basal nuclei, brainstem, cerebellum and anterior horn of the spinal cord (WNV poliomyelitis-like flaccid paralysis). Two meninges shells over the convexity are DERIVED (ILLUSTRATIVE) because the atlas has no convexity dura or arachnoid.",
-      "usage": "One glTF node per structure, named with its anatomical name (suffix .l / .r for side). Each mesh node carries extras {structure, group, side, source}; groups: cortex:<lobe>, white_matter, basal_nuclei, diencephalon, hippocampus, ventricles, cerebellum, brainstem, spinal_cord, cranial_nerves, meninges, arteries, dural_sinuses. Parent empties: CNS > Cerebral cortex, Cerebral white matter, Basal nuclei, Diencephalon, Ventricles, Cerebellum, Brainstem, Spinal cord, Cranial nerves, Meninges, Arteries, Dural venous sinuses. Materials are untextured PBR (doubleSided) so clipping planes show inner faces; tint per group at runtime for highlighting. Same body frame as anatomy.body (metres, +Y up, feet at y=0, faces +Z): the brain sits at about y 1.53 to 1.72 m, so the two files overlay without transforms.",
-      "vetting": {
-        "licence": "CC BY-SA 4.0 (LICENSE in the Z-Anatomy repo, copied to assets/original/anatomy.zanatomy/LICENSE; License.txt credits BodyParts3D CC BY-SA 2.1 JP). ShareAlike: this derived GLB must stay under CC BY-SA 4.0 with attribution; it does not force a licence on the app code that loads it (the GLB is a separate work), but publish the GLB itself with the notice and offer it for reuse.",
-        "safety": "FBX fetched by raw.githubusercontent.com at a pinned commit; sha256 in assets/tools/provenance.json; opened only in Blender (no scripts in FBX). Nothing executed.",
-        "technical": "361 mesh nodes, 776784 triangles after per-structure decimation (cortex patches kept at source density; white matter 42k per hemisphere; cerebellum lobules 3.6k each; arteries 5k each). Label pins and helper meshes (.j, .t) removed; eye vessels, meningeal arteries and venous plexuses excluded. meshopt-compressed GLB (needs MeshoptDecoder). Mirrored instances baked with flipped normals. Heavy for mobile: hide groups not in view, or load the lateral half only.",
-        "scientific": "Atlas geometry (BodyParts3D, from a single adult male reference). Cortex is split into gyri and sulci patches by lobe, so lobe highlighting is direct. Circle of Willis complete (ACoA, PCoA, ICA, ACA, MCA M1-M3, PCA, basilar, vertebral, SCA, AICA, PICA). Convexity arachnoid and dura are smoothed offset envelopes (2.5 mm and 4.5 mm), clearly ILLUSTRATIVE; falx, tentorium, spinal dura and choroid plexus are atlas meshes.",
-        "visual": "Rendered: gyral surface, deep nuclei, ventricles and arteries read as a professional anatomy atlas. Minor seams between cortex patches are visible very close up; untextured, so add a subtle procedural or tissue detail normal (env.textures brain tissue) and a wet clearcoat for the hero shot."
-      },
-      "status": "adopted",
-      "bytesOptimised": 5699388
-    },
-    {
-      "id": "creature.bird.rocketbox_sparrow",
-      "slot": "creature.bird",
-      "title": "Rocketbox Bird_Sparrow_01 (rigged, procedural clips)",
-      "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Bird_Sparrow_01",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Bird_Sparrow_01/Export/Bird_Sparrow_01.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
-      "originalPath": "assets/original/creature.bird.rocketbox_sparrow/Export/Bird_Sparrow_01.fbx",
-      "optimisedPath": "assets/optimised/creature.bird.rocketbox_sparrow/creature.bird.rocketbox_sparrow.glb",
-      "previewPath": "assets/previews/creature.bird.rocketbox_sparrow.png",
-      "builder": "assets/tools/build_animals.py (rb_convert.py + proc_anim.py + anim_sparrow.py)",
-      "triangles": 7452,
-      "trianglesLOD1": 1862,
-      "lods": {
-        "LOD0": "mesh node 'rocketbox_sparrow_LOD0'",
-        "LOD1": "mesh node 'rocketbox_sparrow_LOD1' (25 percent, same skeleton)"
-      },
-      "textures": [
-        "baseColor 1k (KTX2 ETC1S, from sparrow_color.tga)",
-        "normal 1k (KTX2 UASTC, from sparrow_bump.tga, which is a tangent-space normal map)",
-        "roughness 1k (ORM, ETC1S, derived from the specular map)"
-      ],
-      "animations": [
-        "idle",
-        "hop",
-        "flap",
-        "fly"
-      ],
-      "animationDetail": "idle: 6.00 s at 120 fps (perched: quick head turns and tilts, tail flicks, breathing, beak closed); hop: 0.50 s at 120 fps, root speed 0.16 m/s (one two-footed hop in place (about 8 cm forward per hop); move the root 0.08 m per cycle); flap: 0.50 s at 120 fps (continuous flapping at 12 Hz, flight posture, legs tucked); fly: 0.75 s at 120 fps, root speed 7.0 m/s (flap-bounding flight: 5 wingbeats then a folded-wing bound; move the root at about 7 m/s with a shallow undulation)",
-      "tier": "REALISTIC",
-      "scientific": "Male house sparrow (Passer domesticus). House sparrows are a competent WNV reservoir (high viraemia) around the Mediterranean; this is the hero perched bird and it also flies (flap, fly).",
-      "vetting": {
-        "licence": "MIT (https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md). Keep the copyright notice.",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (FBX and TGA only); sha256 in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Source mesh 1,242 triangles, smoothed with one Catmull-Clark level before skinning (LOD0 7452, LOD1 1862). Rocketbox biped-style skeleton, metres, +Y up, faces +Z. The source has no animation; clips were keyed procedurally in Blender: idle: 6.00 s at 120 fps (perched: quick head turns and tilts, tail flicks, breathing, beak closed); hop: 0.50 s at 120 fps, root speed 0.16 m/s (one two-footed hop in place (about 8 cm forward per hop); move the root 0.08 m per cycle); flap: 0.50 s at 120 fps (continuous flapping at 12 Hz, flight posture, legs tucked); fly: 0.75 s at 120 fps, root speed 7.0 m/s (flap-bounding flight: 5 wingbeats then a folded-wing bound; move the root at about 7 m/s with a shallow undulation). Clips loop (first frame equals last). In place: move the root at rootSpeedMps. meshopt + KTX2 (needs MeshoptDecoder and KTX2Loader).",
-        "scientific": "Plumage of an adult male house sparrow (grey crown, chestnut nape, black bib). Flight is flap-bounding with 12 Hz wingbeats, typical of small passerines; the spread-wing pose is solved per wing segment; primaries are one textured surface (no separate feathers).",
-        "visual": "Convincing perched close-up (eye, beak, plumage read well at 1k). Spread wings show a flat underside texture: fine at flight speed and distance. Beak closed by the clips (open in the bind pose)."
-      },
-      "status": "adopted",
-      "sha256Original": "2d3f92dda12ecc25e4b43a71b2ba667486ecac9f1702e20c1c32d1b724bbd992",
-      "bytesOptimised": 1584520
-    },
-    {
-      "id": "creature.horse.rocketbox_brown",
-      "slot": "creature.horse",
-      "title": "Rocketbox Horse_Brown_01 (rigged, procedural clips)",
-      "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_Brown_01",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_Brown_01/Export/Horse_Brown_01.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
-      "originalPath": "assets/original/creature.horse.rocketbox_brown/Export/Horse_Brown_01.fbx",
-      "optimisedPath": "assets/optimised/creature.horse.rocketbox_brown/creature.horse.rocketbox_brown.glb",
-      "previewPath": "assets/previews/creature.horse.rocketbox_brown.png",
-      "builder": "assets/tools/build_animals.py (rb_convert.py + proc_anim.py + anim_horse.py)",
-      "triangles": 19632,
-      "trianglesLOD1": 4907,
-      "lods": {
-        "LOD0": "mesh node 'rocketbox_brown_LOD0'",
-        "LOD1": "mesh node 'rocketbox_brown_LOD1' (25 percent, same skeleton)"
-      },
-      "textures": [
-        "baseColor 1k (KTX2 ETC1S, from horse_brown_color.tga)",
-        "normal 1k (KTX2 UASTC, from horse_brown_bump.tga, which is a tangent-space normal map)",
-        "roughness 1k (ORM, ETC1S, derived from the specular map)"
-      ],
-      "animations": [
-        "idle",
-        "graze",
-        "walk"
-      ],
-      "animationDetail": "idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps)",
-      "tier": "REALISTIC",
-      "scientific": "Bay horse (brown coat, black mane and tail). Horses are dead-end hosts that show WNV neurological disease (ataxia, weakness); use idle and graze in pasture scenes.",
-      "vetting": {
-        "licence": "MIT (https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md). Keep the copyright notice.",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (FBX and TGA only); sha256 in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Source mesh 3,272 triangles, smoothed with one Catmull-Clark level before skinning (LOD0 19632, LOD1 4907). Rocketbox biped-style skeleton, metres, +Y up, faces +Z. The source has no animation; clips were keyed procedurally in Blender: idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps). Clips loop (first frame equals last). In place: move the root at rootSpeedMps. meshopt + KTX2 (needs MeshoptDecoder and KTX2Loader).",
-        "scientific": "Proportions and coat plausible for North African working and riding horses (Barb or Arab-Barb type is close). Walk is a lateral-sequence 4-beat gait at 1.5 m/s with carpal and hock flexion in swing; procedural, with no hoof-planting IK, so slight foot sliding is possible at close range.",
-        "visual": "Good at mid distance (paddock, village street): convincing coat texture, correct silhouette after smoothing. The mane is a textured card (flat seen from the front). Not a hero close-up horse: see humanTodo for higher-detail CC BY options."
-      },
-      "status": "adopted",
-      "sha256Original": "4a5cc2cfc3db8d182036e0003023154f33642662c5d44ea3b0587bb1e24af061",
-      "bytesOptimised": 1254448
-    },
-    {
-      "id": "creature.horse.rocketbox_lightbrown",
-      "slot": "creature.horse",
-      "title": "Rocketbox Horse_LightBrown_01 (rigged, procedural clips)",
-      "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_LightBrown_01",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_LightBrown_01/Export/Horse_LightBrown_01.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
-      "originalPath": "assets/original/creature.horse.rocketbox_lightbrown/Export/Horse_LightBrown_01.fbx",
-      "optimisedPath": "assets/optimised/creature.horse.rocketbox_lightbrown/creature.horse.rocketbox_lightbrown.glb",
-      "previewPath": "assets/previews/creature.horse.rocketbox_lightbrown.png",
-      "builder": "assets/tools/build_animals.py (rb_convert.py + proc_anim.py + anim_horse.py)",
-      "triangles": 19632,
-      "trianglesLOD1": 4907,
-      "lods": {
-        "LOD0": "mesh node 'rocketbox_lightbrown_LOD0'",
-        "LOD1": "mesh node 'rocketbox_lightbrown_LOD1' (25 percent, same skeleton)"
-      },
-      "textures": [
-        "baseColor 1k (KTX2 ETC1S, from horse_lightbrown_color.tga)",
-        "normal 1k (KTX2 UASTC, from horse_lightbrown_bump.tga, which is a tangent-space normal map)",
-        "roughness 1k (ORM, ETC1S, derived from the specular map)"
-      ],
-      "animations": [
-        "idle",
-        "graze",
-        "walk"
-      ],
-      "animationDetail": "idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps)",
-      "tier": "REALISTIC",
-      "scientific": "Chestnut horse (light coat, flaxen mane and tail, white socks). Horses are dead-end hosts that show WNV neurological disease (ataxia, weakness); use idle and graze in pasture scenes.",
-      "vetting": {
-        "licence": "MIT (https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md). Keep the copyright notice.",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (FBX and TGA only); sha256 in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Source mesh 3,272 triangles, smoothed with one Catmull-Clark level before skinning (LOD0 19632, LOD1 4907). Rocketbox biped-style skeleton, metres, +Y up, faces +Z. The source has no animation; clips were keyed procedurally in Blender: idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps). Clips loop (first frame equals last). In place: move the root at rootSpeedMps. meshopt + KTX2 (needs MeshoptDecoder and KTX2Loader).",
-        "scientific": "Proportions and coat plausible for North African working and riding horses (Barb or Arab-Barb type is close). Walk is a lateral-sequence 4-beat gait at 1.5 m/s with carpal and hock flexion in swing; procedural, with no hoof-planting IK, so slight foot sliding is possible at close range.",
-        "visual": "Good at mid distance (paddock, village street): convincing coat texture, correct silhouette after smoothing. The mane is a textured card (flat seen from the front). Not a hero close-up horse: see humanTodo for higher-detail CC BY options."
-      },
-      "status": "adopted",
-      "sha256Original": "2ee144dc6e0dfff7855ed045d07fd28470fce7fa23ffd211c16b11e0c9a91121",
-      "bytesOptimised": 1268876
-    },
-    {
-      "id": "creature.human.female_adult_06",
-      "slot": "creature.human",
-      "title": "Rocketbox Female_Adult_06",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Export/Female_Adult_06.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.female_adult_06/Export/Female_Adult_06.fbx",
-      "optimisedPath": "assets/optimised/creature.human.female_adult_06/creature.human.female_adult_06.glb",
-      "previewPath": "assets/previews/creature.human.female_adult_06.png",
-      "triangles": 6992,
-      "trianglesLOD1": 1748,
-      "lods": {
-        "LOD0": "mesh node 'female_adult_06_LOD0'",
-        "LOD1": "mesh node 'female_adult_06_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)",
-        "hair/lash cards baseColor+alpha 1k x 256 (ETC1S, alphaMode MASK)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Adult woman, white headscarf and long olive tunic over trousers (rural dress). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 6992 triangles LOD0 / 1748 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "ba3d6050d57d806b1461af48af446de5841a16d181d24f9c893f78949c193b20",
-      "bytesOptimised": 3094992
-    },
-    {
-      "id": "creature.human.female_adult_14",
-      "slot": "creature.human",
-      "title": "Rocketbox Female_Adult_14",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_14",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_14/Export/Female_Adult_14.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.female_adult_14/Export/Female_Adult_14.fbx",
-      "optimisedPath": "assets/optimised/creature.human.female_adult_14/creature.human.female_adult_14.glb",
-      "previewPath": "assets/previews/creature.human.female_adult_14.png",
-      "triangles": 8724,
-      "trianglesLOD1": 2181,
-      "lods": {
-        "LOD0": "mesh node 'female_adult_14_LOD0'",
-        "LOD1": "mesh node 'female_adult_14_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)",
-        "hair/lash cards baseColor+alpha 1k x 256 (ETC1S, alphaMode MASK)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Adult woman, wrap cardigan and jeans (peri-urban dress). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 8724 triangles LOD0 / 2181 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "63d32ecd1fd6427050616fe3e2277011ea7442d019bb0b61dfdd5299587467f4",
-      "bytesOptimised": 3617188
-    },
-    {
-      "id": "creature.human.female_teen_02",
-      "slot": "creature.human",
-      "title": "Rocketbox Female_Child_02",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_02",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_02/Export/Female_Child_02.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.female_teen_02/Export/Female_Child_02.fbx",
-      "optimisedPath": "assets/optimised/creature.human.female_teen_02/creature.human.female_teen_02.glb",
-      "previewPath": "assets/previews/creature.human.female_teen_02.png",
-      "triangles": 6870,
-      "trianglesLOD1": 1716,
-      "lods": {
-        "LOD0": "mesh node 'female_teen_02_LOD0'",
-        "LOD1": "mesh node 'female_teen_02_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (15.533 s), walk (1.2 s, root speed 1.003 m/s), walk_slow (1.5 s, root speed 0.731 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Teenage girl, headscarf and long tunic. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip02'), 6870 triangles LOD0 / 1716 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (15.533 s), walk (1.2 s, root speed 1.003 m/s), walk_slow (1.5 s, root speed 0.731 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "3983f3059878018dbb566d50934d3ab692ea811268a9164c44345411e546c358",
-      "bytesOptimised": 3248520
-    },
-    {
-      "id": "creature.human.male_adult_15",
-      "slot": "creature.human",
-      "title": "Rocketbox Male_Adult_15",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_15",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_15/Export/Male_Adult_15.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.male_adult_15/Export/Male_Adult_15.fbx",
-      "optimisedPath": "assets/optimised/creature.human.male_adult_15/creature.human.male_adult_15.glb",
-      "previewPath": "assets/previews/creature.human.male_adult_15.png",
-      "triangles": 7292,
-      "trianglesLOD1": 1822,
-      "lods": {
-        "LOD0": "mesh node 'male_adult_15_LOD0'",
-        "LOD1": "mesh node 'male_adult_15_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Adult man, white long shirt and trousers with knitted cap (close to the Tunisian jebba worn for Friday prayer). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7292 triangles LOD0 / 1822 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "44b5ae914f20aa25f4ae2d4a5ead6a7a1516387f92ddd12cb2323961163da1f0",
-      "bytesOptimised": 3142568
-    },
-    {
-      "id": "creature.human.male_adult_20",
-      "slot": "creature.human",
-      "title": "Rocketbox Male_Adult_20",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Export/Male_Adult_20.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.male_adult_20/Export/Male_Adult_20.fbx",
-      "optimisedPath": "assets/optimised/creature.human.male_adult_20/creature.human.male_adult_20.glb",
-      "previewPath": "assets/previews/creature.human.male_adult_20.png",
-      "triangles": 7120,
-      "trianglesLOD1": 1780,
-      "lods": {
-        "LOD0": "mesh node 'male_adult_20_LOD0'",
-        "LOD1": "mesh node 'male_adult_20_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Young adult man, hoodie and jeans. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7120 triangles LOD0 / 1780 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "78c6ffd6899afe415f7e22f088ac36f153046592a6867e5a9e80a10695d996c6",
-      "bytesOptimised": 3100144
-    },
-    {
-      "id": "creature.human.male_child_01",
-      "slot": "creature.human",
-      "title": "Rocketbox Male_Child_01",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Export/Male_Child_01.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.male_child_01/Export/Male_Child_01.fbx",
-      "optimisedPath": "assets/optimised/creature.human.male_child_01/creature.human.male_child_01.glb",
-      "previewPath": "assets/previews/creature.human.male_child_01.png",
-      "triangles": 6660,
-      "trianglesLOD1": 1665,
-      "lods": {
-        "LOD0": "mesh node 'male_child_01_LOD0'",
-        "LOD1": "mesh node 'male_child_01_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 0.797 m/s), walk_slow (1.467 s, root speed 0.649 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Boy (about 10 to 12), sweatshirt and jeans. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip02'), 6660 triangles LOD0 / 1665 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 0.797 m/s), walk_slow (1.467 s, root speed 0.649 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "ec3b257289dbd4ddeccc1921c25350ad31ed2489a1cb6e88f61c3ccf88d64359",
-      "bytesOptimised": 2935276
-    },
-    {
-      "id": "creature.human.male_elder_03",
-      "slot": "creature.human",
-      "title": "Rocketbox Male_Adult_03",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.male_elder_03/Export/Male_Adult_03.fbx",
-      "optimisedPath": "assets/optimised/creature.human.male_elder_03/creature.human.male_elder_03.glb",
-      "previewPath": "assets/previews/creature.human.male_elder_03.png",
-      "triangles": 7200,
-      "trianglesLOD1": 1799,
-      "lods": {
-        "LOD0": "mesh node 'male_elder_03_LOD0'",
-        "LOD1": "mesh node 'male_elder_03_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)",
-        "hair/lash cards baseColor+alpha 1k x 256 (ETC1S, alphaMode MASK)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Older man (60s), grey hair, tweed jacket (age group at highest neuroinvasive risk). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7200 triangles LOD0 / 1799 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "7064a9f50c95975c6d64ab0c5f5504364bad4ac987750728d0b5f1788fd59dcf",
-      "bytesOptimised": 3305700
-    },
-    {
-      "id": "creature.human.male_farmer_01",
-      "slot": "creature.human",
-      "title": "Rocketbox Wood_Male_01",
-      "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
-      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Wood_Male_01",
-      "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Wood_Male_01/Export/Wood_Male_01.fbx",
-      "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
-      "licence": "MIT",
-      "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
-      "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
-      "originalPath": "assets/original/creature.human.male_farmer_01/Export/Wood_Male_01.fbx",
-      "optimisedPath": "assets/optimised/creature.human.male_farmer_01/creature.human.male_farmer_01.glb",
-      "previewPath": "assets/previews/creature.human.male_farmer_01.png",
-      "triangles": 7108,
-      "trianglesLOD1": 1777,
-      "lods": {
-        "LOD0": "mesh node 'male_farmer_01_LOD0'",
-        "LOD1": "mesh node 'male_farmer_01_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
-      },
-      "textures": [
-        "head baseColor 2k (KTX2 ETC1S)",
-        "head normal 1k (KTX2 UASTC)",
-        "head roughness 1k (ORM, ETC1S, derived from specular)",
-        "body baseColor 1k (ETC1S)",
-        "body normal 1k (UASTC)",
-        "body roughness 1k (ORM, ETC1S)"
-      ],
-      "animations": [
-        "idle",
-        "walk",
-        "walk_slow"
-      ],
-      "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
-      "tier": "REALISTIC",
-      "scientific": "Synthetic person (not a real individual). Adult farm worker, cap, denim shirt, jeans, work boots. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
-      "vetting": {
-        "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
-        "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
-        "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7108 triangles LOD0 / 1777 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
-        "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
-        "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
-      },
-      "status": "adopted",
-      "sha256Original": "a484e5b447a7297cb12b71e5d2d7dee94d789d7a8d1a43db5afaef632f433e80",
-      "bytesOptimised": 3267080
-    },
-    {
-      "id": "env.hdri.clear_afternoon",
-      "slot": "env.hdri",
-      "title": "Qwantani Afternoon (Pure Sky)",
-      "author": "Greg Zaal (photography), Jarod Guest (processing), Poly Haven",
-      "sourceUrl": "https://polyhaven.com/a/qwantani_afternoon_puresky",
-      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_afternoon_puresky_4k.hdr",
-      "version": "Poly Haven, published 2025-06-20, downloaded 2026-11-21 (md5 a43d4ae8... verified against api.polyhaven.com/files)",
-      "licence": "CC0-1.0",
-      "licenceUrl": "https://polyhaven.com/license",
-      "attribution": "HDRI: Qwantani Afternoon by Greg Zaal and Jarod Guest, Poly Haven (CC0)",
-      "originalPath": "assets/original/env.hdri.clear_afternoon/qwantani_afternoon_puresky_4k.hdr",
-      "optimisedPath": [
-        "assets/optimised/env.hdri.clear_afternoon/qwantani_afternoon_puresky_2k.hdr",
-        "assets/optimised/env.hdri.clear_afternoon/qwantani_afternoon_puresky_4k.hdr"
-      ],
-      "triangles": 0,
-      "textures": [
-        "equirect RGBE .hdr 2k (2048x1024)",
-        "equirect RGBE .hdr 4k (4096x2048)"
-      ],
-      "animations": [],
-      "tier": "REALISTIC",
-      "scientific": "Real captured sky (clear, high contrast, sun about 40 deg). Pure sky: lower hemisphere is a neutral fill, so the region terrain provides the ground.",
-      "vetting": {
-        "licence": "CC0, no attribution required (credit given anyway).",
-        "safety": "Downloaded from dl.polyhaven.org (official CDN); md5 matches the Poly Haven API; sha256 in provenance.json.",
-        "technical": "Radiance .hdr, unclipped sun (EVs 22). Use 2k for PMREM env lighting, 4k only for a visible sky backdrop.",
-        "scientific": "Clear dry afternoon sky, plausible for a Tunisian summer afternoon (captured in South Africa, highveld).",
-        "visual": "Neutral white balance (5313 K). Pair with a directional sun light matched to the HDRI sun direction for crisp shadows."
-      },
-      "status": "adopted",
-      "sha256Original": "eb46647d93c8c76150f06802de7198a77739e9b9f72c13afc5db269de62f342a",
-      "bytesOptimised": 21891439
-    },
-    {
-      "id": "env.hdri.studio_dark",
-      "slot": "env.hdri",
-      "title": "Studio Small 03",
-      "author": "Greg Zaal, Poly Haven",
-      "sourceUrl": "https://polyhaven.com/a/studio_small_03",
-      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/studio_small_03_4k.hdr",
-      "version": "Poly Haven, published 2018-04-02, downloaded 2026-11-21 (md5 verified)",
-      "licence": "CC0-1.0",
-      "licenceUrl": "https://polyhaven.com/license",
-      "attribution": "HDRI: Studio Small 03 by Greg Zaal, Poly Haven (CC0)",
-      "originalPath": "assets/original/env.hdri.studio_dark/studio_small_03_4k.hdr",
-      "optimisedPath": [
-        "assets/optimised/env.hdri.studio_dark/studio_small_03_2k.hdr",
-        "assets/optimised/env.hdri.studio_dark/studio_small_03_4k.hdr"
-      ],
-      "triangles": 0,
-      "textures": [
-        "equirect RGBE .hdr 2k",
-        "equirect RGBE .hdr 4k"
-      ],
-      "animations": [],
-      "tier": "ILLUSTRATIVE",
-      "scientific": "Photo studio with dark surroundings and one large softbox key: a lighting rig, not a place. For the body, cell and virion scenes and asset previews.",
-      "vetting": {
-        "licence": "CC0.",
-        "safety": "Official Poly Haven CDN, md5 verified.",
-        "technical": "Radiance .hdr 2k and 4k. Do not show as background; use for reflections and image-based lighting only, with a dark gradient backdrop.",
-        "scientific": "n/a (lighting only).",
-        "visual": "High-contrast key plus dark fill gives the clinical, instrument-like look for the anatomy cutaway; rotate the environment to place the softbox as a rim light."
-      },
-      "status": "adopted",
-      "sha256Original": "b3a6ae365559247a45ce667a6c3806bb6d2c8f7b6af3a89cc2c38ddc47806d9c",
-      "bytesOptimised": 32730748
-    },
-    {
-      "id": "env.hdri.sunset",
-      "slot": "env.hdri",
-      "title": "Qwantani Sunset (Pure Sky)",
-      "author": "Greg Zaal (photography), Jarod Guest (processing), Poly Haven",
-      "sourceUrl": "https://polyhaven.com/a/qwantani_sunset_puresky",
-      "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_sunset_puresky_4k.hdr",
-      "version": "Poly Haven, published 2025-09-12, downloaded 2026-11-21 (md5 verified)",
-      "licence": "CC0-1.0",
-      "licenceUrl": "https://polyhaven.com/license",
-      "attribution": "HDRI: Qwantani Sunset by Greg Zaal and Jarod Guest, Poly Haven (CC0)",
-      "originalPath": "assets/original/env.hdri.sunset/qwantani_sunset_puresky_4k.hdr",
-      "optimisedPath": [
-        "assets/optimised/env.hdri.sunset/qwantani_sunset_puresky_2k.hdr",
-        "assets/optimised/env.hdri.sunset/qwantani_sunset_puresky_4k.hdr"
-      ],
-      "triangles": 0,
-      "textures": [
-        "equirect RGBE .hdr 2k",
-        "equirect RGBE .hdr 4k"
-      ],
-      "animations": [],
-      "tier": "REALISTIC",
-      "scientific": "Real captured warm low sun with light cloud. Same location series as the afternoon sky, so the two can be cross-faded for a time-of-day transition (dusk is peak Culex biting time).",
-      "vetting": {
-        "licence": "CC0.",
-        "safety": "Official Poly Haven CDN, md5 verified.",
-        "technical": "Radiance .hdr 2k and 4k.",
-        "scientific": "Warm sunset; use for the dusk biting scene.",
-        "visual": "Warm 5303 K; keep exposure tone-mapped with ACES or AgX; matches the afternoon HDRI in horizon and haze."
-      },
-      "status": "adopted",
-      "sha256Original": "10ac5a0327925511e17fb0b6d903899265ffbb2b4a5ebdc9c66abec38778eddb",
-      "bytesOptimised": 21062504
-    }
-  ],
-  "rejected": [
-    {
-      "name": "Poly Haven pure-sky alternatives (kloofendal_43d_clear_puresky, pizzo_pernice_puresky, belfast_sunset_puresky, citrus_orchard_road_puresky, studio_small_09)",
-      "url": "https://polyhaven.com/hdris",
-      "reason": "Good CC0 HDRIs but not chosen: the Qwantani pair shares one horizon and haze so afternoon and sunset can be cross-faded; studio_small_09 is a white cyclorama (too bright for the dark body scene)."
-    },
-    {
-      "name": "three.js example Horse, Parrot, Flamingo, Stork",
-      "url": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf",
-      "reason": "Low-poly stylised; excluded by the brief."
-    },
-    {
-      "name": "Quaternius, Kenney, Poly Pizza animal packs",
-      "url": "https://quaternius.com",
-      "reason": "Stylised low-poly; excluded by the brief."
-    },
-    {
-      "name": "Khronos sample Fox, CesiumMan, BrainStem; three.js Xbot",
-      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
-      "reason": "Stylised or test assets; excluded by the brief."
-    },
-    {
-      "name": "Sketchfab low-poly or toon horses (abhayexe 2.9k faces, Ravenlilli, flairetic)",
-      "url": "https://sketchfab.com/search?q=horse&type=models",
-      "reason": "Low-poly or toon style."
-    },
-    {
-      "name": "Sketchfab 'Sparrow - Quirky Series' (omabuarts)",
-      "url": "https://sketchfab.com/search?q=sparrow&type=models",
-      "reason": "Stylised cartoon."
-    },
-    {
-      "name": "Sketchfab house sparrow by bcbirds",
-      "url": "https://sketchfab.com/3d-models/192c2ebb106f4c78aa2f6d0dfe2d7880",
-      "reason": "CC BY-NC; MIT and CC BY options exist."
-    },
-    {
-      "name": "Smithsonian 3D 'Cher Ami' (homing pigeon)",
-      "url": "https://3d.si.edu/",
-      "reason": "CC0 and high quality, but a pigeon (not a passerine) in a taxidermy pose; possible extra urban bird."
-    },
-    {
-      "name": "Minecraft-style mosquito; 'Mosquito in amber'",
-      "url": "https://sketchfab.com/search?q=mosquito&type=models",
-      "reason": "Stylised, or embedded in amber."
-    },
-    {
-      "name": "Mendeley dataset 10.17632/29j8hgkkxk (mosquito mouthparts)",
-      "url": "https://data.mendeley.com/datasets/29j8hgkkxk",
-      "reason": "Printable mouthpart teaching model, not a whole insect."
-    },
-    {
-      "name": "Rocketbox Professions avatars (uniforms), Male_Adult_19/21 (Gulf dress), Female_Adult_10/16 (niqab, burqa)",
-      "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars",
-      "reason": "Uniforms or dress not typical of rural northern Tunisia."
-    }
-  ],
-  "humanTodo": [
-    {
-      "slot": "creature.horse",
-      "url": "https://sketchfab.com/3d-models/bd71883bad9845389ef4ec2801004801",
-      "author": "CreativeMachine",
-      "licence": "CC BY 4.0",
-      "why": "'Horse Rig': rigged realistic horse, about 42k faces; best CC BY rigged option for a hero close-up. Clips can be re-authored with anim_horse.py after mapping bone names.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.horse",
-      "url": "https://sketchfab.com/3d-models/b08743c2c4734fb98a4e0a2f5767c318",
-      "author": "ayanahmadbutt",
-      "licence": "CC BY 4.0",
-      "why": "'Animated Rigged Horse With Saddle': rigged and animated, about 32k faces; remove the saddle for a farm horse.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.horse",
-      "url": "https://sketchfab.com/3d-models/924e04bb60924da69a8986cfbbbbab91",
-      "author": "rt699448",
-      "licence": "CC BY 4.0",
-      "why": "'Midnight Black Horse': 1.2M-face static sculpt; only for a static hero still (needs retopology and a rig to animate).",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.horse",
-      "url": "https://sketchfab.com/3d-models/65d6a70a6721495f938c93e80a5998e4",
-      "author": "WildMesh_3D",
-      "licence": "CC BY-NC 4.0 (FLAG: non-commercial only)",
-      "why": "'HORSE - Realistic 3D Model (DEMO FREE)': realistic, 82k faces, 2 animations. Use only if the project stays non-commercial.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.bird",
-      "url": "https://sketchfab.com/3d-models/7e9bda5d969641618adc24e1edc4cf91",
-      "author": "s8819296",
-      "licence": "CC BY 4.0",
-      "why": "'European Robin - Perched 3D Bird': photoreal perched passerine (1.95M faces, decimate to about 50k); a robin, a common winter visitor in Tunisia.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.bird",
-      "url": "https://sketchfab.com/3d-models/bb7cbf097231481788b06a2a062e32b0",
-      "author": "arribadaclub",
-      "licence": "CC BY 4.0",
-      "why": "'Pardal Domestico / House Sparrow': static house sparrow, about 10k faces; alternative perched look.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.mosquito",
-      "url": "https://sketchfab.com/3d-models/a7d44e3097f241ab9fa6c8dbf666db06",
-      "author": "nferre53",
-      "licence": "CC BY 4.0",
-      "why": "'Culex pipiens': the right species (main WNV vector in Tunisia), about 197k faces. First choice for the hero mosquito; animate wings with a bone or vertex-shader oscillation.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.mosquito",
-      "url": "https://sketchfab.com/3d-models/4de94358a40d4155a4ffa37183d7e73f",
-      "author": "janinny",
-      "licence": "CC BY 4.0",
-      "why": "'Culex quinquefasciatus': very detailed (970k faces), also a WNV vector; decimate to about 100k.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.mosquito",
-      "url": "https://sketchfab.com/3d-models/ea6f101a533d4cbf97258a7d105ddc59",
-      "author": "CMBC",
-      "licence": "CC BY 4.0",
-      "why": "'Mosquito - insect': clean generic mosquito, 127k faces; fallback if the Culex models fail vetting.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.mosquito",
-      "url": "https://sketchfab.com/3d-models/120237636bc14d6fa28dbd86b1095c42",
-      "author": "herenciablanes",
-      "licence": "CC BY 4.0",
-      "why": "'MOSQUITO': 96k faces with 1 animation (flight); useful if a ready wing-beat is wanted.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    },
-    {
-      "slot": "creature.mosquito",
-      "url": "https://sketchfab.com/3d-models/23e2e8fc30ea43599dd1711f541394bf",
-      "author": "etainproject",
-      "licence": "CC BY 4.0",
-      "why": "'Aedes aegypti - Adult female - CT Scan': micro-CT geometry, 51k faces. Wrong genus for WNV, but an excellent proportion reference.",
-      "steps": [
-        "Log in to sketchfab.com (free account).",
-        "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
-        "Download the glTF (or original FBX) archive.",
-        "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
-        "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
-      ]
-    }
-  ]
+ "generated": "2026-11-21",
+ "assets": [
+  {
+   "id": "anatomy.body",
+   "slot": "anatomy.body",
+   "title": "Body shell (skin) with skull, mandible, teeth, hyoid and vertebral column",
+   "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
+   "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+   "downloadUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/Regions%20of%20human%20body100.fbx ; https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/SkeletalSystem100.fbx",
+   "version": "git commit 6c7f9016bd5899ac8edafd31b9900c151df42ed6, fetched 2026-11-21",
+   "licence": "CC-BY-SA-4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for Sentinel (selection, decimation, materials, skin regions welded into one surface); this derivative is shared under CC BY-SA 4.0.",
+   "originalPath": [
+    "assets/original/anatomy.zanatomy/Regions of human body100.fbx",
+    "assets/original/anatomy.zanatomy/SkeletalSystem100.fbx"
+   ],
+   "optimisedPath": "assets/optimised/anatomy.body/anatomy.body.glb",
+   "previewPath": "assets/previews/anatomy.body.png",
+   "builder": "assets/tools/build_anatomy.py (mode body) then assets/tools/optimise_glb.py",
+   "triangles": 300254,
+   "structures": 78,
+   "structureGroups": "skin (1), skull (23), teeth (28), vertebral_column (26)",
+   "textures": [],
+   "animations": [],
+   "tier": "REALISTIC",
+   "scientific": "Adult male reference body (BodyParts3D). Skin is a single welded surface for a translucent silhouette around the CNS; skull bones are separate nodes for a cranial cutaway.",
+   "usage": "Nodes: Body > Skin (one mesh 'Skin'), Skull (each cranial bone, Mandible, Hyoid bone), Teeth (each tooth), Vertebral column (each vertebra, sacrum, coccyx). extras {structure, group, side, source} on every mesh; groups skin, skull, teeth, vertebral_column. Same frame as anatomy.cns (metres, +Y up, feet at y=0, faces +Z, height about 1.75 m). Render Skin as a translucent or fresnel shell; the skin is anatomically complete (includes external genitalia), so keep it translucent or crop below the chest in public-facing views.",
+   "vetting": {
+    "licence": "CC BY-SA 4.0 (LICENSE in the Z-Anatomy repo, copied to assets/original/anatomy.zanatomy/LICENSE; License.txt credits BodyParts3D CC BY-SA 2.1 JP). ShareAlike: this derived GLB must stay under CC BY-SA 4.0 with attribution; it does not force a licence on the app code that loads it (the GLB is a separate work), but publish the GLB itself with the notice and offer it for reuse.",
+    "safety": "FBX fetched by raw.githubusercontent.com at a pinned commit; sha256 in assets/tools/provenance.json; opened only in Blender (no scripts in FBX). Nothing executed.",
+    "technical": "78 mesh nodes, 300254 triangles (skin 90k after decimation of about 300 welded regions; each skull bone up to 14k; vertebrae 3.5k each). Bone sub-region duplicates (.i), muscle attachment markers (.o/.e), sinus and ethmoid air-cell volumes, label pins removed. Untextured PBR, doubleSided. meshopt GLB.",
+    "scientific": "Atlas bones with correct sutures and dentition; vertebral column aligned with the spinal cord and dura in anatomy.cns. Skin has no hair (scalp hair removed).",
+    "visual": "Clean museum-cast look: sutures, orbits, nasal cavity and teeth read well; skin is a smooth neutral sculpt (no pores), right for a translucent shell. Add a bone micro-normal (env.textures) for close-ups."
+   },
+   "status": "adopted",
+   "sha256Original": {
+    "Regions of human body100.fbx": "9d8da01d4719f9a61ee6ccfcaef85f788c4c67e9bcd74f5725c6946ab8b44199",
+    "SkeletalSystem100.fbx": "294a649765cd060a62a4095da52b9c8ef2d97769aa447e196448aa5f7d596dea"
+   },
+   "bytesOptimised": 2260708
+  },
+  {
+   "id": "anatomy.cns",
+   "slot": "anatomy.cns",
+   "title": "Central nervous system cutaway set (brain, spinal cord, meninges, circle of Willis, dural sinuses)",
+   "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
+   "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+   "downloadUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/NervousSystem100.fbx ; https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/CardioVascular41.fbx",
+   "version": "git commit 6c7f9016bd5899ac8edafd31b9900c151df42ed6, fetched 2026-11-21",
+   "licence": "CC-BY-SA-4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for Sentinel (selection, decimation, materials, derived meninges envelopes); this derivative is shared under CC BY-SA 4.0.",
+   "originalPath": [
+    "assets/original/anatomy.zanatomy/NervousSystem100.fbx",
+    "assets/original/anatomy.zanatomy/CardioVascular41.fbx"
+   ],
+   "sha256Original": {
+    "NervousSystem100.fbx": "3ea1aad64956cad27348a27b8fb50494b7cc307c6bc77bee0810ec2a67dff2b1",
+    "CardioVascular41.fbx": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680"
+   },
+   "optimisedPath": "assets/optimised/anatomy.cns/anatomy.cns.glb",
+   "previewPath": "assets/previews/anatomy.cns.png",
+   "builder": "assets/tools/build_anatomy.py (mode cns) then assets/tools/optimise_glb.py",
+   "triangles": 776784,
+   "structures": 361,
+   "structureGroups": "arteries (70), basal_nuclei (11), brainstem (48), cerebellum (31), cortex (126), cranial_nerves (2), diencephalon (17), dural_sinuses (18), hippocampus (2), meninges (8), spinal_cord (11), ventricles (7), white_matter (10)",
+   "textures": [],
+   "animations": [],
+   "tier": "REALISTIC",
+   "scientific": "Adult human CNS from the BodyParts3D/Z-Anatomy atlas (Terminologia Anatomica names). Use for the neuroinvasion story: virus crossing at the blood-brain barrier (arteries, choroid plexus), spread to thalamus, basal nuclei, brainstem, cerebellum and anterior horn of the spinal cord (WNV poliomyelitis-like flaccid paralysis). Two meninges shells over the convexity are DERIVED (ILLUSTRATIVE) because the atlas has no convexity dura or arachnoid.",
+   "usage": "One glTF node per structure, named with its anatomical name (suffix .l / .r for side). Each mesh node carries extras {structure, group, side, source}; groups: cortex:<lobe>, white_matter, basal_nuclei, diencephalon, hippocampus, ventricles, cerebellum, brainstem, spinal_cord, cranial_nerves, meninges, arteries, dural_sinuses. Parent empties: CNS > Cerebral cortex, Cerebral white matter, Basal nuclei, Diencephalon, Ventricles, Cerebellum, Brainstem, Spinal cord, Cranial nerves, Meninges, Arteries, Dural venous sinuses. Materials are untextured PBR (doubleSided) so clipping planes show inner faces; tint per group at runtime for highlighting. Same body frame as anatomy.body (metres, +Y up, feet at y=0, faces +Z): the brain sits at about y 1.53 to 1.72 m, so the two files overlay without transforms.",
+   "vetting": {
+    "licence": "CC BY-SA 4.0 (LICENSE in the Z-Anatomy repo, copied to assets/original/anatomy.zanatomy/LICENSE; License.txt credits BodyParts3D CC BY-SA 2.1 JP). ShareAlike: this derived GLB must stay under CC BY-SA 4.0 with attribution; it does not force a licence on the app code that loads it (the GLB is a separate work), but publish the GLB itself with the notice and offer it for reuse.",
+    "safety": "FBX fetched by raw.githubusercontent.com at a pinned commit; sha256 in assets/tools/provenance.json; opened only in Blender (no scripts in FBX). Nothing executed.",
+    "technical": "361 mesh nodes, 776784 triangles after per-structure decimation (cortex patches kept at source density; white matter 42k per hemisphere; cerebellum lobules 3.6k each; arteries 5k each). Label pins and helper meshes (.j, .t) removed; eye vessels, meningeal arteries and venous plexuses excluded. meshopt-compressed GLB (needs MeshoptDecoder). Mirrored instances baked with flipped normals. Heavy for mobile: hide groups not in view, or load the lateral half only.",
+    "scientific": "Atlas geometry (BodyParts3D, from a single adult male reference). Cortex is split into gyri and sulci patches by lobe, so lobe highlighting is direct. Circle of Willis complete (ACoA, PCoA, ICA, ACA, MCA M1-M3, PCA, basilar, vertebral, SCA, AICA, PICA). Convexity arachnoid and dura are smoothed offset envelopes (2.5 mm and 4.5 mm), clearly ILLUSTRATIVE; falx, tentorium, spinal dura and choroid plexus are atlas meshes.",
+    "visual": "Rendered: gyral surface, deep nuclei, ventricles and arteries read as a professional anatomy atlas. Minor seams between cortex patches are visible very close up; untextured, so add a subtle procedural or tissue detail normal (env.textures brain tissue) and a wet clearcoat for the hero shot."
+   },
+   "status": "adopted",
+   "bytesOptimised": 5699388
+  },
+  {
+   "id": "creature.bird.rocketbox_sparrow",
+   "slot": "creature.bird",
+   "title": "Rocketbox Bird_Sparrow_01 (rigged, procedural clips)",
+   "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Bird_Sparrow_01",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Bird_Sparrow_01/Export/Bird_Sparrow_01.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
+   "originalPath": "assets/original/creature.bird.rocketbox_sparrow/Export/Bird_Sparrow_01.fbx",
+   "optimisedPath": "assets/optimised/creature.bird.rocketbox_sparrow/creature.bird.rocketbox_sparrow.glb",
+   "previewPath": "assets/previews/creature.bird.rocketbox_sparrow.png",
+   "builder": "assets/tools/build_animals.py (rb_convert.py + proc_anim.py + anim_sparrow.py)",
+   "triangles": 7452,
+   "trianglesLOD1": 1862,
+   "lods": {
+    "LOD0": "mesh node 'rocketbox_sparrow_LOD0'",
+    "LOD1": "mesh node 'rocketbox_sparrow_LOD1' (25 percent, same skeleton)"
+   },
+   "textures": [
+    "baseColor 1k (KTX2 ETC1S, from sparrow_color.tga)",
+    "normal 1k (KTX2 UASTC, from sparrow_bump.tga, which is a tangent-space normal map)",
+    "roughness 1k (ORM, ETC1S, derived from the specular map)"
+   ],
+   "animations": [
+    "idle",
+    "hop",
+    "flap",
+    "fly"
+   ],
+   "animationDetail": "idle: 6.00 s at 120 fps (perched: quick head turns and tilts, tail flicks, breathing, beak closed); hop: 0.50 s at 120 fps, root speed 0.16 m/s (one two-footed hop in place (about 8 cm forward per hop); move the root 0.08 m per cycle); flap: 0.50 s at 120 fps (continuous flapping at 12 Hz, flight posture, legs tucked); fly: 0.75 s at 120 fps, root speed 7.0 m/s (flap-bounding flight: 5 wingbeats then a folded-wing bound; move the root at about 7 m/s with a shallow undulation)",
+   "tier": "REALISTIC",
+   "scientific": "Male house sparrow (Passer domesticus). House sparrows are a competent WNV reservoir (high viraemia) around the Mediterranean; this is the hero perched bird and it also flies (flap, fly).",
+   "vetting": {
+    "licence": "MIT (https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md). Keep the copyright notice.",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (FBX and TGA only); sha256 in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Source mesh 1,242 triangles, smoothed with one Catmull-Clark level before skinning (LOD0 7452, LOD1 1862). Rocketbox biped-style skeleton, metres, +Y up, faces +Z. The source has no animation; clips were keyed procedurally in Blender: idle: 6.00 s at 120 fps (perched: quick head turns and tilts, tail flicks, breathing, beak closed); hop: 0.50 s at 120 fps, root speed 0.16 m/s (one two-footed hop in place (about 8 cm forward per hop); move the root 0.08 m per cycle); flap: 0.50 s at 120 fps (continuous flapping at 12 Hz, flight posture, legs tucked); fly: 0.75 s at 120 fps, root speed 7.0 m/s (flap-bounding flight: 5 wingbeats then a folded-wing bound; move the root at about 7 m/s with a shallow undulation). Clips loop (first frame equals last). In place: move the root at rootSpeedMps. meshopt + KTX2 (needs MeshoptDecoder and KTX2Loader).",
+    "scientific": "Plumage of an adult male house sparrow (grey crown, chestnut nape, black bib). Flight is flap-bounding with 12 Hz wingbeats, typical of small passerines; the spread-wing pose is solved per wing segment; primaries are one textured surface (no separate feathers).",
+    "visual": "Convincing perched close-up (eye, beak, plumage read well at 1k). Spread wings show a flat underside texture: fine at flight speed and distance. Beak closed by the clips (open in the bind pose)."
+   },
+   "status": "adopted",
+   "sha256Original": "2d3f92dda12ecc25e4b43a71b2ba667486ecac9f1702e20c1c32d1b724bbd992",
+   "bytesOptimised": 1584520
+  },
+  {
+   "id": "creature.horse.rocketbox_brown",
+   "slot": "creature.horse",
+   "title": "Rocketbox Horse_Brown_01 (rigged, procedural clips)",
+   "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_Brown_01",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_Brown_01/Export/Horse_Brown_01.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
+   "originalPath": "assets/original/creature.horse.rocketbox_brown/Export/Horse_Brown_01.fbx",
+   "optimisedPath": "assets/optimised/creature.horse.rocketbox_brown/creature.horse.rocketbox_brown.glb",
+   "previewPath": "assets/previews/creature.horse.rocketbox_brown.png",
+   "builder": "assets/tools/build_animals.py (rb_convert.py + proc_anim.py + anim_horse.py)",
+   "triangles": 19632,
+   "trianglesLOD1": 4907,
+   "lods": {
+    "LOD0": "mesh node 'rocketbox_brown_LOD0'",
+    "LOD1": "mesh node 'rocketbox_brown_LOD1' (25 percent, same skeleton)"
+   },
+   "textures": [
+    "baseColor 1k (KTX2 ETC1S, from horse_brown_color.tga)",
+    "normal 1k (KTX2 UASTC, from horse_brown_bump.tga, which is a tangent-space normal map)",
+    "roughness 1k (ORM, ETC1S, derived from the specular map)"
+   ],
+   "animations": [
+    "idle",
+    "graze",
+    "walk"
+   ],
+   "animationDetail": "idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps)",
+   "tier": "REALISTIC",
+   "scientific": "Bay horse (brown coat, black mane and tail). Horses are dead-end hosts that show WNV neurological disease (ataxia, weakness); use idle and graze in pasture scenes.",
+   "vetting": {
+    "licence": "MIT (https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md). Keep the copyright notice.",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (FBX and TGA only); sha256 in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Source mesh 3,272 triangles, smoothed with one Catmull-Clark level before skinning (LOD0 19632, LOD1 4907). Rocketbox biped-style skeleton, metres, +Y up, faces +Z. The source has no animation; clips were keyed procedurally in Blender: idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps). Clips loop (first frame equals last). In place: move the root at rootSpeedMps. meshopt + KTX2 (needs MeshoptDecoder and KTX2Loader).",
+    "scientific": "Proportions and coat plausible for North African working and riding horses (Barb or Arab-Barb type is close). Walk is a lateral-sequence 4-beat gait at 1.5 m/s with carpal and hock flexion in swing; procedural, with no hoof-planting IK, so slight foot sliding is possible at close range.",
+    "visual": "Good at mid distance (paddock, village street): convincing coat texture, correct silhouette after smoothing. The mane is a textured card (flat seen from the front). Not a hero close-up horse: see humanTodo for higher-detail CC BY options."
+   },
+   "status": "adopted",
+   "sha256Original": "4a5cc2cfc3db8d182036e0003023154f33642662c5d44ea3b0587bb1e24af061",
+   "bytesOptimised": 1254448
+  },
+  {
+   "id": "creature.horse.rocketbox_lightbrown",
+   "slot": "creature.horse",
+   "title": "Rocketbox Horse_LightBrown_01 (rigged, procedural clips)",
+   "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_LightBrown_01",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_LightBrown_01/Export/Horse_LightBrown_01.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9, fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
+   "originalPath": "assets/original/creature.horse.rocketbox_lightbrown/Export/Horse_LightBrown_01.fbx",
+   "optimisedPath": "assets/optimised/creature.horse.rocketbox_lightbrown/creature.horse.rocketbox_lightbrown.glb",
+   "previewPath": "assets/previews/creature.horse.rocketbox_lightbrown.png",
+   "builder": "assets/tools/build_animals.py (rb_convert.py + proc_anim.py + anim_horse.py)",
+   "triangles": 19632,
+   "trianglesLOD1": 4907,
+   "lods": {
+    "LOD0": "mesh node 'rocketbox_lightbrown_LOD0'",
+    "LOD1": "mesh node 'rocketbox_lightbrown_LOD1' (25 percent, same skeleton)"
+   },
+   "textures": [
+    "baseColor 1k (KTX2 ETC1S, from horse_lightbrown_color.tga)",
+    "normal 1k (KTX2 UASTC, from horse_lightbrown_bump.tga, which is a tangent-space normal map)",
+    "roughness 1k (ORM, ETC1S, derived from the specular map)"
+   ],
+   "animations": [
+    "idle",
+    "graze",
+    "walk"
+   ],
+   "animationDetail": "idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps)",
+   "tier": "REALISTIC",
+   "scientific": "Chestnut horse (light coat, flaxen mane and tail, white socks). Horses are dead-end hosts that show WNV neurological disease (ataxia, weakness); use idle and graze in pasture scenes.",
+   "vetting": {
+    "licence": "MIT (https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md). Keep the copyright notice.",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (FBX and TGA only); sha256 in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Source mesh 3,272 triangles, smoothed with one Catmull-Clark level before skinning (LOD0 19632, LOD1 4907). Rocketbox biped-style skeleton, metres, +Y up, faces +Z. The source has no animation; clips were keyed procedurally in Blender: idle: 8.00 s at 30 fps (standing, tail hanging and swishing, ear flicks, breathing); graze: 6.00 s at 30 fps (head down to the ground, chewing, slow sweep); walk: 2.20 s at 30 fps, root speed 1.5 m/s (in-place 4-beat walk (LH, LF, RH, RF), two strides; move the root at rootSpeedMps). Clips loop (first frame equals last). In place: move the root at rootSpeedMps. meshopt + KTX2 (needs MeshoptDecoder and KTX2Loader).",
+    "scientific": "Proportions and coat plausible for North African working and riding horses (Barb or Arab-Barb type is close). Walk is a lateral-sequence 4-beat gait at 1.5 m/s with carpal and hock flexion in swing; procedural, with no hoof-planting IK, so slight foot sliding is possible at close range.",
+    "visual": "Good at mid distance (paddock, village street): convincing coat texture, correct silhouette after smoothing. The mane is a textured card (flat seen from the front). Not a hero close-up horse: see humanTodo for higher-detail CC BY options."
+   },
+   "status": "adopted",
+   "sha256Original": "2ee144dc6e0dfff7855ed045d07fd28470fce7fa23ffd211c16b11e0c9a91121",
+   "bytesOptimised": 1268876
+  },
+  {
+   "id": "creature.human.female_adult_06",
+   "slot": "creature.human",
+   "title": "Rocketbox Female_Adult_06",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06/Export/Female_Adult_06.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.female_adult_06/Export/Female_Adult_06.fbx",
+   "optimisedPath": "assets/optimised/creature.human.female_adult_06/creature.human.female_adult_06.glb",
+   "previewPath": "assets/previews/creature.human.female_adult_06.png",
+   "triangles": 6992,
+   "trianglesLOD1": 1748,
+   "lods": {
+    "LOD0": "mesh node 'female_adult_06_LOD0'",
+    "LOD1": "mesh node 'female_adult_06_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)",
+    "hair/lash cards baseColor+alpha 1k x 256 (ETC1S, alphaMode MASK)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Adult woman, white headscarf and long olive tunic over trousers (rural dress). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 6992 triangles LOD0 / 1748 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "ba3d6050d57d806b1461af48af446de5841a16d181d24f9c893f78949c193b20",
+   "bytesOptimised": 3094992
+  },
+  {
+   "id": "creature.human.female_adult_14",
+   "slot": "creature.human",
+   "title": "Rocketbox Female_Adult_14",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_14",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_14/Export/Female_Adult_14.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.female_adult_14/Export/Female_Adult_14.fbx",
+   "optimisedPath": "assets/optimised/creature.human.female_adult_14/creature.human.female_adult_14.glb",
+   "previewPath": "assets/previews/creature.human.female_adult_14.png",
+   "triangles": 8724,
+   "trianglesLOD1": 2181,
+   "lods": {
+    "LOD0": "mesh node 'female_adult_14_LOD0'",
+    "LOD1": "mesh node 'female_adult_14_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)",
+    "hair/lash cards baseColor+alpha 1k x 256 (ETC1S, alphaMode MASK)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Adult woman, wrap cardigan and jeans (peri-urban dress). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 8724 triangles LOD0 / 2181 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (15.533 s), walk (1.2 s, root speed 1.222 m/s), walk_slow (1.5 s, root speed 0.891 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "63d32ecd1fd6427050616fe3e2277011ea7442d019bb0b61dfdd5299587467f4",
+   "bytesOptimised": 3617188
+  },
+  {
+   "id": "creature.human.female_teen_02",
+   "slot": "creature.human",
+   "title": "Rocketbox Female_Child_02",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_02",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_02/Export/Female_Child_02.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.female_teen_02/Export/Female_Child_02.fbx",
+   "optimisedPath": "assets/optimised/creature.human.female_teen_02/creature.human.female_teen_02.glb",
+   "previewPath": "assets/previews/creature.human.female_teen_02.png",
+   "triangles": 6870,
+   "trianglesLOD1": 1716,
+   "lods": {
+    "LOD0": "mesh node 'female_teen_02_LOD0'",
+    "LOD1": "mesh node 'female_teen_02_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (15.533 s), walk (1.2 s, root speed 1.003 m/s), walk_slow (1.5 s, root speed 0.731 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Teenage girl, headscarf and long tunic. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip02'), 6870 triangles LOD0 / 1716 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (15.533 s), walk (1.2 s, root speed 1.003 m/s), walk_slow (1.5 s, root speed 0.731 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "3983f3059878018dbb566d50934d3ab692ea811268a9164c44345411e546c358",
+   "bytesOptimised": 3248520
+  },
+  {
+   "id": "creature.human.male_adult_15",
+   "slot": "creature.human",
+   "title": "Rocketbox Male_Adult_15",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_15",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_15/Export/Male_Adult_15.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.male_adult_15/Export/Male_Adult_15.fbx",
+   "optimisedPath": "assets/optimised/creature.human.male_adult_15/creature.human.male_adult_15.glb",
+   "previewPath": "assets/previews/creature.human.male_adult_15.png",
+   "triangles": 7292,
+   "trianglesLOD1": 1822,
+   "lods": {
+    "LOD0": "mesh node 'male_adult_15_LOD0'",
+    "LOD1": "mesh node 'male_adult_15_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Adult man, white long shirt and trousers with knitted cap (close to the Tunisian jebba worn for Friday prayer). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7292 triangles LOD0 / 1822 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "44b5ae914f20aa25f4ae2d4a5ead6a7a1516387f92ddd12cb2323961163da1f0",
+   "bytesOptimised": 3142568
+  },
+  {
+   "id": "creature.human.male_adult_20",
+   "slot": "creature.human",
+   "title": "Rocketbox Male_Adult_20",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Export/Male_Adult_20.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.male_adult_20/Export/Male_Adult_20.fbx",
+   "optimisedPath": "assets/optimised/creature.human.male_adult_20/creature.human.male_adult_20.glb",
+   "previewPath": "assets/previews/creature.human.male_adult_20.png",
+   "triangles": 7120,
+   "trianglesLOD1": 1780,
+   "lods": {
+    "LOD0": "mesh node 'male_adult_20_LOD0'",
+    "LOD1": "mesh node 'male_adult_20_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Young adult man, hoodie and jeans. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7120 triangles LOD0 / 1780 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "78c6ffd6899afe415f7e22f088ac36f153046592a6867e5a9e80a10695d996c6",
+   "bytesOptimised": 3100144
+  },
+  {
+   "id": "creature.human.male_child_01",
+   "slot": "creature.human",
+   "title": "Rocketbox Male_Child_01",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01/Export/Male_Child_01.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.male_child_01/Export/Male_Child_01.fbx",
+   "optimisedPath": "assets/optimised/creature.human.male_child_01/creature.human.male_child_01.glb",
+   "previewPath": "assets/previews/creature.human.male_child_01.png",
+   "triangles": 6660,
+   "trianglesLOD1": 1665,
+   "lods": {
+    "LOD0": "mesh node 'male_child_01_LOD0'",
+    "LOD1": "mesh node 'male_child_01_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 0.797 m/s), walk_slow (1.467 s, root speed 0.649 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Boy (about 10 to 12), sweatshirt and jeans. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip02'), 6660 triangles LOD0 / 1665 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 0.797 m/s), walk_slow (1.467 s, root speed 0.649 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "ec3b257289dbd4ddeccc1921c25350ad31ed2489a1cb6e88f61c3ccf88d64359",
+   "bytesOptimised": 2935276
+  },
+  {
+   "id": "creature.human.male_elder_03",
+   "slot": "creature.human",
+   "title": "Rocketbox Male_Adult_03",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.male_elder_03/Export/Male_Adult_03.fbx",
+   "optimisedPath": "assets/optimised/creature.human.male_elder_03/creature.human.male_elder_03.glb",
+   "previewPath": "assets/previews/creature.human.male_elder_03.png",
+   "triangles": 7200,
+   "trianglesLOD1": 1799,
+   "lods": {
+    "LOD0": "mesh node 'male_elder_03_LOD0'",
+    "LOD1": "mesh node 'male_elder_03_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)",
+    "hair/lash cards baseColor+alpha 1k x 256 (ETC1S, alphaMode MASK)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Older man (60s), grey hair, tweed jacket (age group at highest neuroinvasive risk). Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7200 triangles LOD0 / 1799 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "7064a9f50c95975c6d64ab0c5f5504364bad4ac987750728d0b5f1788fd59dcf",
+   "bytesOptimised": 3305700
+  },
+  {
+   "id": "creature.human.male_farmer_01",
+   "slot": "creature.human",
+   "title": "Rocketbox Wood_Male_01",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Wood_Male_01",
+   "downloadUrl": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Wood_Male_01/Export/Wood_Male_01.fbx",
+   "version": "git commit 0943055db6ec570bcef9f2c8b41c9e5467c808f9 (2022-10-02), fetched 2026-11-21",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "originalPath": "assets/original/creature.human.male_farmer_01/Export/Wood_Male_01.fbx",
+   "optimisedPath": "assets/optimised/creature.human.male_farmer_01/creature.human.male_farmer_01.glb",
+   "previewPath": "assets/previews/creature.human.male_farmer_01.png",
+   "triangles": 7108,
+   "trianglesLOD1": 1777,
+   "lods": {
+    "LOD0": "mesh node 'male_farmer_01_LOD0'",
+    "LOD1": "mesh node 'male_farmer_01_LOD1' (about 25 percent, same skeleton; toggle visibility by distance)"
+   },
+   "textures": [
+    "head baseColor 2k (KTX2 ETC1S)",
+    "head normal 1k (KTX2 UASTC)",
+    "head roughness 1k (ORM, ETC1S, derived from specular)",
+    "body baseColor 1k (ETC1S)",
+    "body normal 1k (UASTC)",
+    "body roughness 1k (ORM, ETC1S)"
+   ],
+   "animations": [
+    "idle",
+    "walk",
+    "walk_slow"
+   ],
+   "animationDetail": "idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s)",
+   "tier": "REALISTIC",
+   "scientific": "Synthetic person (not a real individual). Adult farm worker, cap, denim shirt, jeans, work boots. Used as a sampled display agent; age and sex chosen to show the age gradient of neuroinvasive risk.",
+   "vetting": {
+    "licence": "MIT (repository LICENSE.md, updated 12/2020). Commercial and non-commercial reuse allowed; keep the copyright notice (attribution string above, and LICENSE copied in assets/original/creature.human.rocketbox_animations/LICENSE.md).",
+    "safety": "Fetched by raw.githubusercontent.com at a pinned commit (only the needed FBX/TGA files, no scripts). sha256 of every file in assets/tools/provenance.json. Nothing executed.",
+    "technical": "Skinned mesh, 80-bone 3ds Max biped skeleton (root node 'Bip01'), 7108 triangles LOD0 / 1777 LOD1, metres, +Y up, faces +Z. Clips retargeted from Rocketbox biped animation FBX by world-space rotation transfer and baked at 30 fps: idle (11.667 s), walk (1.2 s, root speed 1.009 m/s), walk_slow (1.467 s, root speed 0.822 m/s). Walk clips are in place (motion extracted); move the root at the given speed to avoid foot sliding. Draw calls: 2 or 3 per LOD (body, head, hair cards). meshopt + KTX2; needs MeshoptDecoder and KTX2Loader.",
+    "scientific": "Generic modern clothing; plausible for rural and peri-urban northern Tunisia. Not ethnographically specific. Synthetic agent, no likeness of a real person.",
+    "visual": "Game-quality scanned-look textures (2009 to 2020 library, about 7k triangles): convincing at village and street distance and acceptable in a mid close-up; not a film-grade digital human. Roughness was derived from the Rocketbox specular maps (r = 0.9 - 1.6 s). Hair and lashes are alpha-tested cards: enable alphaToCoverage (or alphaHash) with MSAA. Apply the shared scene colour grade; consider a subtle subsurface tint on skin (head material)."
+   },
+   "status": "adopted",
+   "sha256Original": "a484e5b447a7297cb12b71e5d2d7dee94d789d7a8d1a43db5afaef632f433e80",
+   "bytesOptimised": 3267080
+  },
+  {
+   "id": "env.hdri.clear_afternoon",
+   "slot": "env.hdri",
+   "title": "Qwantani Afternoon (Pure Sky)",
+   "author": "Greg Zaal (photography), Jarod Guest (processing), Poly Haven",
+   "sourceUrl": "https://polyhaven.com/a/qwantani_afternoon_puresky",
+   "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_afternoon_puresky_4k.hdr",
+   "version": "Poly Haven, published 2025-06-20, downloaded 2026-11-21 (md5 a43d4ae8... verified against api.polyhaven.com/files)",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://polyhaven.com/license",
+   "attribution": "HDRI: Qwantani Afternoon by Greg Zaal and Jarod Guest, Poly Haven (CC0)",
+   "originalPath": "assets/original/env.hdri.clear_afternoon/qwantani_afternoon_puresky_4k.hdr",
+   "optimisedPath": [
+    "assets/optimised/env.hdri.clear_afternoon/qwantani_afternoon_puresky_2k.hdr",
+    "assets/optimised/env.hdri.clear_afternoon/qwantani_afternoon_puresky_4k.hdr"
+   ],
+   "triangles": 0,
+   "textures": [
+    "equirect RGBE .hdr 2k (2048x1024)",
+    "equirect RGBE .hdr 4k (4096x2048)"
+   ],
+   "animations": [],
+   "tier": "REALISTIC",
+   "scientific": "Real captured sky (clear, high contrast, sun about 40 deg). Pure sky: lower hemisphere is a neutral fill, so the region terrain provides the ground.",
+   "vetting": {
+    "licence": "CC0, no attribution required (credit given anyway).",
+    "safety": "Downloaded from dl.polyhaven.org (official CDN); md5 matches the Poly Haven API; sha256 in provenance.json.",
+    "technical": "Radiance .hdr, unclipped sun (EVs 22). Use 2k for PMREM env lighting, 4k only for a visible sky backdrop.",
+    "scientific": "Clear dry afternoon sky, plausible for a Tunisian summer afternoon (captured in South Africa, highveld).",
+    "visual": "Neutral white balance (5313 K). Pair with a directional sun light matched to the HDRI sun direction for crisp shadows."
+   },
+   "status": "adopted",
+   "sha256Original": "eb46647d93c8c76150f06802de7198a77739e9b9f72c13afc5db269de62f342a",
+   "bytesOptimised": 21891439
+  },
+  {
+   "id": "env.hdri.studio_dark",
+   "slot": "env.hdri",
+   "title": "Studio Small 03",
+   "author": "Greg Zaal, Poly Haven",
+   "sourceUrl": "https://polyhaven.com/a/studio_small_03",
+   "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/studio_small_03_4k.hdr",
+   "version": "Poly Haven, published 2018-04-02, downloaded 2026-11-21 (md5 verified)",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://polyhaven.com/license",
+   "attribution": "HDRI: Studio Small 03 by Greg Zaal, Poly Haven (CC0)",
+   "originalPath": "assets/original/env.hdri.studio_dark/studio_small_03_4k.hdr",
+   "optimisedPath": [
+    "assets/optimised/env.hdri.studio_dark/studio_small_03_2k.hdr",
+    "assets/optimised/env.hdri.studio_dark/studio_small_03_4k.hdr"
+   ],
+   "triangles": 0,
+   "textures": [
+    "equirect RGBE .hdr 2k",
+    "equirect RGBE .hdr 4k"
+   ],
+   "animations": [],
+   "tier": "ILLUSTRATIVE",
+   "scientific": "Photo studio with dark surroundings and one large softbox key: a lighting rig, not a place. For the body, cell and virion scenes and asset previews.",
+   "vetting": {
+    "licence": "CC0.",
+    "safety": "Official Poly Haven CDN, md5 verified.",
+    "technical": "Radiance .hdr 2k and 4k. Do not show as background; use for reflections and image-based lighting only, with a dark gradient backdrop.",
+    "scientific": "n/a (lighting only).",
+    "visual": "High-contrast key plus dark fill gives the clinical, instrument-like look for the anatomy cutaway; rotate the environment to place the softbox as a rim light."
+   },
+   "status": "adopted",
+   "sha256Original": "b3a6ae365559247a45ce667a6c3806bb6d2c8f7b6af3a89cc2c38ddc47806d9c",
+   "bytesOptimised": 32730748
+  },
+  {
+   "id": "env.hdri.sunset",
+   "slot": "env.hdri",
+   "title": "Qwantani Sunset (Pure Sky)",
+   "author": "Greg Zaal (photography), Jarod Guest (processing), Poly Haven",
+   "sourceUrl": "https://polyhaven.com/a/qwantani_sunset_puresky",
+   "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_sunset_puresky_4k.hdr",
+   "version": "Poly Haven, published 2025-09-12, downloaded 2026-11-21 (md5 verified)",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://polyhaven.com/license",
+   "attribution": "HDRI: Qwantani Sunset by Greg Zaal and Jarod Guest, Poly Haven (CC0)",
+   "originalPath": "assets/original/env.hdri.sunset/qwantani_sunset_puresky_4k.hdr",
+   "optimisedPath": [
+    "assets/optimised/env.hdri.sunset/qwantani_sunset_puresky_2k.hdr",
+    "assets/optimised/env.hdri.sunset/qwantani_sunset_puresky_4k.hdr"
+   ],
+   "triangles": 0,
+   "textures": [
+    "equirect RGBE .hdr 2k",
+    "equirect RGBE .hdr 4k"
+   ],
+   "animations": [],
+   "tier": "REALISTIC",
+   "scientific": "Real captured warm low sun with light cloud. Same location series as the afternoon sky, so the two can be cross-faded for a time-of-day transition (dusk is peak Culex biting time).",
+   "vetting": {
+    "licence": "CC0.",
+    "safety": "Official Poly Haven CDN, md5 verified.",
+    "technical": "Radiance .hdr 2k and 4k.",
+    "scientific": "Warm sunset; use for the dusk biting scene.",
+    "visual": "Warm 5303 K; keep exposure tone-mapped with ACES or AgX; matches the afternoon HDRI in horizon and haze."
+   },
+   "status": "adopted",
+   "sha256Original": "10ac5a0327925511e17fb0b6d903899265ffbb2b4a5ebdc9c66abec38778eddb",
+   "bytesOptimised": 21062504
+  },
+  {
+   "id": "anatomy.pns",
+   "slot": "anatomy.pns",
+   "title": "Peripheral nervous system: cranial nerves, plexuses, limb nerves, roots, spinal ganglia, sympathetic trunk",
+   "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
+   "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+   "downloadUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/6c7f9016bd5899ac8edafd31b9900c151df42ed6/Resources/Models/FBX/NervousSystem100.fbx",
+   "version": "git commit 6c7f9016bd5899ac8edafd31b9900c151df42ed6, fetched 2026-12-11",
+   "licence": "CC-BY-SA-4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for the Global Digital Twin (selection of the peripheral nervous system, unit conversion, welding, decimation, materials); this derivative is shared under CC BY-SA 4.0.",
+   "originalPath": [
+    "assets/original/anatomy.zanatomy/NervousSystem100.fbx"
+   ],
+   "sha256Original": {
+    "NervousSystem100.fbx": "3ea1aad64956cad27348a27b8fb50494b7cc307c6bc77bee0810ec2a67dff2b1"
+   },
+   "optimisedPath": "assets/optimised/anatomy.pns/anatomy.pns.glb",
+   "builder": "assets/tools/build_pns.mjs (three.js FBXLoader in Node, gltf-transform weld, meshopt simplify, reorder, quantize, EXT_meshopt_compression)",
+   "triangles": 295194,
+   "structures": 255,
+   "structureGroups": "cranial_nerves, autonomic, brachial_plexus, lumbar_plexus, sacral_plexus, thoracic_nerves, cervical_nerves, spinal_roots, ganglia",
+   "textures": [],
+   "animations": [],
+   "tier": "REALISTIC",
+   "scientific": "Adult peripheral nervous system from the BodyParts3D/Z-Anatomy atlas, same reference body and frame as anatomy.body and anatomy.cns. Used for the nerve conduction study (median, ulnar, tibial, fibular, sural), the signal propagation overlay and the paralysis map of West Nile poliomyelitis.",
+   "usage": "One node per structure, named with its anatomical name and .l / .r for side; extras {structure, group, side, source}. Metres, +Y up, feet at y=0, faces +Z, the body's left is +x. Overlays anatomy.body and anatomy.cns with no transform. Needs MeshoptDecoder.",
+   "vetting": {
+    "licence": "CC BY-SA 4.0, same source file and commit as anatomy.cns (already vetted). The derived GLB stays CC BY-SA 4.0 with the attribution above.",
+    "safety": "FBX fetched from raw.githubusercontent.com at the pinned commit, sha256 matches the value recorded for anatomy.cns, parsed with three.js FBXLoader as data only.",
+    "technical": "255 mesh nodes, 295194 triangles after simplification with a 0.04 percent error bound; about 1.7 MB.",
+    "scientific": "Atlas geometry. Nerves are drawn as tubes of their gross course; fascicles and fibre diameters are not represented in the mesh and come from the conduction model instead.",
+    "visual": "Not yet reviewed in the app."
+   },
+   "status": "adopted",
+   "bytesOptimised": 1705892,
+   "sha256Optimised": "88440a454193576181a5f444c3781396c4821ad6dfeb69a1eb23196f0a634d61"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Poly Haven pure-sky alternatives (kloofendal_43d_clear_puresky, pizzo_pernice_puresky, belfast_sunset_puresky, citrus_orchard_road_puresky, studio_small_09)",
+   "url": "https://polyhaven.com/hdris",
+   "reason": "Good CC0 HDRIs but not chosen: the Qwantani pair shares one horizon and haze so afternoon and sunset can be cross-faded; studio_small_09 is a white cyclorama (too bright for the dark body scene)."
+  },
+  {
+   "name": "three.js example Horse, Parrot, Flamingo, Stork",
+   "url": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf",
+   "reason": "Low-poly stylised; excluded by the brief."
+  },
+  {
+   "name": "Quaternius, Kenney, Poly Pizza animal packs",
+   "url": "https://quaternius.com",
+   "reason": "Stylised low-poly; excluded by the brief."
+  },
+  {
+   "name": "Khronos sample Fox, CesiumMan, BrainStem; three.js Xbot",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+   "reason": "Stylised or test assets; excluded by the brief."
+  },
+  {
+   "name": "Sketchfab low-poly or toon horses (abhayexe 2.9k faces, Ravenlilli, flairetic)",
+   "url": "https://sketchfab.com/search?q=horse&type=models",
+   "reason": "Low-poly or toon style."
+  },
+  {
+   "name": "Sketchfab 'Sparrow - Quirky Series' (omabuarts)",
+   "url": "https://sketchfab.com/search?q=sparrow&type=models",
+   "reason": "Stylised cartoon."
+  },
+  {
+   "name": "Sketchfab house sparrow by bcbirds",
+   "url": "https://sketchfab.com/3d-models/192c2ebb106f4c78aa2f6d0dfe2d7880",
+   "reason": "CC BY-NC; MIT and CC BY options exist."
+  },
+  {
+   "name": "Smithsonian 3D 'Cher Ami' (homing pigeon)",
+   "url": "https://3d.si.edu/",
+   "reason": "CC0 and high quality, but a pigeon (not a passerine) in a taxidermy pose; possible extra urban bird."
+  },
+  {
+   "name": "Minecraft-style mosquito; 'Mosquito in amber'",
+   "url": "https://sketchfab.com/search?q=mosquito&type=models",
+   "reason": "Stylised, or embedded in amber."
+  },
+  {
+   "name": "Mendeley dataset 10.17632/29j8hgkkxk (mosquito mouthparts)",
+   "url": "https://data.mendeley.com/datasets/29j8hgkkxk",
+   "reason": "Printable mouthpart teaching model, not a whole insect."
+  },
+  {
+   "name": "Rocketbox Professions avatars (uniforms), Male_Adult_19/21 (Gulf dress), Female_Adult_10/16 (niqab, burqa)",
+   "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars",
+   "reason": "Uniforms or dress not typical of rural northern Tunisia."
+  }
+ ],
+ "humanTodo": [
+  {
+   "slot": "creature.horse",
+   "url": "https://sketchfab.com/3d-models/bd71883bad9845389ef4ec2801004801",
+   "author": "CreativeMachine",
+   "licence": "CC BY 4.0",
+   "why": "'Horse Rig': rigged realistic horse, about 42k faces; best CC BY rigged option for a hero close-up. Clips can be re-authored with anim_horse.py after mapping bone names.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.horse",
+   "url": "https://sketchfab.com/3d-models/b08743c2c4734fb98a4e0a2f5767c318",
+   "author": "ayanahmadbutt",
+   "licence": "CC BY 4.0",
+   "why": "'Animated Rigged Horse With Saddle': rigged and animated, about 32k faces; remove the saddle for a farm horse.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.horse",
+   "url": "https://sketchfab.com/3d-models/924e04bb60924da69a8986cfbbbbab91",
+   "author": "rt699448",
+   "licence": "CC BY 4.0",
+   "why": "'Midnight Black Horse': 1.2M-face static sculpt; only for a static hero still (needs retopology and a rig to animate).",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.horse",
+   "url": "https://sketchfab.com/3d-models/65d6a70a6721495f938c93e80a5998e4",
+   "author": "WildMesh_3D",
+   "licence": "CC BY-NC 4.0 (FLAG: non-commercial only)",
+   "why": "'HORSE - Realistic 3D Model (DEMO FREE)': realistic, 82k faces, 2 animations. Use only if the project stays non-commercial.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.bird",
+   "url": "https://sketchfab.com/3d-models/7e9bda5d969641618adc24e1edc4cf91",
+   "author": "s8819296",
+   "licence": "CC BY 4.0",
+   "why": "'European Robin - Perched 3D Bird': photoreal perched passerine (1.95M faces, decimate to about 50k); a robin, a common winter visitor in Tunisia.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.bird",
+   "url": "https://sketchfab.com/3d-models/bb7cbf097231481788b06a2a062e32b0",
+   "author": "arribadaclub",
+   "licence": "CC BY 4.0",
+   "why": "'Pardal Domestico / House Sparrow': static house sparrow, about 10k faces; alternative perched look.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.mosquito",
+   "url": "https://sketchfab.com/3d-models/a7d44e3097f241ab9fa6c8dbf666db06",
+   "author": "nferre53",
+   "licence": "CC BY 4.0",
+   "why": "'Culex pipiens': the right species (main WNV vector in Tunisia), about 197k faces. First choice for the hero mosquito; animate wings with a bone or vertex-shader oscillation.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.mosquito",
+   "url": "https://sketchfab.com/3d-models/4de94358a40d4155a4ffa37183d7e73f",
+   "author": "janinny",
+   "licence": "CC BY 4.0",
+   "why": "'Culex quinquefasciatus': very detailed (970k faces), also a WNV vector; decimate to about 100k.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.mosquito",
+   "url": "https://sketchfab.com/3d-models/ea6f101a533d4cbf97258a7d105ddc59",
+   "author": "CMBC",
+   "licence": "CC BY 4.0",
+   "why": "'Mosquito - insect': clean generic mosquito, 127k faces; fallback if the Culex models fail vetting.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.mosquito",
+   "url": "https://sketchfab.com/3d-models/120237636bc14d6fa28dbd86b1095c42",
+   "author": "herenciablanes",
+   "licence": "CC BY 4.0",
+   "why": "'MOSQUITO': 96k faces with 1 animation (flight); useful if a ready wing-beat is wanted.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  },
+  {
+   "slot": "creature.mosquito",
+   "url": "https://sketchfab.com/3d-models/23e2e8fc30ea43599dd1711f541394bf",
+   "author": "etainproject",
+   "licence": "CC BY 4.0",
+   "why": "'Aedes aegypti - Adult female - CT Scan': micro-CT geometry, 51k faces. Wrong genus for WNV, but an excellent proportion reference.",
+   "steps": [
+    "Log in to sketchfab.com (free account).",
+    "Open the model page; check the licence badge (CC BY or CC0) and note the author and title.",
+    "Download the glTF (or original FBX) archive.",
+    "Unzip into a new folder assets/original/<assetId>/ and leave it untouched; record sha256 (certutil -hashfile <file> SHA256) in assets/tools/provenance.json.",
+    "Run the matching builder (build_animals.py or optimise_glb.py) and preview_asset.py; add the manifest entry with attribution 'Title by Author (Sketchfab), CC BY 4.0'."
+   ]
+  }
+ ]
 }
