@@ -9,6 +9,7 @@ import { AboutPanel } from './panels/About';
 import { ModelCardPanel } from './panels/ModelCard';
 import { CreditsPanel } from './panels/Credits';
 import { HealthPanel } from './panels/Health';
+import { NeuroLabPanel } from './panels/NeuroLab';
 
 const TITLES: Record<Exclude<Panel, 'none'>, string> = {
   inspect: 'panel.inspect',
@@ -19,6 +20,7 @@ const TITLES: Record<Exclude<Panel, 'none'>, string> = {
   credits: 'panel.credits',
   health: 'panel.health',
   layers: 'panel.layers',
+  neurolab: 'panel.neurolab',
 };
 
 export function SidePanel() {
@@ -49,6 +51,7 @@ export function SidePanel() {
         {p === 'modelcard' && <ModelCardPanel />}
         {p === 'credits' && <CreditsPanel />}
         {p === 'health' && <HealthPanel />}
+        {p === 'neurolab' && <NeuroLabPanel />}
       </div>
     </aside>
   );

@@ -223,7 +223,7 @@ async function loadOptionalViews(engine: Engine) {
   }
   try {
     const mod = await import('./scales/body/index');
-    const body = await mod.createBodyView({ renderer: engine.renderer, quality: engine.quality, assetBase: './models' });
+    const body = await mod.createBodyView({ renderer: engine.renderer, quality: engine.quality, assetBase: './models', dataBase: DATA_BASE });
     engine.addView(body);
     runtime.body = body;
   } catch (e) {

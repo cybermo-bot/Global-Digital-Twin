@@ -38,6 +38,7 @@ export function App() {
       else if (e.key === 'a') panel.value = panel.value === 'sentinel' ? 'none' : 'sentinel';
       else if (e.key === 'i') panel.value = panel.value === 'inspect' ? 'none' : 'inspect';
       else if (e.key === 'l') panel.value = panel.value === 'layers' ? 'none' : 'layers';
+      else if (e.key === 'e') panel.value = panel.value === 'neurolab' ? 'none' : 'neurolab';
       else if (e.key === 'm') panel.value = panel.value === 'modelcard' ? 'none' : 'modelcard';
       else if (e.key === 'b') theme.value = theme.value === 'bright' ? 'night' : 'bright';
       else if (e.key === 'h') theme.value = theme.value === 'contrast' ? 'night' : 'contrast';

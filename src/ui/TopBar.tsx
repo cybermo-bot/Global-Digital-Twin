@@ -1,7 +1,7 @@
 import { t, applyLanguage } from '../i18n/i18n';
 import { lang, llmAvailable, online, panel, theme, quality, autoQuality, fps, type Panel, type Theme, type Lang, type Quality } from '../state/store';
 
-const NAV: Panel[] = ['whatif', 'sentinel', 'layers', 'about', 'modelcard'];
+const NAV: Panel[] = ['whatif', 'neurolab', 'sentinel', 'layers', 'about', 'modelcard'];
 
 export function TopBar() {
   return (

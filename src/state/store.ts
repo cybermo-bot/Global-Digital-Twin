@@ -18,7 +18,7 @@ export type Lang = 'en' | 'fr' | 'ar';
 export type Theme = 'night' | 'bright' | 'contrast';
 export type Quality = 'ultra' | 'high' | 'medium' | 'low';
 export type Mode = 'explore' | 'presenter' | 'demo' | 'attract' | 'kiosk';
-export type Panel = 'none' | 'inspect' | 'whatif' | 'sentinel' | 'about' | 'modelcard' | 'credits' | 'health' | 'layers';
+export type Panel = 'none' | 'inspect' | 'whatif' | 'sentinel' | 'about' | 'modelcard' | 'credits' | 'health' | 'layers' | 'neurolab';
 
 export type LayerId =
   | 'mosquito'
