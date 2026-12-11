@@ -22,6 +22,7 @@ import { Legend } from './Legend';
 import { Caption } from './Caption';
 import { probeServer } from '../sentinel/server';
 import { online } from '../state/store';
+import { installTourControls } from './tour';
 
 export function App() {
   // The optional local server: Claude for Ask Sentinel and phone voting. Checked again when the network returns.
@@ -39,6 +40,9 @@ export function App() {
       window.removeEventListener('offline', down);
     };
   }, []);
+
+  // Demo Mode, and the attract loop with a kiosk reset when the page is opened with ?mode=kiosk.
+  useEffect(() => installTourControls(new URLSearchParams(location.search).get('mode') === 'kiosk'), []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

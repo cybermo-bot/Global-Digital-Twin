@@ -39,6 +39,9 @@ export function AboutPanel() {
             <kbd>B</kbd> {t('theme.bright')}, <kbd>H</kbd> {t('theme.contrast')}, <kbd>P</kbd> {t('about.key.presenter')}
           </li>
           <li>
+            <kbd>D</kbd> {t('about.key.demo')}
+          </li>
+          <li>
             <kbd>Esc</kbd> {t('panel.close')}
           </li>
         </ul>
