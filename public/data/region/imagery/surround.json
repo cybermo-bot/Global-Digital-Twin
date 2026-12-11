@@ -1,0 +1,14 @@
+{
+ "file": "region/imagery/surround.jpg",
+ "bbox": [
+  -2.0,
+  28.0,
+  22.0,
+  46.0
+ ],
+ "width": 1092,
+ "height": 820,
+ "crs": "EPSG:4326",
+ "source": "planet/earth_day_16k.jpg (see SOURCES.md)",
+ "origin": "NW corner, row 0 north"
+}
