@@ -12,8 +12,7 @@
 // Everything the view shows comes from src/neuro (models) and src/neuro/subject.ts (which person).
 
 import * as THREE from 'three';
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { gltfLoader } from '../../render/loaders';
 import { HDRLoader } from 'three/examples/jsm/loaders/HDRLoader.js';
 import type { FrameInfo, QualitySettings, View } from '../../render/engine';
 import { FOV, bodyWeight, smoother } from '../../render/spine';
@@ -266,8 +265,7 @@ export async function createBodyView(opts: BodyViewOptions): Promise<View & Reco
   const fill = new THREE.HemisphereLight('#dfe8e4', '#1a2224', 0.35);
   scene.add(key, rim, fill);
 
-  const loader = new GLTFLoader();
-  loader.setMeshoptDecoder(MeshoptDecoder);
+  const loader = gltfLoader(renderer);
   const client = neuroClient();
   const [bodyGltf, cnsGltf, pnsGltf, connectome] = await Promise.all([
     loader.loadAsync(`${assetBase}/anatomy.body/anatomy.body.glb`),
