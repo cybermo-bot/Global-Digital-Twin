@@ -1,19 +1,7 @@
 import { t } from '../i18n/i18n';
-import { layer, theme, zoom, type LayerId } from '../state/store';
-import { PALETTES, RAMPS } from './palette';
+import { layer, theme, zoom } from '../state/store';
+import { LAYER_RAMP, PALETTES, RAMPS } from './palette';
 
-const LAYER_RAMP: Record<LayerId, keyof typeof RAMPS | null> = {
-  mosquito: 'sand',
-  infectiousMosquito: 'rose',
-  birdInfection: 'rose',
-  humanCases: 'rose',
-  horseInfection: 'rose',
-  suitability: 'sand',
-  population: 'salt',
-  habitat: 'sand',
-  ndvi: 'salt',
-  none: null,
-};
 
 type GlyphState = 'S' | 'E' | 'I' | 'R' | 'V' | 'Dead';
 

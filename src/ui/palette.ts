@@ -5,7 +5,7 @@
 //   contrast: lightness intentionally above the normal band for maximum separation on black (CVD dE 20).
 // Susceptible is the recessive neutral class. Vaccinated uses the immune hue plus a ringed glyph.
 
-import type { Theme } from '../state/store';
+import type { LayerId, Theme } from '../state/store';
 
 export interface StatePalette {
   S: string;
@@ -65,6 +65,20 @@ export const RAMPS = {
 } as const;
 
 export type RampId = keyof typeof RAMPS;
+
+/** Which ramp each map layer uses (shared by the legend and the terrain overlay). */
+export const LAYER_RAMP: Record<LayerId, RampId | null> = {
+  mosquito: 'sand',
+  infectiousMosquito: 'rose',
+  birdInfection: 'rose',
+  humanCases: 'rose',
+  horseInfection: 'rose',
+  suitability: 'sand',
+  population: 'salt',
+  habitat: 'sand',
+  ndvi: 'salt',
+  none: null,
+};
 
 export function hexToRgb(hex: string): [number, number, number] {
   const h = hex.replace('#', '');
