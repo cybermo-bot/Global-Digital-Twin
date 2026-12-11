@@ -1,0 +1,791 @@
+{
+  "meta": {
+    "version": "1",
+    "updated": "2026-12-11",
+    "notes": "Parameters of the nervous system twin (brain network, haemodynamics, EEG, myelinated axon, nerve conduction study, West Nile link). Same schema as data/parameters.json. CITED values carry the source and the place in it. ASSUMED values are modelling choices with a reason. CALIBRATED values are set by the tests named in location, against the target named in source."
+  },
+  "citations": {
+    "jansen1995": {
+      "authors": "Jansen BH, Rit VG",
+      "year": 1995,
+      "title": "Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns",
+      "journal": "Biological Cybernetics",
+      "volume": "73",
+      "pages": "357-366",
+      "doi": "10.1007/BF00199471",
+      "url": "https://doi.org/10.1007/BF00199471",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "hagmann2008": {
+      "authors": "Hagmann P, Cammoun L, Gigandet X, Meuli R, Honey CJ, Wedeen VJ, Sporns O",
+      "year": 2008,
+      "title": "Mapping the structural core of human cerebral cortex",
+      "journal": "PLoS Biology",
+      "volume": "6",
+      "pages": "e159",
+      "doi": "10.1371/journal.pbio.0060159",
+      "url": "https://doi.org/10.1371/journal.pbio.0060159",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "sanzleon2013": {
+      "authors": "Sanz Leon P, Knock SA, Woodman MM, Domide L, Mersmann J, McIntosh AR, Jirsa V",
+      "year": 2013,
+      "title": "The Virtual Brain: a simulator of primate brain network dynamics",
+      "journal": "Frontiers in Neuroinformatics",
+      "volume": "7",
+      "pages": "10",
+      "doi": "10.3389/fninf.2013.00010",
+      "url": "https://doi.org/10.3389/fninf.2013.00010",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "hashemi2026": {
+      "authors": "Hashemi M, et al. (senior author Jirsa V)",
+      "year": 2026,
+      "title": "Principles and operation of virtual brain twins",
+      "journal": "IEEE Reviews in Biomedical Engineering",
+      "volume": "19",
+      "pages": "111-139",
+      "doi": "10.1109/RBME.2025.3562951",
+      "url": "https://doi.org/10.1109/RBME.2025.3562951",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "friston2003": {
+      "authors": "Friston KJ, Harrison L, Penny W",
+      "year": 2003,
+      "title": "Dynamic causal modelling",
+      "journal": "NeuroImage",
+      "volume": "19",
+      "pages": "1273-1302",
+      "doi": "10.1016/S1053-8119(03)00202-7",
+      "url": "https://doi.org/10.1016/S1053-8119(03)00202-7",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "jasper1958": {
+      "authors": "Jasper HH",
+      "year": 1958,
+      "title": "The ten-twenty electrode system of the International Federation",
+      "journal": "Electroencephalography and Clinical Neurophysiology",
+      "volume": "10",
+      "pages": "371-375",
+      "doi": "",
+      "url": "",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "chiu1979": {
+      "authors": "Chiu SY, Ritchie JM, Rogart RB, Stagg D",
+      "year": 1979,
+      "title": "A quantitative description of membrane currents in rabbit myelinated nerve",
+      "journal": "The Journal of Physiology",
+      "volume": "292",
+      "pages": "149-166",
+      "doi": "10.1113/jphysiol.1979.sp012843",
+      "url": "https://doi.org/10.1113/jphysiol.1979.sp012843",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "sweeney1987": {
+      "authors": "Sweeney JD, Mortimer JT, Durand D",
+      "year": 1987,
+      "title": "Modeling of mammalian myelinated nerve for functional neuromuscular stimulation",
+      "journal": "Proceedings of the 9th Annual Conference of the IEEE Engineering in Medicine and Biology Society",
+      "volume": "",
+      "pages": "1577-1578",
+      "doi": "",
+      "url": "",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "mcintyre2002": {
+      "authors": "McIntyre CC, Richardson AG, Grill WM",
+      "year": 2002,
+      "title": "Modeling the excitability of mammalian nerve fibers: influence of afterpotentials on the recovery cycle",
+      "journal": "Journal of Neurophysiology",
+      "volume": "87",
+      "pages": "995-1006",
+      "doi": "10.1152/jn.00353.2001",
+      "url": "https://doi.org/10.1152/jn.00353.2001",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "hursh1939": {
+      "authors": "Hursh JB",
+      "year": 1939,
+      "title": "Conduction velocity and diameter of nerve fibers",
+      "journal": "American Journal of Physiology",
+      "volume": "127",
+      "pages": "131-139",
+      "doi": "10.1152/ajplegacy.1939.127.1.131",
+      "url": "https://doi.org/10.1152/ajplegacy.1939.127.1.131",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "rushton1951": {
+      "authors": "Rushton WAH",
+      "year": 1951,
+      "title": "A theory of the effects of fibre size in medullated nerve",
+      "journal": "The Journal of Physiology",
+      "volume": "115",
+      "pages": "101-122",
+      "doi": "10.1113/jphysiol.1951.sp004655",
+      "url": "https://doi.org/10.1113/jphysiol.1951.sp004655",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "chen2016": {
+      "authors": "Chen S, Andary M, Buschbacher R, Del Toro D, Smith B, So Y, Zimmermann K, Dillingham TR",
+      "year": 2016,
+      "title": "Electrodiagnostic reference values for upper and lower limb nerve conduction studies in adult populations",
+      "journal": "Muscle and Nerve",
+      "volume": "54",
+      "pages": "371-377",
+      "doi": "10.1002/mus.25203",
+      "url": "https://doi.org/10.1002/mus.25203",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "song2023": {
+      "authors": "Song X, et al.",
+      "year": 2023,
+      "title": "Motor unit number estimation of four upper and lower extremity muscles in healthy adults using MScanFit",
+      "journal": "Frontiers in Human Neuroscience",
+      "volume": "16",
+      "pages": "1078848",
+      "doi": "10.3389/fnhum.2022.1078848",
+      "url": "https://doi.org/10.3389/fnhum.2022.1078848",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "sejvar2003": {
+      "authors": "Sejvar JJ, Leis AA, Stokic DS, Van Gerpen JA, Marfin AA, Webb R, Haddad MB, Tierney BC, Slavinski SA, Polk JL, Dostrow V, Winkelmann M, Petersen LR",
+      "year": 2003,
+      "title": "Acute flaccid paralysis and West Nile virus infection",
+      "journal": "Emerging Infectious Diseases",
+      "volume": "9",
+      "pages": "788-793",
+      "doi": "10.3201/eid0907.030129",
+      "url": "https://doi.org/10.3201/eid0907.030129",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "hayes2005": {
+      "authors": "Hayes EB, Sejvar JJ, Zaki SR, Lanciotti RS, Bode AV, Campbell GL",
+      "year": 2005,
+      "title": "Virology, pathology, and clinical manifestations of West Nile virus disease",
+      "journal": "Emerging Infectious Diseases",
+      "volume": "11",
+      "pages": "1174-1179",
+      "doi": "10.3201/eid1108.050289b",
+      "url": "https://doi.org/10.3201/eid1108.050289b",
+      "accessed": "2026-12-11",
+      "openAccess": true
+    },
+    "guarner2004": {
+      "authors": "Guarner J, Shieh WJ, Hunter S, Paddock CD, Morken T, Campbell GL, Marfin AA, Zaki SR",
+      "year": 2004,
+      "title": "Clinicopathologic study and laboratory diagnosis of 23 cases with West Nile virus encephalomyelitis",
+      "journal": "Human Pathology",
+      "volume": "35",
+      "pages": "983-990",
+      "doi": "10.1016/j.humpath.2004.04.008",
+      "url": "https://doi.org/10.1016/j.humpath.2004.04.008",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "parsons2019": {
+      "authors": "Parsons AM, et al.",
+      "year": 2019,
+      "title": "Electroencephalography in West Nile virus neuroinvasive disease",
+      "journal": "Journal of Clinical Neurophysiology",
+      "volume": "36",
+      "pages": "135-140",
+      "doi": "",
+      "url": "",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    },
+    "geddes1967": {
+      "authors": "Geddes LA, Baker LE",
+      "year": 1967,
+      "title": "The specific resistance of biological material: a compendium of data for the biomedical engineer and physiologist",
+      "journal": "Medical and Biological Engineering",
+      "volume": "5",
+      "pages": "271-293",
+      "doi": "10.1007/BF02474537",
+      "url": "https://doi.org/10.1007/BF02474537",
+      "accessed": "2026-12-11",
+      "openAccess": false
+    }
+  },
+  "parameters": {
+    "neuro.jr.A": {
+      "value": 3.25,
+      "unit": "mV",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Maximum amplitude of the excitatory postsynaptic potential."
+    },
+    "neuro.jr.B": {
+      "value": 22,
+      "unit": "mV",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Maximum amplitude of the inhibitory postsynaptic potential."
+    },
+    "neuro.jr.a": {
+      "value": 100,
+      "unit": "1/s",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Inverse time constant of the excitatory synaptic kernel (10 ms)."
+    },
+    "neuro.jr.b": {
+      "value": 50,
+      "unit": "1/s",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Inverse time constant of the inhibitory synaptic kernel (20 ms)."
+    },
+    "neuro.jr.C": {
+      "value": 135,
+      "unit": "dimensionless",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Average number of synapses between populations; C1 = C, C2 = 0.8 C, C3 = C4 = 0.25 C."
+    },
+    "neuro.jr.e0": {
+      "value": 2.5,
+      "unit": "1/s",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Half the maximum firing rate of the sigmoid (2 e0 = 5 per second)."
+    },
+    "neuro.jr.v0": {
+      "value": 6,
+      "unit": "mV",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Potential at half maximum firing rate."
+    },
+    "neuro.jr.r": {
+      "value": 0.56,
+      "unit": "1/mV",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 2 and table 1 (standard parameter set)",
+      "note": "Steepness of the sigmoid."
+    },
+    "neuro.jr.pMin": {
+      "value": 120,
+      "unit": "pulses/s",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 3",
+      "note": "Lower bound of the uniformly distributed external input that produces alpha-like activity."
+    },
+    "neuro.jr.pMax": {
+      "value": 320,
+      "unit": "pulses/s",
+      "status": "CITED",
+      "source": "jansen1995",
+      "location": "Section 3",
+      "note": "Upper bound of the external input."
+    },
+    "neuro.jr.noiseHoldMs": {
+      "value": 1,
+      "unit": "ms",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "The external input is redrawn every millisecond and held in between, so the noise does not depend on the integration step."
+    },
+    "neuro.net.speed": {
+      "value": 6,
+      "unit": "m/s",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Mean conduction speed of cortico-cortical axons used to turn tract lengths into delays. Network models of this kind commonly use values between 3 and 10 m/s.",
+      "range": [
+        3,
+        10
+      ]
+    },
+    "neuro.net.G": {
+      "value": 30,
+      "unit": "dimensionless",
+      "status": "CALIBRATED",
+      "source": null,
+      "location": "tests/neuro.test.ts",
+      "note": "Global coupling: the long-range input of a node is G times the strength-weighted mean firing rate of its delayed inputs. Calibrated on the 66-region network (200 s of simulated BOLD, repetition time 0.72 s): the correlation between simulated functional connectivity and structural connectivity rises from 0 without coupling to 0.41 at G = 30 and falls again above 40, while every node keeps its alpha rhythm (10.3 Hz).",
+      "range": [
+        10,
+        60
+      ]
+    },
+    "neuro.net.dtMs": {
+      "value": 0.5,
+      "unit": "ms",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Integration step (Heun). The fastest kernel has a 10 ms time constant, so 0.5 ms keeps the error small."
+    },
+    "neuro.bold.kappa": {
+      "value": 0.65,
+      "unit": "1/s",
+      "status": "CITED",
+      "source": "friston2003",
+      "location": "Hemodynamic model, prior expectations (table 1)",
+      "note": "Rate of signal decay."
+    },
+    "neuro.bold.gamma": {
+      "value": 0.41,
+      "unit": "1/s",
+      "status": "CITED",
+      "source": "friston2003",
+      "location": "Hemodynamic model, prior expectations (table 1)",
+      "note": "Rate of flow-dependent elimination."
+    },
+    "neuro.bold.tau": {
+      "value": 0.98,
+      "unit": "s",
+      "status": "CITED",
+      "source": "friston2003",
+      "location": "Hemodynamic model, prior expectations (table 1)",
+      "note": "Haemodynamic transit time."
+    },
+    "neuro.bold.alpha": {
+      "value": 0.32,
+      "unit": "dimensionless",
+      "status": "CITED",
+      "source": "friston2003",
+      "location": "Hemodynamic model, prior expectations (table 1)",
+      "note": "Grubb's exponent."
+    },
+    "neuro.bold.rho": {
+      "value": 0.34,
+      "unit": "dimensionless",
+      "status": "CITED",
+      "source": "friston2003",
+      "location": "Hemodynamic model, prior expectations (table 1)",
+      "note": "Resting oxygen extraction fraction."
+    },
+    "neuro.bold.V0": {
+      "value": 0.02,
+      "unit": "dimensionless",
+      "status": "CITED",
+      "source": "friston2003",
+      "location": "Hemodynamic model, prior expectations (table 1)",
+      "note": "Resting blood volume fraction. Output coefficients k1 = 7 rho, k2 = 2, k3 = 2 rho - 0.2."
+    },
+    "neuro.bold.epsilon": {
+      "value": 0.5,
+      "unit": "dimensionless",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Neuronal efficacy: how strongly the relative change of a node's firing rate drives the vasodilatory signal."
+    },
+    "neuro.eeg.conductivity": {
+      "value": 0.33,
+      "unit": "S/m",
+      "status": "ASSUMED",
+      "source": "geddes1967",
+      "location": "",
+      "note": "One homogeneous conductivity for brain, skull and scalp (infinite medium). A real head model has a low conductivity skull layer; this one only keeps the geometry of the 10-20 montage."
+    },
+    "neuro.eeg.scalpOffsetMm": {
+      "value": 12,
+      "unit": "mm",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Electrodes sit on a sphere this far outside the cortex bounding sphere (skull plus scalp)."
+    },
+    "neuro.eeg.targetAlphaUv": {
+      "value": 40,
+      "unit": "microvolt",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Typical peak-to-peak amplitude of a waking posterior alpha rhythm. The forward model gives relative units; the display gain is set so a healthy run reaches this amplitude at O1 and O2."
+    },
+    "neuro.eeg.gain": {
+      "value": 0.000915,
+      "unit": "microvolt per lead-field unit",
+      "status": "DERIVED",
+      "source": null,
+      "location": "",
+      "note": "Display scale from lead-field units to microvolts. Derived from a healthy run of the 998-region network (seed 5, 6 s after 1.5 s of warm-up): O1 had an RMS of 1.545e4 lead-field units, and a sinusoid with 40 microvolts peak to peak has an RMS of 14.1 microvolts. Checked by a test."
+    },
+    "neuro.enc.slowing": {
+      "value": 0.38,
+      "unit": "dimensionless",
+      "status": "CALIBRATED",
+      "source": "parsons2019",
+      "location": "Abstract (31 of 35 recordings with generalised slowing)",
+      "note": "Fractional reduction of the synaptic rate constants a and b per unit of CNS inflammation, standing for diffuse encephalopathy (the area of each postsynaptic potential is kept, so only the timing slows). Calibrated so the peak inflammation of a neuroinvasive course that recovers (about 0.92 in the reference run) brings the dominant frequency from about 9.5 Hz to about 6 Hz, in the theta band: the generalised slowing reported in most EEGs of West Nile neuroinvasive disease.",
+      "range": [
+        0.2,
+        0.7
+      ]
+    },
+    "neuro.enc.drive": {
+      "value": 0.6,
+      "unit": "dimensionless",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Fractional loss of external (thalamic) drive per unit of deep grey matter neuron loss."
+    },
+    "neuro.tropism.anteriorHorn": {
+      "value": 1.0,
+      "unit": "relative",
+      "status": "ASSUMED",
+      "source": "guarner2004",
+      "location": "Results",
+      "note": "Most affected: anterior horn cells of the spinal cord (poliomyelitis-like flaccid paralysis). Relative weights are a qualitative reading of the pathology series, not measured fractions."
+    },
+    "neuro.tropism.brainstem": {
+      "value": 0.9,
+      "unit": "relative",
+      "status": "ASSUMED",
+      "source": "guarner2004",
+      "location": "Results",
+      "note": "Brainstem (medulla, pons) heavily involved."
+    },
+    "neuro.tropism.deepGrey": {
+      "value": 0.7,
+      "unit": "relative",
+      "status": "ASSUMED",
+      "source": "hayes2005",
+      "location": "Pathology",
+      "note": "Deep grey nuclei: thalamus and basal ganglia."
+    },
+    "neuro.tropism.cerebellum": {
+      "value": 0.5,
+      "unit": "relative",
+      "status": "ASSUMED",
+      "source": "hayes2005",
+      "location": "Pathology",
+      "note": "Cerebellum (Purkinje cells) involved in some cases."
+    },
+    "neuro.tropism.cortex": {
+      "value": 0.15,
+      "unit": "relative",
+      "status": "ASSUMED",
+      "source": "hayes2005",
+      "location": "Pathology",
+      "note": "Cerebral cortex less often involved."
+    },
+    "neuro.tropism.whiteMatter": {
+      "value": 0.1,
+      "unit": "relative",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "White matter rarely involved."
+    },
+    "neuro.afp.probability": {
+      "value": 0.13,
+      "unit": "probability",
+      "status": "CITED",
+      "source": "hayes2005",
+      "location": "Clinical manifestations",
+      "note": "Share of neuroinvasive cases with acute flaccid paralysis; drawn once per agent with its own random stream."
+    },
+    "neuro.afp.asymmetry": {
+      "value": 0.7,
+      "unit": "dimensionless",
+      "status": "ASSUMED",
+      "source": "sejvar2003",
+      "location": "Results",
+      "note": "Weakness is usually asymmetric. The less affected side gets this fraction less damage, at random which side."
+    },
+    "neuro.axon.cmNode": {
+      "value": 2.5,
+      "unit": "uF/cm2",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Nodal membrane capacitance."
+    },
+    "neuro.axon.gNa": {
+      "value": 1445,
+      "unit": "mS/cm2",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Maximum nodal sodium conductance (CRRSS kinetics, m squared h, at 37 C)."
+    },
+    "neuro.axon.gL": {
+      "value": 128,
+      "unit": "mS/cm2",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Nodal leak conductance. Mammalian nodes have almost no fast potassium current (Chiu et al. 1979), repolarisation comes from sodium inactivation and leak."
+    },
+    "neuro.axon.ENa": {
+      "value": 115,
+      "unit": "mV above rest",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Sodium reversal potential relative to rest."
+    },
+    "neuro.axon.EL": {
+      "value": -0.01,
+      "unit": "mV above rest",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Leak reversal potential relative to rest."
+    },
+    "neuro.axon.Vrest": {
+      "value": -80,
+      "unit": "mV",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Resting potential."
+    },
+    "neuro.axon.rhoA": {
+      "value": 54.7,
+      "unit": "ohm cm",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Axoplasmic resistivity."
+    },
+    "neuro.axon.nodeLengthUm": {
+      "value": 1.5,
+      "unit": "um",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Length of a node of Ranvier."
+    },
+    "neuro.axon.gRatio": {
+      "value": 0.7,
+      "unit": "dimensionless",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Axon diameter over fibre diameter, close to the optimum predicted by Rushton (1951)."
+    },
+    "neuro.axon.internodeRatio": {
+      "value": 100,
+      "unit": "dimensionless",
+      "status": "CITED",
+      "source": "sweeney1987",
+      "location": "Model description",
+      "note": "Internode length over fibre diameter (after Hursh 1939 and Rushton 1951)."
+    },
+    "neuro.axon.cMyelinLamella": {
+      "value": 0.1,
+      "unit": "uF/cm2 per lamella membrane",
+      "status": "CITED",
+      "source": "mcintyre2002",
+      "location": "Table 1",
+      "note": "Myelin capacitance per lamella membrane. Lamellae are in series, so the sheath capacitance falls with the number of membranes."
+    },
+    "neuro.axon.gMyelinLamella": {
+      "value": 1,
+      "unit": "mS/cm2 per lamella membrane",
+      "status": "CITED",
+      "source": "mcintyre2002",
+      "location": "Table 1",
+      "note": "Myelin conductance per lamella membrane."
+    },
+    "neuro.axon.lamellaPeriodNm": {
+      "value": 17,
+      "unit": "nm",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Thickness of one myelin period (two membranes), used to count lamellae from the sheath thickness."
+    },
+    "neuro.axon.cmAxolemma": {
+      "value": 1,
+      "unit": "uF/cm2",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Capacitance of bare internodal axolemma, used once myelin is lost."
+    },
+    "neuro.axon.gAxolemma": {
+      "value": 0.1,
+      "unit": "mS/cm2",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Leak conductance of bare internodal axolemma, few sodium channels outside the node."
+    },
+    "neuro.ncs.apbMotorUnits": {
+      "value": 135,
+      "unit": "motor units",
+      "status": "CITED",
+      "source": "song2023",
+      "location": "Results (MScanFit MUNE, abductor pollicis brevis, 134.9 plus or minus 37.4, n = 24)",
+      "note": "Number of motor units in the median-innervated abductor pollicis brevis."
+    },
+    "neuro.ncs.motorDiameterUm": {
+      "value": 9.2,
+      "unit": "um",
+      "status": "CALIBRATED",
+      "source": "chen2016",
+      "location": "Median motor conduction velocity",
+      "note": "Effective mean fibre diameter of the abductor pollicis brevis motor axons at the model's 37 C kinetics. Real alpha motor axons are thicker, but limbs are cooler than 37 C during a study and the model has no temperature correction, so the diameter is set to give a forearm conduction velocity near 56 m/s (normal limit 49 m/s) and a distal latency near 3.4 ms (limit 4.5 ms).",
+      "range": [
+        10,
+        16
+      ]
+    },
+    "neuro.ncs.motorDiameterSdUm": {
+      "value": 0.8,
+      "unit": "um",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Spread of motor fibre diameters within the pool."
+    },
+    "neuro.ncs.sensoryDiameterUm": {
+      "value": 8.4,
+      "unit": "um",
+      "status": "CALIBRATED",
+      "source": "chen2016",
+      "location": "Median sensory conduction velocity",
+      "note": "Effective mean diameter of the large digit 2 sensory fibres, set the same way: onset latency near 2.6 ms over 14 cm (limit 3.3 ms), onset velocity near 54 m/s (limit 43 m/s).",
+      "range": [
+        8,
+        14
+      ]
+    },
+    "neuro.ncs.sensoryDiameterSdUm": {
+      "value": 0.8,
+      "unit": "um",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Spread of sensory fibre diameters."
+    },
+    "neuro.ncs.sensoryFibres": {
+      "value": 400,
+      "unit": "fibres",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Number of fibres summed for the sensory nerve action potential (a representative sample, scaled by the calibration)."
+    },
+    "neuro.ncs.distalMm": {
+      "value": 80,
+      "unit": "mm",
+      "status": "CITED",
+      "source": "chen2016",
+      "location": "Methods",
+      "note": "Distance from the wrist stimulation point to the recording electrode on abductor pollicis brevis."
+    },
+    "neuro.ncs.forearmMm": {
+      "value": 220,
+      "unit": "mm",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Distance between the elbow and wrist stimulation points."
+    },
+    "neuro.ncs.sensoryMm": {
+      "value": 140,
+      "unit": "mm",
+      "status": "CITED",
+      "source": "chen2016",
+      "location": "Methods",
+      "note": "Distance from wrist stimulation to the ring electrode on digit 2 (antidromic)."
+    },
+    "neuro.ncs.residualLatencyMs": {
+      "value": 2.0,
+      "unit": "ms",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Extra distal delay not explained by the forearm velocity: terminal axon slowing, the neuromuscular junction and muscle fibre conduction."
+    },
+    "neuro.ncs.cmapTargetMv": {
+      "value": 9,
+      "unit": "mV",
+      "status": "ASSUMED",
+      "source": "chen2016",
+      "location": "Median motor amplitude (lower limit 4.1 mV)",
+      "note": "Healthy compound muscle action potential the motor unit sizes are scaled to."
+    },
+    "neuro.ncs.snapTargetUv": {
+      "value": 30,
+      "unit": "microvolt",
+      "status": "ASSUMED",
+      "source": "chen2016",
+      "location": "Median sensory amplitude (lower limit 13 microvolt peak to peak)",
+      "note": "Healthy sensory nerve action potential the fibre contributions are scaled to."
+    },
+    "neuro.ncs.muapSigmaMs": {
+      "value": 1.6,
+      "unit": "ms",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Width of the surface motor unit potential, modelled as the first Hermite-Rodriguez function."
+    },
+    "neuro.ncs.sfapSigmaMs": {
+      "value": 0.35,
+      "unit": "ms",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Width of a single fibre contribution to the sensory potential."
+    },
+    "neuro.ncs.sproutTauDays": {
+      "value": 30,
+      "unit": "days",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Time constant of collateral reinnervation: surviving motor units adopt orphaned muscle fibres and grow."
+    },
+    "neuro.ncs.sproutMax": {
+      "value": 2.5,
+      "unit": "fold",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Largest enlargement of a surviving motor unit by reinnervation. Kept modest because weakness after West Nile poliomyelitis often persists."
+    },
+    "neuro.afp.hornLoss": {
+      "value": 0.8,
+      "unit": "fraction",
+      "status": "ASSUMED",
+      "source": "sejvar2003",
+      "location": "Results (reduced or absent CMAPs in weak limbs)",
+      "note": "Motor neuron loss reached in the anterior horn segments of a paralysed limb, following the time course of the CNS neuron loss. The pool-average loss of the within-host model is smaller because it averages over the whole CNS."
+    },
+    "neuro.afp.armShare": {
+      "value": 0.5,
+      "unit": "probability",
+      "status": "ASSUMED",
+      "source": null,
+      "location": "",
+      "note": "Chance that the paralysis involves an arm (cervical segments) rather than a leg (lumbar segments). The study shown is the median nerve of that side."
+    }
+  }
+}
