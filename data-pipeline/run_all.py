@@ -16,7 +16,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 STEPS = ["01_weather", "02_dem", "03_landcover", "04_population", "05_livestock", "06_ndvi", "07_osm",
-         "08_village", "09_sentinel2", "10_planet", "11_birds", "90_grid", "95_quality", "99_manifest"]
+         "08_village", "09_sentinel2", "10_planet", "11_birds", "12_masks",
+         "13_surround", "90_grid", "95_quality", "99_manifest"]
 
 
 def main(argv):

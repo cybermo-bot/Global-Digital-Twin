@@ -5,11 +5,11 @@ ifeq ($(OS),)
 PY := .venv/bin/python
 endif
 
-STEPS = weather dem landcover population livestock ndvi osm village sentinel2 planet birds grid quality manifest
+STEPS = weather dem landcover population livestock ndvi osm village sentinel2 planet birds masks surround grid quality manifest
 
 .PHONY: all venv $(STEPS) clean-bundle
 
-all: weather dem landcover population livestock ndvi osm village sentinel2 planet birds grid quality manifest
+all: $(STEPS)
 
 venv:
 	py -3.10 -m venv .venv || python3.10 -m venv .venv
@@ -37,6 +37,10 @@ planet:
 	$(PY) 10_planet.py
 birds:
 	$(PY) 11_birds.py
+masks: dem osm village
+	$(PY) 12_masks.py
+surround: planet
+	$(PY) 13_surround.py
 grid:
 	$(PY) 90_grid.py
 quality: grid
