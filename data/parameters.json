@@ -1576,15 +1576,15 @@
       ]
     },
     "mosq.K0": {
-      "value": 5000000.0,
+      "value": 1000.0,
       "unit": "larvae per km2 of larval habitat (H_i)",
       "status": "CALIBRATED",
       "source": null,
-      "location": null,
-      "note": "FREE PARAMETER, model spec section 10. Sets the absolute scale of the mosquito population and therefore the absolute number of human cases, so it must be fitted to the Tunisian case magnitudes in data/calibration/tunisia_wnv_cases.json rather than read from a paper. Initial guess 5e6 larvae per km2 of actual water surface, that is 5 larvae per m2 of habitat, a density that is modest for productive Culex habitat (urban catch basins routinely hold far more per unit area, open marsh margins far fewer). The wide range reflects genuine ignorance: vary it over two orders of magnitude during calibration.",
+      "location": "scripts/calibrate.ts, results in data/calibration/calibration_run.json and docs/calibration.md",
+      "note": "FREE PARAMETER, model spec section 10, fitted by grid search (scripts/calibrate.ts) against the regional human case counts of the 2012, 2018 and 2023 outbreaks, the zero counts of seven quiet years and the week of peak onset, on real weather, three random seeds per point. Best value 1000; the score falls off steeply on both sides (700 and 1500 score far worse, and 3000 or more gives hundreds to thousands of regional cases every year). The first guess was 5e6, which produced about 27,000 reported regional cases in 2018 against 6 observed and a peak in May instead of late September. READ THIS VALUE AS AN EFFECTIVE SCALE, NOT A FIELD DENSITY: 1000 larvae per km2 of habitat is about one larva per 1000 m2, far below anything measured in Culex breeding sites. The fit is telling us that something else in the chain from habitat to bites on birds is overstated (habitat area from the land cover masks, the share of bites taken on birds, bird density, or vector competence at the Tunisian strain), and K0 is absorbing it. See docs/calibration.md.",
       "range": [
-        100000.0,
-        100000000.0
+        700.0,
+        1500.0
       ]
     },
     "mosq.dispersal.dailyFraction": {
@@ -1896,15 +1896,15 @@
       ]
     },
     "bird.migration.prevalence": {
-      "value": 0.01,
+      "value": 0.002,
       "unit": "fraction of arriving migrant bird agents that are infectious on arrival",
       "status": "CALIBRATED",
       "source": null,
-      "location": null,
-      "note": "FREE PARAMETER, model spec section 10, and the main switch controlling whether a season ignites. Initial guess 0.01 (1 percent of arriving migrants infectious). Grounding for the order of magnitude: barhoumi2025 found a minimum infection rate of 1.5 percent in Tunisian mosquito pools in a non-epidemic year, and monastiri2018 tested 70 bird sera in the Tunisian Sahel and found WNV RNA in exactly one (a domestic mallard), 0 of 47 migratory birds being positive, which sets a loose upper bound on migrant prevalence but on a sample far too small to estimate from. Calibrate against outbreak versus quiet years over 2010 to 2025. Note this parameter is only weakly identifiable on its own: it trades off directly against bird.migration.agentWeight and bird.migration.passagePerSeason, since only their product sets the number of infectious arrivals.",
+      "location": "scripts/calibrate.ts, results in data/calibration/calibration_run.json and docs/calibration.md",
+      "note": "FREE PARAMETER, model spec section 10, fitted jointly with mosq.K0 by grid search (scripts/calibrate.ts). Best value 0.002 (0.2 percent of arriving migrant agents infectious); 0.004 scores almost as well, 0.001 clearly worse because too few seasons ignite at all. Order of magnitude grounding from before the fit still holds: barhoumi2025 found a minimum infection rate of 1.5 percent in Tunisian mosquito pools in a non-epidemic year, and monastiri2018 found 0 of 47 migratory birds positive in the Sahel, a loose upper bound on a small sample. Only weakly identifiable on its own: it trades off against bird.migration.agentWeight and bird.migration.passagePerSeason, which were held at their first values.",
       "range": [
-        0.0005,
-        0.05
+        0.001,
+        0.004
       ]
     },
     "bird.migration.agentWeight": {

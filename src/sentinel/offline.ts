@@ -130,15 +130,15 @@ const S: Record<string, Record<Lang, string>> = {
     fr: 'La Tunisie a déclaré {obs} cas de virus du Nil occidental en {year}, à l’échelle nationale. Cette simulation donne {rep} cas déclarés pour la seule région de Tunis, {verdict}',
     ar: 'أبلغت تونس عن {obs} حالة من فيروس غرب النيل سنة {year} على المستوى الوطني. تعطي هذه المحاكاة {rep} حالة مبلّغ عنها لمنطقة تونس وحدها، {verdict}',
   },
-  verdictClose: {
-    en: 'which is the same order of size, as it should be for the region that reports most cases.',
-    fr: 'soit le même ordre de grandeur, comme attendu pour la région qui déclare le plus de cas.',
-    ar: 'أي نفس رتبة الحجم، كما هو متوقع للمنطقة التي تسجل أكثر الحالات.',
+  verdictBelow: {
+    en: 'which fits: this region has never been the centre of a Tunisian epidemic, and it gave 6 of the 49 confirmed cases in 2018. The model was calibrated to those regional counts.',
+    fr: 'ce qui est cohérent : cette région n’a jamais été le foyer d’une épidémie tunisienne, et elle a donné 6 des 49 cas confirmés en 2018. Le modèle a été calibré sur ces chiffres régionaux.',
+    ar: 'وهذا منسجم: لم تكن هذه المنطقة يوما بؤرة وباء في تونس، وقد سجلت 6 من 49 حالة مؤكدة سنة 2018. تمت معايرة النموذج على هذه الأرقام الجهوية.',
   },
   verdictFar: {
-    en: 'so the absolute numbers are off and are best read as relative, to compare scenarios.',
-    fr: 'les chiffres absolus s’en écartent donc et se lisent plutôt en relatif, pour comparer des scénarios.',
-    ar: 'فالأرقام المطلقة بعيدة عنها، والأفضل قراءتها نسبيا لمقارنة السيناريوهات.',
+    en: 'more than the whole country reported, so read the absolute numbers as relative and use them to compare scenarios.',
+    fr: 'plus que le pays entier, donc lisez les chiffres absolus en relatif, pour comparer des scénarios.',
+    ar: 'أي أكثر مما سجلته البلاد كلها، فالأفضل قراءة الأرقام نسبيا لمقارنة السيناريوهات.',
   },
   observedNone: {
     en: 'There is no official count for {year} in the calibration file.',
@@ -297,7 +297,7 @@ export function answerOffline(question: string, ctx: TwinContext, lang: Lang): A
       const o = ctx.observed;
       if (!o || o.humanCasesReported === null) return { text: fill('observedNone', lang, { year: String(y) }), basis: ['data/calibration/tunisia_wnv_cases.json'] };
       const ratio = s.humanReported / Math.max(1, o.humanCasesReported);
-      const verdict = fill(ratio > 0.2 && ratio < 2 ? 'verdictClose' : 'verdictFar', lang, {});
+      const verdict = fill(ratio <= 1 ? 'verdictBelow' : 'verdictFar', lang, {});
       return { text: fill('observed', lang, { obs: o.humanCasesReported, year: String(y), rep: Math.round(s.humanReported), verdict }), basis: ['data/calibration/tunisia_wnv_cases.json'] };
     }
     default:
