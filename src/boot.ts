@@ -42,11 +42,12 @@ async function getJson<T>(path: string): Promise<T> {
   return (await r.json()) as T;
 }
 
-export function defaultScenario(year: number): Scenario {
+/** The season as it happened. `seed` picks one of its possible runs (?seed= in the address). */
+export function defaultScenario(year: number, seed = 20180601): Scenario {
   return {
     id: 'baseline',
     label: 'As it happened',
-    seed: 20180601,
+    seed,
     year,
     climate: { dT: 0, rainFactor: 1 },
     surveillance: { deadBird: false },
@@ -117,7 +118,8 @@ export async function boot(params: URLSearchParams) {
     runtime.zones = info?.zones ?? [];
     bootProgress.value = 0.35;
 
-    const scenario = defaultScenario(year);
+    const seedParam = Number(params.get('seed'));
+    const scenario = defaultScenario(year, Number.isInteger(seedParam) && seedParam > 0 ? seedParam : undefined);
     baseline.value = scenario;
     const budget = QUALITY[quality.value].agentBudget;
     runtime.agents = sampleAgents(

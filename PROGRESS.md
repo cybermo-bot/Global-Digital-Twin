@@ -1,22 +1,19 @@
 # Progress
 
-## Status: Phase 0 (setup and research) in progress, Phase 2 (simulation core) started. Paused at a usage limit on 2026-11-21.
+## Status, 11 December 2026
 
-## Done
-- Repo scaffold, git init, Vite + TypeScript + Preact + three.js deps installed and pinned (package.json).
-- docs/model-spec.md: full model contract, including parameter keys.
-- data-pipeline/region.json: region bbox, 96 x 80 grid, landmarks, village candidates.
-- Simulation core in src/sim/ (typechecks clean): rng.ts (seeded, common random numbers keyed by seed/cell/day/channel), traits.ts (Briere/quadratic thermal curves, photoperiod), types.ts, model.ts (daily season run: Culex stages with EIP, diapause, birds SEIR, migrant ABM, horses, humans with age-specific outcomes, surveillance, interventions, costs), migrants.ts, zones.ts, world.ts (grid.json to World), agents.ts (display agents rank-mapped to cell histories).
-- tests/fixtures.ts (TEST-ONLY values).
+All five scales, the nervous system twin, the panels, Ask Sentinel, phone voting, the guided tour, kiosk mode and the landing page are built on the branch `claude/nervous-system-twin`. The outbreak model is calibrated against the Tunisian record. `npm run check` and `npm run build` pass (54 tests). Nothing has been visually reviewed yet, because screenshots could not be taken from the build environment.
 
-## Stopped mid-way (partial output may exist on disk, check before redoing)
-- Literature research agent: data/parameters.json, data/sources/literature.json, data/calibration/*, data/planet/*, docs/research/wnv-tunisia.md. It had CDC outcome numbers, a WOAH PDF and Badr 2025 in hand.
-- Data pipeline agent: data-pipeline/* scripts, venv, cache; it was starting the weather step.
-- Asset agent: assets/**, ASSETS.md, docs/research/asset-search.md; it was starting HDRI downloads.
+## Built
 
-## Next, in order
-1. Inspect what the three agents left on disk; relaunch each with its original brief (see the conversation, or rewrite from model-spec.md) telling it to resume, not restart.
-2. Write tests/model.test.ts (determinism, CRN, conservation, intervention direction, agent consistency), run `npm test`.
-3. src/sim/params.ts (parameters.json to ModelParams), within-host model (Banerjee et al. 2016), worker.ts.
-4. Phase 3 app: zoom spine (planet, region, village, individual, body) in one three.js renderer.
-5. Then phases 4 to 7 per SENTINEL_PROMPT.md.
+- **Outbreak model** (`src/sim`): Culex life cycle with thermal traits and diapause, resident and migrant birds, horses, people with age-specific outcomes, surveillance, interventions and costs, on real weather. Calibrated in `docs/calibration.md`.
+- **Within-host model** (`src/sim/withinhost.ts`): blood and CNS virus, immune response and neuron loss for one person.
+- **Nervous system twin** (`src/neuro`): virtual brain on the Hagmann connectome, EEG, myelinated axon, nerve conduction study, BOLD and functional connectivity. See `docs/nervous-system-twin.md`.
+- **Views** (`src/scales`): planet with relief, night lights, clouds and migrant flows; region terrain with Sentinel-2 imagery and map layers; Raoued village with every OSM building; the individual; the body with the cortex, spinal cord, peripheral nerves and EEG electrodes.
+- **Panels** (`src/ui/panels`): inspect, what-if with comparison and audience vote, map layers, Ask Sentinel, NeuroLab, model card with backtest and parameter search, credits, system health, about. English, French and Arabic.
+- **Stage**: guided Demo Mode (D), presenter mode (P), attract loop and kiosk reset (`?mode=kiosk`), phone voting page, local server with the Claude proxy, landing page.
+- **Provenance**: every parameter, dataset and asset has a source or an ASSUMED label, checked by `npm run check:sources`; `SOURCES.md`, `ASSETS.md` and the in-app credits are generated from the same files.
+
+## Not done
+
+See `CUT_LIST.md` for what the original brief asked for and is not built, and `HUMAN_TODO.md` for what needs a decision or a check from you.
