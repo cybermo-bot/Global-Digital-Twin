@@ -1,0 +1,1101 @@
+{
+ "generated": "2026-12-11",
+ "assets": [
+  {
+   "id": "anatomy.body",
+   "title": "Body shell (skin) with skull, mandible, teeth, hyoid and vertebral column",
+   "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
+   "licence": "CC-BY-SA-4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for Sentinel (selection, decimation, materials, skin regions welded into one surface); this derivative is shared under CC BY-SA 4.0.",
+   "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+   "usage": "Nodes: Body > Skin (one mesh 'Skin'), Skull (each cranial bone, Mandible, Hyoid bone), Teeth (each tooth), Vertebral column (each vertebra, sacrum, coccyx). extras {structure, group, side, source} on every mesh; groups skin, skull, teeth, vertebral_column. Same frame as anatomy.cns (metres, +Y up, feet at y=0, faces +Z, height about 1.75 m). Render Skin as a translucent or fresnel shell; the skin is anatomically complete (includes external genitalia), so keep it translucent or crop below the chest in public-facing views."
+  },
+  {
+   "id": "anatomy.cns",
+   "title": "Central nervous system cutaway set (brain, spinal cord, meninges, circle of Willis, dural sinuses)",
+   "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
+   "licence": "CC-BY-SA-4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for Sentinel (selection, decimation, materials, derived meninges envelopes); this derivative is shared under CC BY-SA 4.0.",
+   "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+   "usage": "One glTF node per structure, named with its anatomical name (suffix .l / .r for side). Each mesh node carries extras {structure, group, side, source}; groups: cortex:<lobe>, white_matter, basal_nuclei, diencephalon, hippocampus, ventricles, cerebellum, brainstem, spinal_cord, cranial_nerves, meninges, arteries, dural_sinuses. Parent empties: CNS > Cerebral cortex, Cerebral white matter, Basal nuclei, Diencephalon, Ventricles, Cerebellum, Brainstem, Spinal cord, Cranial nerves, Meninges, Arteries, Dural venous sinuses. Materials are untextured PBR (doubleSided) so clipping planes show inner faces; tint per group at runtime for highlighting. Same body frame as anatomy.body (metres, +Y up, feet at y=0, faces +Z): the brain sits at about y 1.53 to 1.72 m, so the two files overlay without transforms."
+  },
+  {
+   "id": "creature.bird.rocketbox_sparrow",
+   "title": "Rocketbox Bird_Sparrow_01 (rigged, procedural clips)",
+   "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Bird_Sparrow_01",
+   "usage": null
+  },
+  {
+   "id": "creature.horse.rocketbox_brown",
+   "title": "Rocketbox Horse_Brown_01 (rigged, procedural clips)",
+   "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_Brown_01",
+   "usage": null
+  },
+  {
+   "id": "creature.horse.rocketbox_lightbrown",
+   "title": "Rocketbox Horse_LightBrown_01 (rigged, procedural clips)",
+   "author": "Microsoft Rocketbox library (Rocketbox Studios GmbH / Microsoft Research); clips by the Sentinel asset pipeline",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558). Animation clips authored procedurally for Sentinel (assets/tools/anim_*.py).",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Horse_LightBrown_01",
+   "usage": null
+  },
+  {
+   "id": "creature.human.female_adult_06",
+   "title": "Rocketbox Female_Adult_06",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_06",
+   "usage": null
+  },
+  {
+   "id": "creature.human.female_adult_14",
+   "title": "Rocketbox Female_Adult_14",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_14",
+   "usage": null
+  },
+  {
+   "id": "creature.human.female_teen_02",
+   "title": "Rocketbox Female_Child_02",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Female_Child_02",
+   "usage": null
+  },
+  {
+   "id": "creature.human.male_adult_15",
+   "title": "Rocketbox Male_Adult_15",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_15",
+   "usage": null
+  },
+  {
+   "id": "creature.human.male_adult_20",
+   "title": "Rocketbox Male_Adult_20",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20",
+   "usage": null
+  },
+  {
+   "id": "creature.human.male_child_01",
+   "title": "Rocketbox Male_Child_01",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Children/Male_Child_01",
+   "usage": null
+  },
+  {
+   "id": "creature.human.male_elder_03",
+   "title": "Rocketbox Male_Adult_03",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03",
+   "usage": null
+  },
+  {
+   "id": "creature.human.male_farmer_01",
+   "title": "Rocketbox Wood_Male_01",
+   "author": "Microsoft Rocketbox Avatar Library (Rocketbox Studios GmbH / Microsoft Research)",
+   "licence": "MIT",
+   "licenceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+   "attribution": "Avatars and animations: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT licence (Gonzalez-Franco et al. 2020, Frontiers in Virtual Reality, doi:10.3389/frvir.2020.561558)",
+   "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Wood_Male_01",
+   "usage": null
+  },
+  {
+   "id": "env.hdri.clear_afternoon",
+   "title": "Qwantani Afternoon (Pure Sky)",
+   "author": "Greg Zaal (photography), Jarod Guest (processing), Poly Haven",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://polyhaven.com/license",
+   "attribution": "HDRI: Qwantani Afternoon by Greg Zaal and Jarod Guest, Poly Haven (CC0)",
+   "sourceUrl": "https://polyhaven.com/a/qwantani_afternoon_puresky",
+   "usage": null
+  },
+  {
+   "id": "env.hdri.studio_dark",
+   "title": "Studio Small 03",
+   "author": "Greg Zaal, Poly Haven",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://polyhaven.com/license",
+   "attribution": "HDRI: Studio Small 03 by Greg Zaal, Poly Haven (CC0)",
+   "sourceUrl": "https://polyhaven.com/a/studio_small_03",
+   "usage": null
+  },
+  {
+   "id": "env.hdri.sunset",
+   "title": "Qwantani Sunset (Pure Sky)",
+   "author": "Greg Zaal (photography), Jarod Guest (processing), Poly Haven",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://polyhaven.com/license",
+   "attribution": "HDRI: Qwantani Sunset by Greg Zaal and Jarod Guest, Poly Haven (CC0)",
+   "sourceUrl": "https://polyhaven.com/a/qwantani_sunset_puresky",
+   "usage": null
+  },
+  {
+   "id": "anatomy.pns",
+   "title": "Peripheral nervous system: cranial nerves, plexuses, limb nerves, roots, spinal ganglia, sympathetic trunk",
+   "author": "Z-Anatomy (Gauthier Kervyn, Lluis Vinent), from BodyParts3D (DBCLS)",
+   "licence": "CC-BY-SA-4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Z-Anatomy by Gauthier Kervyn and Lluis Vinent (CC BY-SA 4.0, https://www.z-anatomy.com), based on BodyParts3D, Copyright 2008 Database Center for Life Science (DBCLS), CC BY-SA 2.1 JP. Modified for the Global Digital Twin (selection of the peripheral nervous system, unit conversion, welding, decimation, materials); this derivative is shared under CC BY-SA 4.0.",
+   "sourceUrl": "https://github.com/LluisV/Z-Anatomy/tree/6c7f9016bd5899ac8edafd31b9900c151df42ed6",
+   "usage": "One node per structure, named with its anatomical name and .l / .r for side; extras {structure, group, side, source}. Metres, +Y up, feet at y=0, faces +Z, the body's left is +x. Overlays anatomy.body and anatomy.cns with no transform. Needs MeshoptDecoder."
+  }
+ ],
+ "datasets": [
+  {
+   "id": "copernicus-dem-glo30",
+   "title": "Copernicus DEM GLO-30 (30 m digital surface model), tiles N36E009, N36E010, N37E009, N37E010",
+   "provider": "European Space Agency / Copernicus, hosted on AWS Open Data (copernicus-dem-30m)",
+   "licence": "Copernicus DEM GLO-30 public licence (free for any use, attribution required)",
+   "attribution": "Produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+   "url": "https://copernicus-dem-30m.s3.amazonaws.com/",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "esa-worldcover-2021-v200",
+   "title": "ESA WorldCover 10 m 2021 v200, tile N36E009",
+   "provider": "European Space Agency (ESA) WorldCover consortium, hosted on AWS Open Data",
+   "licence": "CC BY 4.0",
+   "attribution": "(c) ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Zanaga et al. 2022, doi:10.5281/zenodo.7254221",
+   "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36E009_Map.tif",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "fao-glw4-2015",
+   "title": "FAO Gridded Livestock of the World v4 (GLW 4), 2015, horses, cattle, sheep, goats, dasymetric 5 arc-minute layers",
+   "provider": "FAO (Food and Agriculture Organization of the United Nations), Harvard Dataverse",
+   "licence": "CC0 1.0 (as published on Harvard Dataverse)",
+   "attribution": "Gilbert M., Nicolas G., Cinardi G., Van Boeckel T.P., Vanwambeke S.O., Wint G.R.W., Robinson T.P. (2018) Global distribution data for cattle, buffaloes, horses, sheep, goats, pigs, chickens and ducks in 2010. Sci. Data 5:180227. GLW 4 (2015) layers published by FAO on Harvard Dataverse; DOIs horses: doi:10.7910/DVN/JJGCTX, cattle: doi:10.7910/DVN/LHBICE, sheep: doi:10.7910/DVN/VZOYHM, goats: doi:10.7910/DVN/YYG6ET",
+   "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JJGCTX",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "gbif-occurrences-migrants",
+   "title": "GBIF monthly occurrence counts for Ciconia ciconia, Hirundo rustica, Oriolus oriolus on a 5 degree grid (20-60 N, 20 W-45 E)",
+   "provider": "GBIF occurrence search API (month facet)",
+   "licence": "Per dataset: CC_BY_4_0 (4678067 records), CC_BY_NC_4_0 (3074389 records), CC0_1_0 (1157040 records)",
+   "attribution": "GBIF.org (2026-11-21) GBIF Occurrence Search, taxon keys 2481912, 9515886, 2488949",
+   "url": "https://api.gbif.org/v1/occurrence/search",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "gbif-occurrences-region",
+   "title": "GBIF occurrence records of peridomestic and wetland birds in the region",
+   "provider": "GBIF (Global Biodiversity Information Facility), occurrence search API",
+   "licence": "Per dataset: http://creativecommons.org/licenses/by-nc/4.0/legalcode (294 records), http://creativecommons.org/licenses/by/4.0/legalcode (5793 records), http://creativecommons.org/publicdomain/zero/1.0/legalcode (10 records)",
+   "attribution": "GBIF.org (2026-11-21) GBIF Occurrence Search, https://www.gbif.org/occurrence/search?decimal_latitude=36.55,37.35&decimal_longitude=9.4,10.6&has_coordinate=true&has_geospatial_issue=false&taxon_key=5231190&taxon_key=5231209&taxon_key=5229490&taxon_key=10676018&taxon_key=2482468&taxon_key=2495414&taxon_key=2489099&taxon_key=2490719&taxon_key=2480922&taxon_key=2480872&taxon_key=2480830&taxon_key=4352332&taxon_key=2498056",
+   "url": "https://api.gbif.org/v1/occurrence/search",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "geoboundaries-tun-adm1",
+   "title": "geoBoundaries gbOpen Tunisia ADM1 (24 governorates), build Dec 12 2023",
+   "provider": "geoBoundaries (William & Mary geoLab); boundary source OpenStreetMap / Wambacher",
+   "licence": "ODbL 1.0 (as stated by geoBoundaries for this boundary, derived from OpenStreetMap)",
+   "attribution": "geoBoundaries (Runfola et al. 2020, PLoS ONE 15(4): e0231866); boundary data (c) OpenStreetMap contributors, ODbL",
+   "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/TUN/ADM1/geoBoundaries-TUN-ADM1.geojson",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "ins-rgph-2024",
+   "title": "INS Tunisia, Recensement General de la Population et de l'Habitat 2024, population by sector, age and sex",
+   "provider": "Institut National de la Statistique (INS), Tunisia",
+   "licence": "Public official statistics published by INS; reuse with citation of the source (no explicit open licence stated on the page)",
+   "attribution": "Source: Institut National de la Statistique, Tunisie, RGPH 2024",
+   "url": "https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Population_Secteur_Age_Sexe_Dynamique.xlsx",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "modis-mod13q1-v061",
+   "title": "MODIS/Terra Vegetation Indices 16-Day L3 Global 250 m SIN Grid, MOD13Q1 v061 (tile h18v05)",
+   "provider": "NASA LP DAAC (Didan 2021, doi:10.5067/MODIS/MOD13Q1.061), accessed as COGs from the Microsoft Planetary Computer",
+   "licence": "NASA EOSDIS data: no restrictions on use (public domain); cite the DOI",
+   "attribution": "Didan, K. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061. NASA EOSDIS Land Processes DAAC. doi:10.5067/MODIS/MOD13Q1.061. Accessed via Microsoft Planetary Computer.",
+   "url": "https://planetarycomputer.microsoft.com/dataset/modis-13Q1-061",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "nasa-power-daily",
+   "title": "NASA POWER daily point data (cross-check only)",
+   "provider": "NASA Langley Research Center, POWER project",
+   "licence": "Public domain (NASA data, no restrictions); POWER asks for acknowledgement",
+   "attribution": "These data were obtained from the NASA Langley Research Center (LaRC) POWER Project funded through the NASA Earth Science/Applied Science Program.",
+   "url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "natural-earth-10m-land",
+   "title": "Natural Earth 10 m physical land polygons (ne_10m_land)",
+   "provider": "Natural Earth (naturalearthdata.com), via the official natural-earth-vector GitHub repository",
+   "licence": "Public domain",
+   "attribution": "Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.",
+   "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "open-meteo-era5-land",
+   "title": "Open-Meteo historical weather API: ERA5-Land daily temperature and humidity, ERA5 daily precipitation",
+   "provider": "Open-Meteo.com, data from ECMWF ERA5-Land and ERA5 (Copernicus Climate Change Service)",
+   "licence": "CC BY 4.0 (Open-Meteo); ERA5 and ERA5-Land under the Copernicus licence (free use with attribution)",
+   "attribution": "Weather data by Open-Meteo.com (CC BY 4.0). Contains modified Copernicus Climate Change Service information 2026 (ERA5, ERA5-Land; Hersbach et al. 2020; Munoz-Sabater et al. 2021). Neither the European Commission nor ECMWF is responsible for any use of this information.",
+   "url": "https://archive-api.open-meteo.com/v1/archive",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "osm-overpass-region",
+   "title": "OpenStreetMap features for the region (water, wetlands, rivers, coastline, protected areas, places, major roads)",
+   "provider": "OpenStreetMap contributors, via the Overpass API (overpass-api.de)",
+   "licence": "ODbL 1.0",
+   "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+   "url": "https://overpass-api.de/api/interpreter",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "osm-overpass-village",
+   "title": "OpenStreetMap features for the village box (Raoued, 3 km x 3 km)",
+   "provider": "OpenStreetMap contributors, via the Overpass API",
+   "licence": "ODbL 1.0",
+   "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+   "url": "https://overpass-api.de/api/interpreter",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "sentinel2-l2a-earth-search",
+   "title": "Sentinel-2 L2A surface reflectance, 2025-09-01 and 2026-05-19, MGRS tiles 32SNF, 32SNG, 32SPF, 32SPG",
+   "provider": "ESA Copernicus Sentinel-2, COGs on AWS (sentinel-cogs), indexed by Element84 Earth Search STAC v1",
+   "licence": "Copernicus Sentinel data terms (free, full and open; attribution required)",
+   "attribution": "Contains modified Copernicus Sentinel data 2025 / Contains modified Copernicus Sentinel data 2026",
+   "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "worldpop-global2-r2025a-2024",
+   "title": "WorldPop Global2 R2025A v1 constrained population counts, Tunisia, 2024, 100 m",
+   "provider": "WorldPop, School of Geography and Environmental Science, University of Southampton",
+   "licence": "CC BY 4.0",
+   "attribution": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025 Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00839",
+   "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/TUN/v1/100m/constrained/tun_pop_2024_CN_100m_R2025A_v1.tif",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "nasa-bmng-july-topo-bathy",
+   "title": "Blue Marble Next Generation w/ Topography and Bathymetry, July 2004 (21600 x 10800)",
+   "provider": "NASA Earth Observatory / NASA Visible Earth",
+   "licence": "NASA imagery, public domain (NASA media usage guidelines; credit requested)",
+   "attribution": "NASA Earth Observatory, Blue Marble Next Generation (Reto Stockli, NASA GSFC), July 2004, with topography and bathymetry",
+   "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/july/world.topo.bathy.200407.3x21600x10800.jpg",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "nasa-black-marble-2016",
+   "title": "Earth at Night (Black Marble) 2016 Color Maps, 3 km (13500 x 6750)",
+   "provider": "NASA Earth Observatory / NASA Visible Earth",
+   "licence": "NASA imagery, public domain (credit requested)",
+   "attribution": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC (Black Marble 2016)",
+   "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "nasa-bmng-clouds",
+   "title": "Blue Marble cloud composite (cloud_combined)",
+   "provider": "NASA Goddard Space Flight Center / NASA Earth Observatory",
+   "licence": "NASA imagery, public domain (credit requested)",
+   "attribution": "NASA Goddard Space Flight Center, Blue Marble cloud composite (Reto Stockli, Terra MODIS)",
+   "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg",
+   "retrieved": "2026-11-21",
+   "status": "DATA (reduced resolution)"
+  },
+  {
+   "id": "noaa-etopo-2022",
+   "title": "ETOPO 2022 Global Relief Model, 60 arc-second, surface elevation (GeoTIFF)",
+   "provider": "NOAA National Centers for Environmental Information (NCEI)",
+   "licence": "Public domain (US Government work, NOAA NCEI)",
+   "attribution": "NOAA National Centers for Environmental Information. 2022: ETOPO 2022 15 Arc-Second Global Relief Model. doi:10.25921/fd45-gt74",
+   "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "natural-earth-110m-countries",
+   "title": "Natural Earth 110 m Admin 0 Countries",
+   "provider": "Natural Earth, natural-earth-vector repository",
+   "licence": "Public domain",
+   "attribution": "Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.",
+   "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+   "retrieved": "2026-11-21",
+   "status": "DATA"
+  },
+  {
+   "id": "tvb-connectivity-998",
+   "title": "Hagmann 998-region human structural connectome",
+   "provider": "tvb-data, connectivity_998.zip (The Virtual Brain project), https://github.com/the-virtual-brain/tvb-data",
+   "licence": "tvb-data is distributed under GPL-3.0. This file is a derived data file shipped alongside the app, not linked into its code.",
+   "attribution": "Hagmann P, Cammoun L, Gigandet X, Meuli R, Honey CJ, Wedeen VJ, Sporns O. Mapping the structural core of human cerebral cortex. PLoS Biol 2008;6(7):e159. doi:10.1371/journal.pbio.0060159",
+   "url": "https://github.com/the-virtual-brain/tvb-data",
+   "retrieved": null,
+   "status": "DATA"
+  }
+ ],
+ "citations": [
+  {
+   "id": "shocket2020",
+   "scope": "outbreak",
+   "short": "Shocket MS et al. 2020",
+   "authors": "Shocket MS, Verwillow AB, Numazu MG, Slamani H, Cohen JM, El Moustaid F, Rohr J, Johnson LR, Mordecai EA",
+   "year": 2020,
+   "title": "Transmission of West Nile and five other temperate mosquito-borne viruses peaks at temperatures between 23 C and 26 C",
+   "journal": "eLife",
+   "doi": "10.7554/eLife.58511",
+   "url": "https://doi.org/10.7554/eLife.58511"
+  },
+  {
+   "id": "komar2003",
+   "scope": "outbreak",
+   "short": "Komar N et al. 2003",
+   "authors": "Komar N, Langevin S, Hinten S, Nemeth N, Edwards E, Hettler D, Davis B, Bowen R, Bunning M",
+   "year": 2003,
+   "title": "Experimental infection of North American birds with the New York 1999 strain of West Nile virus",
+   "journal": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid0903.020628",
+   "url": "https://doi.org/10.3201/eid0903.020628"
+  },
+  {
+   "id": "busch2008",
+   "scope": "outbreak",
+   "short": "Busch MP et al. 2008",
+   "authors": "Busch MP, Kleinman SH, Tobler LH, Kamel HT, Norris PJ, Walsh I, Matud JL, Prince HE, Lanciotti RS, Wright DJ, Linnen JM, Caglioti S",
+   "year": 2008,
+   "title": "Virus and antibody dynamics in acute West Nile virus infection",
+   "journal": "The Journal of Infectious Diseases",
+   "doi": "10.1086/591467",
+   "url": "https://doi.org/10.1086/591467"
+  },
+  {
+   "id": "banerjee2016",
+   "scope": "outbreak",
+   "short": "Banerjee S et al. 2016",
+   "authors": "Banerjee S, Guedj J, Ribeiro RM, Moses M, Perelson AS",
+   "year": 2016,
+   "title": "Estimating biologically relevant parameters under uncertainty for experimental within-host murine West Nile virus infection",
+   "journal": "Journal of the Royal Society Interface",
+   "doi": "10.1098/rsif.2016.0130",
+   "url": "https://doi.org/10.1098/rsif.2016.0130"
+  },
+  {
+   "id": "rizzoli2015",
+   "scope": "outbreak",
+   "short": "Rizzoli A et al. 2015",
+   "authors": "Rizzoli A, Bolzoni L, Chadwick EA, Capelli G, Montarsi F, Grisenti M, de la Puente JM, Munoz J, Figuerola J, Soriguer R, Anfora G, Di Luca M, Rosa R",
+   "year": 2015,
+   "title": "Understanding West Nile virus ecology in Europe: Culex pipiens host feeding preference in a hotspot of virus emergence",
+   "journal": "Parasites and Vectors",
+   "doi": "10.1186/s13071-015-0831-4",
+   "url": "https://doi.org/10.1186/s13071-015-0831-4"
+  },
+  {
+   "id": "rodriguezValencia2025",
+   "scope": "outbreak",
+   "short": "Rodriguez-Valencia V et al. 2025",
+   "authors": "Rodriguez-Valencia V, Olive MM, Le Goff G, Faisse M, et al.",
+   "year": 2025,
+   "title": "Host-feeding preferences of Culex pipiens and its potential significance for flavivirus transmission in the Camargue, France",
+   "journal": "Medical and Veterinary Entomology",
+   "doi": "10.1111/mve.12802",
+   "url": "https://doi.org/10.1111/mve.12802"
+  },
+  {
+   "id": "eidson2001crowdensity",
+   "scope": "outbreak",
+   "short": "Eidson M et al. 2001",
+   "authors": "Eidson M, Miller J, Kramer L, Cherry B, Hagiwara Y, West Nile Virus Bird Mortality Analysis Group",
+   "year": 2001,
+   "title": "Dead crow densities and human cases of West Nile virus, New York State, 2000",
+   "journal": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid0704.010411",
+   "url": "https://doi.org/10.3201/eid0704.010411"
+  },
+  {
+   "id": "eidson2001deadbird",
+   "scope": "outbreak",
+   "short": "Eidson M et al. 2001",
+   "authors": "Eidson M, Kramer L, Stone W, Hagiwara Y, Schmit K, New York State West Nile Virus Avian Surveillance Team",
+   "year": 2001,
+   "title": "Dead bird surveillance as an early warning system for West Nile virus",
+   "journal": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid0704.010405",
+   "url": "https://doi.org/10.3201/eid0704.010405"
+  },
+  {
+   "id": "barber2010",
+   "scope": "outbreak",
+   "short": "Barber LM et al. 2010",
+   "authors": "Barber LM, Schleier JJ 3rd, Peterson RKD",
+   "year": 2010,
+   "title": "Economic cost analysis of West Nile virus outbreak, Sacramento County, California, USA, 2005",
+   "journal": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid1603.090667",
+   "url": "https://doi.org/10.3201/eid1603.090667"
+  },
+  {
+   "id": "staples2014",
+   "scope": "outbreak",
+   "short": "Staples JE et al. 2014",
+   "authors": "Staples JE, Shankar MB, Sejvar JJ, Meltzer MI, Fischer M",
+   "year": 2014,
+   "title": "Initial and long-term costs of patients hospitalized with West Nile virus disease",
+   "journal": "The American Journal of Tropical Medicine and Hygiene",
+   "doi": "10.4269/ajtmh.13-0206",
+   "url": "https://doi.org/10.4269/ajtmh.13-0206"
+  },
+  {
+   "id": "barhoumi2025",
+   "scope": "outbreak",
+   "short": "Barhoumi W et al. 2025",
+   "authors": "Barhoumi W, Khedhiri M, M'Ghirbi Y, Bougatef S, Touzi H, Rhim A, Karray H, Trabelsi A, Mastouri M, Hannachi N, Bouattour A, Triki H, Ben Alaya NB, Fares W",
+   "year": 2025,
+   "title": "Surveillance of West Nile virus in Tunisia: evidence from human and entomological investigation",
+   "journal": "Viruses",
+   "doi": "10.3390/v17121562",
+   "url": "https://doi.org/10.3390/v17121562"
+  },
+  {
+   "id": "badr2025",
+   "scope": "outbreak",
+   "short": "Badr C et al. 2025",
+   "authors": "Badr C, Handous M, Nsiri J, ElBehi I, Arbi M, Maaroufi A, Bennour MA, Ben Osman R, Dachraoui K, Abbes M, Mahmoudi A, Khosrof I, Abrougui S, Lachheb J, Zhioua E, Larbi I",
+   "year": 2025,
+   "title": "First report of West Nile virus infections in horses in Tunisia from 2018 to 2023",
+   "journal": "Virology Journal",
+   "doi": "10.1186/s12985-025-02918-0",
+   "url": "https://doi.org/10.1186/s12985-025-02918-0"
+  },
+  {
+   "id": "monastiri2018",
+   "scope": "outbreak",
+   "short": "Monastiri A et al. 2018",
+   "authors": "Monastiri A, Mechri B, Vazquez-Gonzalez A, Ar Gouilh M, Chakroun M, Loussaief C, Mastouri M, Dimassi N, Boughzala L, Aouni M, Serra-Cobo J",
+   "year": 2018,
+   "title": "A four-year survey (2011-2014) of West Nile virus infection in humans, mosquitoes and birds, including the 2012 meningoencephalitis outbreak in Tunisia",
+   "journal": "Emerging Microbes and Infections",
+   "doi": "10.1038/s41426-018-0028-y",
+   "url": "https://doi.org/10.1038/s41426-018-0028-y"
+  },
+  {
+   "id": "bahri2011",
+   "scope": "outbreak",
+   "short": "Bahri O et al. 2011",
+   "authors": "Bahri O, Dhifallah I, Ben Alaya-Bouafif N, Fekih H, Gargouri J, Triki H",
+   "year": 2011,
+   "title": "Etude seroepidemiologique de la circulation du virus West Nile chez l'Homme en Tunisie",
+   "journal": "Bulletin de la Societe de Pathologie Exotique",
+   "doi": "10.1007/s13149-010-0100-x",
+   "url": "https://doi.org/10.1007/s13149-010-0100-x"
+  },
+  {
+   "id": "bargaoui2015",
+   "scope": "outbreak",
+   "short": "Bargaoui R et al. 2015",
+   "authors": "Bargaoui R, Lecollinet S, Lancelot R",
+   "year": 2015,
+   "title": "Mapping the serological prevalence rate of West Nile fever in equids, Tunisia",
+   "journal": "Transboundary and Emerging Diseases",
+   "doi": "10.1111/tbed.12077",
+   "url": "https://doi.org/10.1111/tbed.12077"
+  },
+  {
+   "id": "fares2021",
+   "scope": "outbreak",
+   "short": "Fares W et al. 2021",
+   "authors": "Fares W, Gdoura M, Dhrif H, Touzi H, Hogga N, Hannachi N, Mhalla S, Kacem S, Karray H, Bougatef S, et al.",
+   "year": 2021,
+   "title": "Genetic characterization of West Nile virus strains during neuroinvasive infection outbreak in Tunisia, 2018",
+   "journal": "Transboundary and Emerging Diseases",
+   "doi": "10.1111/tbed.13905",
+   "url": "https://doi.org/10.1111/tbed.13905"
+  },
+  {
+   "id": "cailly2012",
+   "scope": "outbreak",
+   "short": "Cailly P et al. 2012",
+   "authors": "Cailly P, Tran A, Balenghien T, L'Ambert G, Toty C, Ezanno P",
+   "year": 2012,
+   "title": "A climate-driven abundance model to assess mosquito control strategies",
+   "journal": "Ecological Modelling",
+   "doi": "10.1016/j.ecolmodel.2011.10.027",
+   "url": "https://doi.org/10.1016/j.ecolmodel.2011.10.027"
+  },
+  {
+   "id": "gould2025",
+   "scope": "outbreak",
+   "short": "Gould CV et al. 2025",
+   "authors": "Gould CV, Staples JE, Guagliardo SAJ, Martin SW, Lyons S, Hills SL, Nett RJ, et al.",
+   "year": 2025,
+   "title": "West Nile virus: a review",
+   "journal": "JAMA",
+   "doi": "10.1001/jama.2025.8737",
+   "url": "https://doi.org/10.1001/jama.2025.8737"
+  },
+  {
+   "id": "cdc2026clinical",
+   "scope": "outbreak",
+   "short": "Centers for Disease Control and Prevention 2025",
+   "authors": "Centers for Disease Control and Prevention",
+   "year": 2025,
+   "title": "West Nile virus: clinical signs and symptoms (healthcare provider page)",
+   "journal": "CDC West Nile Virus website",
+   "doi": null,
+   "url": "https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html"
+  },
+  {
+   "id": "woah2018wnf",
+   "scope": "outbreak",
+   "short": "World Organisation for Animal Health (WOAH et al. 2018",
+   "authors": "World Organisation for Animal Health (WOAH, formerly OIE)",
+   "year": 2018,
+   "title": "West Nile fever, Chapter 3.1.25, Manual of Diagnostic Tests and Vaccines for Terrestrial Animals",
+   "journal": "WOAH Terrestrial Manual",
+   "doi": null,
+   "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.01.25_WEST_NILE.pdf"
+  },
+  {
+   "id": "onmne2013",
+   "scope": "outbreak",
+   "short": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE) et al. 2013",
+   "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE), Bougatef S, Ben Alaya Bouafif N, Achour N",
+   "year": 2013,
+   "title": "Bilan de la surveillance des infections a virus West Nile en Tunisie, annee 2012 (Bulletin no 2)",
+   "journal": "ONMNE, Ministere de la Sante, Tunisia",
+   "doi": null,
+   "url": "https://web.archive.org/web/20200327150943/http://www.onmne.tn/fr/images/Bulletin2WN.pdf"
+  },
+  {
+   "id": "onmne2018bulletin",
+   "scope": "outbreak",
+   "short": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE) 2018",
+   "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE)",
+   "year": 2018,
+   "title": "Bulletin de veille et de riposte aux infections a virus West Nile en Tunisie, bilan a la date du 30/11/2018",
+   "journal": "ONMNE, Ministere de la Sante, Tunisia",
+   "doi": null,
+   "url": "https://web.archive.org/web/20190204104315/http://www.onmne.tn/fr/images/30112018_Bulletin%20SWN%202018.pdf"
+  },
+  {
+   "id": "onmne2023bulletin",
+   "scope": "outbreak",
+   "short": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE) 2023",
+   "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE)",
+   "year": 2023,
+   "title": "Bulletin de veille et de riposte aux infections a virus West Nile en Tunisie, 05 decembre 2023",
+   "journal": "ONMNE, Ministere de la Sante, Tunisia",
+   "doi": null,
+   "url": "https://www.onmne.tn/wp-content/uploads/2023/12/bulletin-VWN-05122023-NBA.pdf"
+  },
+  {
+   "id": "onmne2018dispositif",
+   "scope": "outbreak",
+   "short": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE) 2018",
+   "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE)",
+   "year": 2018,
+   "title": "Dispositif de surveillance integree du virus West Nile en Tunisie",
+   "journal": "ONMNE, Ministere de la Sante, Tunisia",
+   "doi": null,
+   "url": "https://web.archive.org/web/20211228220236/https://www.onmne.tn/wp-content/uploads/2020/10/Dispositif-de-surveillance-integree-du-virus-West-Nile.pdf"
+  },
+  {
+   "id": "worldbank",
+   "scope": "outbreak",
+   "short": "World Bank 2026",
+   "authors": "World Bank",
+   "year": 2026,
+   "title": "World Development Indicators, Tunisia (indicators SH.MED.BEDS.ZS and SH.MED.PHYS.ZS)",
+   "journal": "World Bank Open Data API",
+   "doi": null,
+   "url": "https://api.worldbank.org/v2/country/TUN/indicator/SH.MED.BEDS.ZS?format=json"
+  },
+  {
+   "id": "beji2017",
+   "scope": "outbreak",
+   "short": "Beji M et al. 2017",
+   "authors": "Beji M, Rhim A, Roiz D, Bouattour A",
+   "year": 2017,
+   "title": "Ecophysiological characterization and molecular differentiation of Culex pipiens forms (Diptera: Culicidae) in Tunisia",
+   "journal": "Parasites and Vectors",
+   "doi": "10.1186/s13071-017-2265-7",
+   "url": "https://doi.org/10.1186/s13071-017-2265-7"
+  },
+  {
+   "id": "field2022",
+   "scope": "outbreak",
+   "short": "Field EN et al. 2022",
+   "authors": "Field EN, Shepard JJ, Clifton ME, Price KJ, Witmier BJ, Johnson K, Boze B, Abadam C, Ebel GD, Armstrong PM, Smith RC",
+   "year": 2022,
+   "title": "Semi-field and surveillance data define the natural diapause timeline for Culex pipiens across the United States",
+   "journal": "Communications Biology",
+   "doi": "10.1038/s42003-022-04276-x",
+   "url": "https://doi.org/10.1038/s42003-022-04276-x"
+  },
+  {
+   "id": "hamer2014",
+   "scope": "outbreak",
+   "short": "Hamer GL et al. 2014",
+   "authors": "Hamer GL, Anderson TK, Donovan DJ, Brawn JD, Krebs BL, Gardner AM, Ruiz MO, Brown WM, Kitron UD, Newman CM, Goldberg TL, Walker ED",
+   "year": 2014,
+   "title": "Dispersal of adult Culex mosquitoes in an urban West Nile virus hotspot: a mark-capture study incorporating stable isotope enrichment of natural larval habitats",
+   "journal": "PLoS Neglected Tropical Diseases",
+   "doi": "10.1371/journal.pntd.0002768",
+   "url": "https://doi.org/10.1371/journal.pntd.0002768"
+  },
+  {
+   "id": "djenontin2014",
+   "scope": "outbreak",
+   "short": "Djenontin A et al. 2014",
+   "authors": "Djenontin A, Pennetier C, Zogo B, Soukou KB, Ole-Sangba M, Akogbeto M, Chandre F, Yadav R, Corbel V",
+   "year": 2014,
+   "title": "Field efficacy of Vectobac GR as a mosquito larvicide for the control of anopheline and culicine mosquitoes in natural habitats in Benin, West Africa",
+   "journal": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0087934",
+   "url": "https://doi.org/10.1371/journal.pone.0087934"
+  },
+  {
+   "id": "dachraoui2025",
+   "scope": "outbreak",
+   "short": "Dachraoui K et al. 2025",
+   "authors": "Dachraoui K, Ben Osman R, Ben Slama S, Sayadi A, Maachach Y, Trifi M, Labidi I, Lachheb J, Badr C, Larbi I, Zhioua E",
+   "year": 2025,
+   "title": "West Nile virus antibody prevalence in horses during the 2023 outbreak in Tunisia, North Africa",
+   "journal": "Vector-Borne and Zoonotic Diseases",
+   "doi": "10.1177/15303667251359822",
+   "url": "https://doi.org/10.1177/15303667251359822"
+  },
+  {
+   "id": "lindsey2010",
+   "scope": "outbreak",
+   "short": "Lindsey NP et al. 2010",
+   "authors": "Lindsey NP, Staples JE, Lehman JA, Fischer M",
+   "year": 2010,
+   "title": "Surveillance for human West Nile virus disease, United States, 1999-2008",
+   "journal": "MMWR Surveillance Summaries",
+   "doi": null,
+   "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5902a1.htm"
+  },
+  {
+   "id": "worldbankAge",
+   "scope": "outbreak",
+   "short": "World Bank (data sourced from UN World Population Prospects) 2026",
+   "authors": "World Bank (data sourced from UN World Population Prospects)",
+   "year": 2026,
+   "title": "World Development Indicators, Tunisia population by five-year age band (SP.POP.<band>.FE.5Y and .MA.5Y with SP.POP.TOTL.FE.IN and SP.POP.TOTL.MA.IN), 2024",
+   "journal": "World Bank Open Data API",
+   "doi": null,
+   "url": "https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.TOTL?format=json"
+  },
+  {
+   "id": "romiti2025",
+   "scope": "outbreak",
+   "short": "Romiti F et al. 2025",
+   "authors": "Romiti F, Casini R, Del Lesto I, Magliano A, et al.",
+   "year": 2025,
+   "title": "Characterization of overwintering sites (hibernacula) of the West Nile vector Culex pipiens in Central Italy",
+   "journal": "Parasites and Vectors",
+   "doi": "10.1186/s13071-025-06710-5",
+   "url": "https://doi.org/10.1186/s13071-025-06710-5"
+  },
+  {
+   "id": "hammouda2015",
+   "scope": "outbreak",
+   "short": "Hammouda A et al. 2015",
+   "authors": "Hammouda A, Lecollinet S, Hamza F, Nasri I, Neb A, Selmi S",
+   "year": 2015,
+   "title": "Exposure of resident sparrows to West Nile virus evidenced in South Tunisia",
+   "journal": "Epidemiology and Infection",
+   "doi": "10.1017/S0950268814003860",
+   "url": "https://doi.org/10.1017/S0950268814003860"
+  },
+  {
+   "id": "ayadi2017",
+   "scope": "outbreak",
+   "short": "Ayadi T et al. 2017",
+   "authors": "Ayadi T, Hammouda A, Poux A, Boulinier T, Lecollinet S, Selmi S",
+   "year": 2017,
+   "title": "Evidence of exposure of laughing doves (Spilopelia senegalensis) to West Nile and Usutu viruses in southern Tunisian oases",
+   "journal": "Epidemiology and Infection",
+   "doi": "10.1017/S0950268817001789",
+   "url": "https://doi.org/10.1017/S0950268817001789"
+  },
+  {
+   "id": "ouni2025",
+   "scope": "outbreak",
+   "short": "Ouni A et al. 2025",
+   "authors": "Ouni A, Aounallah H, Rebai WK, Llorente F, Chendoul W, Hammami W, Rhim A, Jimenez-Clavero MA, Perez-Ramirez E, Bouattour A, M'Ghirbi Y",
+   "year": 2025,
+   "title": "The role of ruminants as sentinel animals in the circulation of the West Nile virus in Tunisia",
+   "journal": "Pathogens",
+   "doi": "10.3390/pathogens14030267",
+   "url": "https://doi.org/10.3390/pathogens14030267"
+  },
+  {
+   "id": "tran2013",
+   "scope": "outbreak",
+   "short": "Tran A et al. 2013",
+   "authors": "Tran A, L'Ambert G, Lacour G, Benoit R, Demarchi M, Cros M, Cailly P, Aubry-Kientz M, Balenghien T, Ezanno P",
+   "year": 2013,
+   "title": "A rainfall- and temperature-driven abundance model for Aedes albopictus populations",
+   "journal": "International Journal of Environmental Research and Public Health",
+   "doi": "10.3390/ijerph10051698",
+   "url": "https://doi.org/10.3390/ijerph10051698"
+  },
+  {
+   "id": "demeillon1967",
+   "scope": "outbreak",
+   "short": "de Meillon B et al. 1967",
+   "authors": "de Meillon B, Sebastian A, Khan ZH",
+   "year": 1967,
+   "title": "The duration of egg, larval and pupal stages of Culex pipiens fatigans in Rangoon, Burma",
+   "journal": "Bulletin of the World Health Organization",
+   "doi": null,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2476349/"
+  },
+  {
+   "id": "goymann2010",
+   "scope": "outbreak",
+   "short": "Goymann W et al. 2010",
+   "authors": "Goymann W, Spina F, Ferri A, Fusani L",
+   "year": 2010,
+   "title": "Body fat influences departure from stopover sites in migratory birds: evidence from whole-island telemetry",
+   "journal": "Biology Letters",
+   "doi": "10.1098/rsbl.2009.1028",
+   "url": "https://doi.org/10.1098/rsbl.2009.1028"
+  },
+  {
+   "id": "klinner2025",
+   "scope": "outbreak",
+   "short": "Klinner T et al. 2025",
+   "authors": "Klinner T, Karwinkel T, Packmor F, Schmaljohann H",
+   "year": 2025,
+   "title": "Stopover departure decisions in spring: pre-Saharan migrants stay longer and are more selective for favourable wind than trans-Saharan migrants",
+   "journal": "Movement Ecology",
+   "doi": "10.1186/s40462-025-00575-0",
+   "url": "https://doi.org/10.1186/s40462-025-00575-0"
+  },
+  {
+   "id": "jansen1995",
+   "scope": "nervous",
+   "short": "Jansen BH et al. 1995",
+   "authors": "Jansen BH, Rit VG",
+   "year": 1995,
+   "title": "Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns",
+   "journal": "Biological Cybernetics",
+   "doi": "10.1007/BF00199471",
+   "url": "https://doi.org/10.1007/BF00199471"
+  },
+  {
+   "id": "hagmann2008",
+   "scope": "nervous",
+   "short": "Hagmann P et al. 2008",
+   "authors": "Hagmann P, Cammoun L, Gigandet X, Meuli R, Honey CJ, Wedeen VJ, Sporns O",
+   "year": 2008,
+   "title": "Mapping the structural core of human cerebral cortex",
+   "journal": "PLoS Biology",
+   "doi": "10.1371/journal.pbio.0060159",
+   "url": "https://doi.org/10.1371/journal.pbio.0060159"
+  },
+  {
+   "id": "sanzleon2013",
+   "scope": "nervous",
+   "short": "Sanz Leon P et al. 2013",
+   "authors": "Sanz Leon P, Knock SA, Woodman MM, Domide L, Mersmann J, McIntosh AR, Jirsa V",
+   "year": 2013,
+   "title": "The Virtual Brain: a simulator of primate brain network dynamics",
+   "journal": "Frontiers in Neuroinformatics",
+   "doi": "10.3389/fninf.2013.00010",
+   "url": "https://doi.org/10.3389/fninf.2013.00010"
+  },
+  {
+   "id": "hashemi2026",
+   "scope": "nervous",
+   "short": "Hashemi M et al. 2026",
+   "authors": "Hashemi M, et al. (senior author Jirsa V)",
+   "year": 2026,
+   "title": "Principles and operation of virtual brain twins",
+   "journal": "IEEE Reviews in Biomedical Engineering",
+   "doi": "10.1109/RBME.2025.3562951",
+   "url": "https://doi.org/10.1109/RBME.2025.3562951"
+  },
+  {
+   "id": "friston2003",
+   "scope": "nervous",
+   "short": "Friston KJ et al. 2003",
+   "authors": "Friston KJ, Harrison L, Penny W",
+   "year": 2003,
+   "title": "Dynamic causal modelling",
+   "journal": "NeuroImage",
+   "doi": "10.1016/S1053-8119(03)00202-7",
+   "url": "https://doi.org/10.1016/S1053-8119(03)00202-7"
+  },
+  {
+   "id": "jasper1958",
+   "scope": "nervous",
+   "short": "Jasper HH 1958",
+   "authors": "Jasper HH",
+   "year": 1958,
+   "title": "The ten-twenty electrode system of the International Federation",
+   "journal": "Electroencephalography and Clinical Neurophysiology",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "id": "chiu1979",
+   "scope": "nervous",
+   "short": "Chiu SY et al. 1979",
+   "authors": "Chiu SY, Ritchie JM, Rogart RB, Stagg D",
+   "year": 1979,
+   "title": "A quantitative description of membrane currents in rabbit myelinated nerve",
+   "journal": "The Journal of Physiology",
+   "doi": "10.1113/jphysiol.1979.sp012843",
+   "url": "https://doi.org/10.1113/jphysiol.1979.sp012843"
+  },
+  {
+   "id": "sweeney1987",
+   "scope": "nervous",
+   "short": "Sweeney JD et al. 1987",
+   "authors": "Sweeney JD, Mortimer JT, Durand D",
+   "year": 1987,
+   "title": "Modeling of mammalian myelinated nerve for functional neuromuscular stimulation",
+   "journal": "Proceedings of the 9th Annual Conference of the IEEE Engineering in Medicine and Biology Society",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "id": "mcintyre2002",
+   "scope": "nervous",
+   "short": "McIntyre CC et al. 2002",
+   "authors": "McIntyre CC, Richardson AG, Grill WM",
+   "year": 2002,
+   "title": "Modeling the excitability of mammalian nerve fibers: influence of afterpotentials on the recovery cycle",
+   "journal": "Journal of Neurophysiology",
+   "doi": "10.1152/jn.00353.2001",
+   "url": "https://doi.org/10.1152/jn.00353.2001"
+  },
+  {
+   "id": "hursh1939",
+   "scope": "nervous",
+   "short": "Hursh JB 1939",
+   "authors": "Hursh JB",
+   "year": 1939,
+   "title": "Conduction velocity and diameter of nerve fibers",
+   "journal": "American Journal of Physiology",
+   "doi": "10.1152/ajplegacy.1939.127.1.131",
+   "url": "https://doi.org/10.1152/ajplegacy.1939.127.1.131"
+  },
+  {
+   "id": "rushton1951",
+   "scope": "nervous",
+   "short": "Rushton WAH 1951",
+   "authors": "Rushton WAH",
+   "year": 1951,
+   "title": "A theory of the effects of fibre size in medullated nerve",
+   "journal": "The Journal of Physiology",
+   "doi": "10.1113/jphysiol.1951.sp004655",
+   "url": "https://doi.org/10.1113/jphysiol.1951.sp004655"
+  },
+  {
+   "id": "chen2016",
+   "scope": "nervous",
+   "short": "Chen S et al. 2016",
+   "authors": "Chen S, Andary M, Buschbacher R, Del Toro D, Smith B, So Y, Zimmermann K, Dillingham TR",
+   "year": 2016,
+   "title": "Electrodiagnostic reference values for upper and lower limb nerve conduction studies in adult populations",
+   "journal": "Muscle and Nerve",
+   "doi": "10.1002/mus.25203",
+   "url": "https://doi.org/10.1002/mus.25203"
+  },
+  {
+   "id": "song2023",
+   "scope": "nervous",
+   "short": "Song X et al. 2023",
+   "authors": "Song X, et al.",
+   "year": 2023,
+   "title": "Motor unit number estimation of four upper and lower extremity muscles in healthy adults using MScanFit",
+   "journal": "Frontiers in Human Neuroscience",
+   "doi": "10.3389/fnhum.2022.1078848",
+   "url": "https://doi.org/10.3389/fnhum.2022.1078848"
+  },
+  {
+   "id": "sejvar2003",
+   "scope": "nervous",
+   "short": "Sejvar JJ et al. 2003",
+   "authors": "Sejvar JJ, Leis AA, Stokic DS, Van Gerpen JA, Marfin AA, Webb R, Haddad MB, Tierney BC, Slavinski SA, Polk JL, Dostrow V, Winkelmann M, Petersen LR",
+   "year": 2003,
+   "title": "Acute flaccid paralysis and West Nile virus infection",
+   "journal": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid0907.030129",
+   "url": "https://doi.org/10.3201/eid0907.030129"
+  },
+  {
+   "id": "hayes2005",
+   "scope": "nervous",
+   "short": "Hayes EB et al. 2005",
+   "authors": "Hayes EB, Sejvar JJ, Zaki SR, Lanciotti RS, Bode AV, Campbell GL",
+   "year": 2005,
+   "title": "Virology, pathology, and clinical manifestations of West Nile virus disease",
+   "journal": "Emerging Infectious Diseases",
+   "doi": "10.3201/eid1108.050289b",
+   "url": "https://doi.org/10.3201/eid1108.050289b"
+  },
+  {
+   "id": "guarner2004",
+   "scope": "nervous",
+   "short": "Guarner J et al. 2004",
+   "authors": "Guarner J, Shieh WJ, Hunter S, Paddock CD, Morken T, Campbell GL, Marfin AA, Zaki SR",
+   "year": 2004,
+   "title": "Clinicopathologic study and laboratory diagnosis of 23 cases with West Nile virus encephalomyelitis",
+   "journal": "Human Pathology",
+   "doi": "10.1016/j.humpath.2004.04.008",
+   "url": "https://doi.org/10.1016/j.humpath.2004.04.008"
+  },
+  {
+   "id": "parsons2019",
+   "scope": "nervous",
+   "short": "Parsons AM et al. 2019",
+   "authors": "Parsons AM, et al.",
+   "year": 2019,
+   "title": "Electroencephalography in West Nile virus neuroinvasive disease",
+   "journal": "Journal of Clinical Neurophysiology",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "id": "geddes1967",
+   "scope": "nervous",
+   "short": "Geddes LA et al. 1967",
+   "authors": "Geddes LA, Baker LE",
+   "year": 1967,
+   "title": "The specific resistance of biological material: a compendium of data for the biomedical engineer and physiologist",
+   "journal": "Medical and Biological Engineering",
+   "doi": "10.1007/BF02474537",
+   "url": "https://doi.org/10.1007/BF02474537"
+  }
+ ],
+ "software": [
+  {
+   "name": "@fontsource-variable/markazi-text",
+   "version": "5.3.0",
+   "licence": "OFL-1.1",
+   "url": "https://fontsource.org/fonts/markazi-text"
+  },
+  {
+   "name": "@fontsource-variable/readex-pro",
+   "version": "5.3.0",
+   "licence": "OFL-1.1",
+   "url": "https://fontsource.org/fonts/readex-pro"
+  },
+  {
+   "name": "@preact/signals",
+   "version": "2.11.4",
+   "licence": "MIT",
+   "url": "https://preactjs.com"
+  },
+  {
+   "name": "d3",
+   "version": "7.9.2",
+   "licence": "ISC",
+   "url": "https://d3js.org"
+  },
+  {
+   "name": "gsap",
+   "version": "3.15.1",
+   "licence": "Standard 'no charge' license: https://gsap.com/standard-license.",
+   "url": "https://gsap.com"
+  },
+  {
+   "name": "postprocessing",
+   "version": "6.39.6",
+   "licence": "Zlib",
+   "url": "https://github.com/pmndrs/postprocessing"
+  },
+  {
+   "name": "preact",
+   "version": "10.29.8",
+   "licence": "MIT",
+   "url": "https://preactjs.com"
+  },
+  {
+   "name": "qrcode",
+   "version": "1.5.4",
+   "licence": "MIT",
+   "url": "http://github.com/soldair/node-qrcode"
+  },
+  {
+   "name": "three",
+   "version": "0.187.0",
+   "licence": "MIT",
+   "url": "https://threejs.org/"
+  },
+  {
+   "name": "troika-three-text",
+   "version": "0.53.1",
+   "licence": "MIT",
+   "url": null
+  },
+  {
+   "name": "ws",
+   "version": "8.23.0",
+   "licence": "MIT",
+   "url": "https://github.com/websockets/ws"
+  },
+  {
+   "name": "Basis Universal transcoder (from three.js r187)",
+   "version": "0.187.0",
+   "licence": "Apache-2.0",
+   "url": "https://github.com/BinomialLLC/basis_universal"
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "generated": "2026-12-11",
+ "files": [
+  {
+   "path": "credits.json",
+   "bytes": 54660,
+   "sha256": "a67e5f0e307c4590746cfbf7a65de109c3434e013719a77a311f4cabd99444a3"
+  },
+  {
+   "path": "neuro/connectome.bin",
+   "bytes": 361296,
+   "sha256": "a890a104f3a6de9deca86bf60d217a608894c7c121bdc0e717df1ccb74d76b03"
+  },
+  {
+   "path": "neuro/connectome.json",
+   "bytes": 52464,
+   "sha256": "1378f7d03137467324d573eddd7a07e28085057f2da2ddcf606794c8aca56161"
+  },
+  {
+   "path": "planet/bump.png",
+   "bytes": 2727115,
+   "sha256": "63bf27b701ca65a745d158a022f6e8ba56296e44db3055342b447ad91730b130"
+  },
+  {
+   "path": "planet/clouds.jpg",
+   "bytes": 796852,
+   "sha256": "b89cd47b5d20d5f90c7b304bbc1a3311d62ec428c4b2f411ba169d44bf63b399"
+  },
+  {
+   "path": "planet/countries.geojson",
+   "bytes": 207635,
+   "sha256": "0aa4e033683891712548d966b021471d68d4eca6c3cbade3b7aa6a405f928725"
+  },
+  {
+   "path": "planet/earth_day.jpg",
+   "bytes": 4776809,
+   "sha256": "956f7df2d0481f65a815a6503f7cf7e177c4ef0cfb44c1475c7c788250512ad6"
+  },
+  {
+   "path": "planet/earth_day_16k.jpg",
+   "bytes": 14392497,
+   "sha256": "6ad1f6af6dfdd19ee8f2b7ea17e55a9d13fd5bc2625a82af396c6b5cd79eb0ff"
+  },
+  {
+   "path": "planet/earth_night.jpg",
+   "bytes": 2148462,
+   "sha256": "43e0a9cca2fa1a5dff33bec74c1892631ab2790ad638c1a0fc9048285191a869"
+  },
+  {
+   "path": "planet/gbif_migrants.json",
+   "bytes": 12136,
+   "sha256": "93b6cba5e4d8757789f2d08d10ca69aa4f801955635f428740f52c1300f06fa6"
+  },
+  {
+   "path": "planet/landmask.png",
+   "bytes": 76168,
+   "sha256": "030d66e07903ae4767b33ae3095049626a06bff34283934f74451a17f1c0e635"
+  },
+  {
+   "path": "region/birds.json",
+   "bytes": 8883,
+   "sha256": "f9e1b657a172069210f7ad9663b8a264c8ea172b2ceeb847e48c3b75375d6184"
+  },
+  {
+   "path": "region/census_2024.json",
+   "bytes": 4771,
+   "sha256": "7af8b3185d2c8854c27e317d4b8b9cf406fe3ed2825a3a7d7e8f3fd3734248d0"
+  },
+  {
+   "path": "region/grid.json",
+   "bytes": 1139003,
+   "sha256": "fe809136c42e426576ef464a75a6e26efb6cb63debac6413bc687a841798c1ea"
+  },
+  {
+   "path": "region/imagery/meta.json",
+   "bytes": 6465,
+   "sha256": "abd6c0b57e4c2094b2958f9d7351c5d0b17f3d40b76691ab16bcf1ccf7308688"
+  },
+  {
+   "path": "region/imagery/s2_region.jpg",
+   "bytes": 4446521,
+   "sha256": "60e9e29d074af168ed304bec04044e75846ab110ae60b467a3bdee7ef580f05a"
+  },
+  {
+   "path": "region/imagery/s2_region_spring.jpg",
+   "bytes": 4783846,
+   "sha256": "c6fe79ec09ae377f1be8de6f5749bab3c6176ae11db5809af4ba69752693a8da"
+  },
+  {
+   "path": "region/imagery/surround.jpg",
+   "bytes": 163637,
+   "sha256": "db5d1524285a486ea4de8b53b8c7b8600dab6bebba0bbbfda137557905272d01"
+  },
+  {
+   "path": "region/imagery/surround.json",
+   "bytes": 234,
+   "sha256": "ade4114d887a949fb1570393c1eb46848ef61b9ffedd424711bbaeef17aa876b"
+  },
+  {
+   "path": "region/ndvi/2005.json",
+   "bytes": 511878,
+   "sha256": "7087a02aca104be7bebe2bbe2de460165b463d4fe4f32d1db207e752876eae9f"
+  },
+  {
+   "path": "region/ndvi/2006.json",
+   "bytes": 511979,
+   "sha256": "3e8ca5ef7f94e35312c1f8785a90d80ac25349ab7c035b5e9570958ba73ff2fb"
+  },
+  {
+   "path": "region/ndvi/2007.json",
+   "bytes": 511880,
+   "sha256": "3c976171ab3bb055932523b7159eae1d140132416a7febc53a1862ad6cb12448"
+  },
+  {
+   "path": "region/ndvi/2008.json",
+   "bytes": 511855,
+   "sha256": "cfa868894ab93504ff36e81c29238c18ac2b57c093593910e4ddb15eb317f788"
+  },
+  {
+   "path": "region/ndvi/2009.json",
+   "bytes": 511254,
+   "sha256": "991c6d90bf164f91aaf7380a337fd610b40ddb7da2ca9b61daa73e5b45a8a2d5"
+  },
+  {
+   "path": "region/ndvi/2010.json",
+   "bytes": 511590,
+   "sha256": "49b5901fa5dec20ff8fe82472d7372387c7b531b4c0369904c83fadd969d613d"
+  },
+  {
+   "path": "region/ndvi/2011.json",
+   "bytes": 511974,
+   "sha256": "a27d829c2adfe6df563ca3af9fe945b9cb1b48b9a423ffcb1253ab7d922e4438"
+  },
+  {
+   "path": "region/ndvi/2012.json",
+   "bytes": 511871,
+   "sha256": "66869ef9bc4be9d5de4c561d6236ac01b52bd515156e0200648504988d00542a"
+  },
+  {
+   "path": "region/ndvi/2013.json",
+   "bytes": 511794,
+   "sha256": "7c2cd97f9a948287c828e12d87bf476ae63253be041f590d2c242bee7a5f676f"
+  },
+  {
+   "path": "region/ndvi/2014.json",
+   "bytes": 511882,
+   "sha256": "fe9dd0a802c6560050224d17db310a61cbac987ae6a666c93217e3f32be733a3"
+  },
+  {
+   "path": "region/ndvi/2015.json",
+   "bytes": 510723,
+   "sha256": "f3e6a7be7fab2bd1c1acd12a800be20efa57035a934e3b2d012b8dce5c324928"
+  },
+  {
+   "path": "region/ndvi/2016.json",
+   "bytes": 511909,
+   "sha256": "3e256aeca7a91175849613f6913a2d58cf2c7b729ad78425064cf2008f798d94"
+  },
+  {
+   "path": "region/ndvi/2017.json",
+   "bytes": 511951,
+   "sha256": "703035033907b18961fc7aff52a9e4f0cc582e0922ce2fc336f4f5bab3358163"
+  },
+  {
+   "path": "region/ndvi/2018.json",
+   "bytes": 511672,
+   "sha256": "556bf57a6392760f615ca375eb9c87be440805ed4c1b6e4a9d31f29b42def028"
+  },
+  {
+   "path": "region/ndvi/2019.json",
+   "bytes": 511727,
+   "sha256": "c9bc96a3fe9d3850ffeab59f2c795abc4a7fe0e280b200112b99dee7235fd72a"
+  },
+  {
+   "path": "region/ndvi/2020.json",
+   "bytes": 511565,
+   "sha256": "6520a6c26e3c1bec8469b32e6dd1414c6b34c8d3f1de4cd4c2f1397dd640667e"
+  },
+  {
+   "path": "region/ndvi/2021.json",
+   "bytes": 511854,
+   "sha256": "c8b1b39fb1b0b412e310ec935b82e98e440fabf79f51e12200f5adc90fa22a47"
+  },
+  {
+   "path": "region/ndvi/2022.json",
+   "bytes": 511880,
+   "sha256": "323f90a8327b8ed6eae4b0b6b4f11d3c042b1b98c7199ea1e1e86f6f6f3f942a"
+  },
+  {
+   "path": "region/ndvi/2023.json",
+   "bytes": 511458,
+   "sha256": "09764dd1ca70406395dcedbb7444d2ee1301bba58c50cd374d5f898a16e7a8df"
+  },
+  {
+   "path": "region/ndvi/2024.json",
+   "bytes": 511242,
+   "sha256": "ff712c6146aec58ed670deafd7aa7987845718fe91abbc4785bbc8b605052178"
+  },
+  {
+   "path": "region/ndvi/2025.json",
+   "bytes": 498638,
+   "sha256": "4cb971c1886b9f1952ce66880ba1cc90d6ce16d48e2ed2df6275288843f73291"
+  },
+  {
+   "path": "region/ndvi/2026.json",
+   "bytes": 507634,
+   "sha256": "d1077143b36199f0dbe155bf4a02eeee920724faa48b9bd186cc9e51ee364d2c"
+  },
+  {
+   "path": "region/ndvi/index.json",
+   "bytes": 10641,
+   "sha256": "741eb1c98d2bcfa2d6c786fd18a1abc9a0a9b14e933312c3ed77490a0fb0421d"
+  },
+  {
+   "path": "region/terrain/heightmap.png",
+   "bytes": 4776269,
+   "sha256": "ac41803799d01961aaccae2d93637705d91bf9ace79b8af8642df4139f1e5b62"
+  },
+  {
+   "path": "region/terrain/meta.json",
+   "bytes": 796,
+   "sha256": "5de1ec5ca70a8d7053878ea1c1deb6f269445d4e440ba7aaf6a8fe555f8676c2"
+  },
+  {
+   "path": "region/terrain/watermask.png",
+   "bytes": 39224,
+   "sha256": "ac16e5fdea6e18e38dc8bb0fddd380da3f0c35ddb76fcb78fbcf26f068f46097"
+  },
+  {
+   "path": "region/vector/coast.geojson",
+   "bytes": 77217,
+   "sha256": "3666043bfcb35a31870516d793d53d3921f192beaf7a128b7f659a9c2f205e20"
+  },
+  {
+   "path": "region/vector/governorates.geojson",
+   "bytes": 52552,
+   "sha256": "c89a292e91ee456f5cdba2e38c29f317b271500e0ca91f79c2e4d557ac22225a"
+  },
+  {
+   "path": "region/vector/places.geojson",
+   "bytes": 31288,
+   "sha256": "0bb31fa55d0742f9b492af46f7b59b4d535521aee7cd950e043a3b4a06cff8cf"
+  },
+  {
+   "path": "region/vector/protected.geojson",
+   "bytes": 15483,
+   "sha256": "17fa275359a6adacc086d7d5ab28cfc141b7bf3fd0a7c190b53cfd8282885d28"
+  },
+  {
+   "path": "region/vector/rivers.geojson",
+   "bytes": 81215,
+   "sha256": "50eacae63be66e6a2ff2c3b9c53e0e66070a6a8db8c16f90d7b5d6e7df22307f"
+  },
+  {
+   "path": "region/vector/roads.geojson",
+   "bytes": 103114,
+   "sha256": "af8a85feb1f8b8582e0d44ef1db5f486ab7b0cf8261bf64e143f4198a64ccd20"
+  },
+  {
+   "path": "region/vector/water.geojson",
+   "bytes": 149490,
+   "sha256": "b2d5299d875ebb77521af1477c199902ca4540730a672a1e39502ae6e04bb2c0"
+  },
+  {
+   "path": "region/weather/2005.json",
+   "bytes": 222212,
+   "sha256": "29bd6527b6974b4d6763f1f464babd84538b1448ddb4bd22ad6162470b1d677b"
+  },
+  {
+   "path": "region/weather/2006.json",
+   "bytes": 223660,
+   "sha256": "15bc4c0c4432973aee497e62b70085c41391553fa0bdc1faa02baddd13aef093"
+  },
+  {
+   "path": "region/weather/2007.json",
+   "bytes": 224624,
+   "sha256": "92979bb397e9e99152c2cf18183542ba5ef8aa5cd922b78977c0588b924c70d3"
+  },
+  {
+   "path": "region/weather/2008.json",
+   "bytes": 224300,
+   "sha256": "57b4a0c5018e6418c047ee3bcff0f554323aefc40e9a92684aaa66b72c86ed90"
+  },
+  {
+   "path": "region/weather/2009.json",
+   "bytes": 223652,
+   "sha256": "d6c76b63d4b648fd343921c1f8d39f5d0232f7a093fa0202fbdd878edd92ba8c"
+  },
+  {
+   "path": "region/weather/2010.json",
+   "bytes": 224249,
+   "sha256": "c55fec0ebf4f2dd3731d675c10686e3e0c0305dbf6eee6449fd2d16bf5d1eeff"
+  },
+  {
+   "path": "region/weather/2011.json",
+   "bytes": 224055,
+   "sha256": "9ecdc37c85feb924e5d575fbb8f0b7c659c58c7b3989b197ba0c73e39eff5bca"
+  },
+  {
+   "path": "region/weather/2012.json",
+   "bytes": 224156,
+   "sha256": "c3bb0060f4776210018f9592747e3688132b4b83982abc480a45fcecc8b01ab1"
+  },
+  {
+   "path": "region/weather/2013.json",
+   "bytes": 223803,
+   "sha256": "a2f374cd807fa5dffcf91efe86642207ec6a1fed5ca03a84290ddb84c339e1f1"
+  },
+  {
+   "path": "region/weather/2014.json",
+   "bytes": 224636,
+   "sha256": "b4a2b94f2381f9cd26774dbc964e84105ca01aed77d088450c3ffdb81c008cf6"
+  },
+  {
+   "path": "region/weather/2015.json",
+   "bytes": 223741,
+   "sha256": "7cdb0095344b0c084145188912d2563f2a5c56c8fca896b672f1fbe3230605fb"
+  },
+  {
+   "path": "region/weather/2016.json",
+   "bytes": 225614,
+   "sha256": "aa016a284a6080784e0acc8fc71f17b55e70ed342bbbd132f28bd00951697828"
+  },
+  {
+   "path": "region/weather/2017.json",
+   "bytes": 223537,
+   "sha256": "9b295d67004f278721d8acd10467e0cba1e0a421bdc94641e507ada37896c71b"
+  },
+  {
+   "path": "region/weather/2018.json",
+   "bytes": 224707,
+   "sha256": "6cd52fe5470827d750e7e6154638a0fd45b2f2c2bcfc188caa8ffddd22c877ae"
+  },
+  {
+   "path": "region/weather/2019.json",
+   "bytes": 224323,
+   "sha256": "a9a589772082abea9350be4ce0dec52362d0bc0ec5deefa556816f5cf2d6cbe2"
+  },
+  {
+   "path": "region/weather/2020.json",
+   "bytes": 225448,
+   "sha256": "beac88f9fced2fdf197ec8aa43ac77e6a15e139893bebc58aabce0dc2a3eacea"
+  },
+  {
+   "path": "region/weather/2021.json",
+   "bytes": 224431,
+   "sha256": "7d02c5f0f8d2d4be6a275426d6dde24094d90c25cd0ba93018cdf0cbe4d585d0"
+  },
+  {
+   "path": "region/weather/2022.json",
+   "bytes": 224399,
+   "sha256": "3384eb50b3aa4d42ff4a1c85873e127d3fb7581f923c3d52371b11562270501c"
+  },
+  {
+   "path": "region/weather/2023.json",
+   "bytes": 224545,
+   "sha256": "dcce3e425a113b68423c78dfda9ae3b00cd9f65dd9ca286c3ed83612dce61b8d"
+  },
+  {
+   "path": "region/weather/2024.json",
+   "bytes": 225867,
+   "sha256": "1635fbea4bb4b74383ea20cb984597e178222ac8f593de61ab19b4de702d0739"
+  },
+  {
+   "path": "region/weather/2025.json",
+   "bytes": 225311,
+   "sha256": "d3661d13a9d9cea1abc91650464a4c48951f6946a86ecb314a2ad763e71152cc"
+  },
+  {
+   "path": "region/weather/2026.json",
+   "bytes": 197566,
+   "sha256": "a1dcda86ec360527fbd727ce8b3b1284454ad1c566f6c73bd9d4d1ae70d17732"
+  },
+  {
+   "path": "region/weather/index.json",
+   "bytes": 24287,
+   "sha256": "1d44f939ce11c0fd37e82f23def367a4eff163277977273e4f70b44188a5e534"
+  },
+  {
+   "path": "village/buildings.geojson",
+   "bytes": 394534,
+   "sha256": "e5cce79e3588138810842c554c08aa61a6cf96c8b5e50bf452de7d98751d7246"
+  },
+  {
+   "path": "village/heightmap.png",
+   "bytes": 333160,
+   "sha256": "2c24e2dd2b9b1316593d042b628130bb5fd908875bd642a3ae9dfeb0af38b756"
+  },
+  {
+   "path": "village/landuse.geojson",
+   "bytes": 92699,
+   "sha256": "be547ef9b7642413176f9105e5346d37a0096b68a0e9d50f25f2f545562095dd"
+  },
+  {
+   "path": "village/meta.json",
+   "bytes": 5958,
+   "sha256": "d99c7408dac9afa32ada6613608b000851a62f89309b82d69b7c25f81d7df108"
+  },
+  {
+   "path": "village/ndvi_village.png",
+   "bytes": 64575,
+   "sha256": "a9bd24e807eb039a5e934c3d435f47ca0d50a04b42ac0c6c4f28609f0e97c2ff"
+  },
+  {
+   "path": "village/roads.geojson",
+   "bytes": 164162,
+   "sha256": "8673d6137c45353cc61928be07a5ef8c4a9c449ee8b27b2ce9c7081f60ee59b0"
+  },
+  {
+   "path": "village/s2_village.jpg",
+   "bytes": 660400,
+   "sha256": "41bb94eff72dc5ed27c9b38fd7fc627ada22b52c86158f8941cc52b1fcceb5b8"
+  },
+  {
+   "path": "village/stables.geojson",
+   "bytes": 1021,
+   "sha256": "86a28ea3f21cf27b8e4d84291804c6291254a31d2dfac4aa106464f5003baae5"
+  },
+  {
+   "path": "village/trees.geojson",
+   "bytes": 236,
+   "sha256": "9fd5977b7076e13f262efef2a0223b95aa429459d86da8fce8475e129a87f1d2"
+  },
+  {
+   "path": "village/water.geojson",
+   "bytes": 10829,
+   "sha256": "40960615ca14e4a04c986ed124f7fe4a57831a4066532bd38adcd147d2aad15b"
+  },
+  {
+   "path": "village/watermask.png",
+   "bytes": 6834,
+   "sha256": "576d1ede2cf8b3b851fba4f863439eef14f875f9b649780ceb0ed14df4fc6388"
+  }
+ ]
+}
