@@ -20,8 +20,26 @@ import { TopBar } from './TopBar';
 import { SidePanel } from './SidePanel';
 import { Legend } from './Legend';
 import { Caption } from './Caption';
+import { probeServer } from '../sentinel/server';
+import { online } from '../state/store';
 
 export function App() {
+  // The optional local server: Claude for Ask Sentinel and phone voting. Checked again when the network returns.
+  useEffect(() => {
+    void probeServer();
+    const up = () => {
+      online.value = true;
+      void probeServer();
+    };
+    const down = () => (online.value = false);
+    window.addEventListener('online', up);
+    window.addEventListener('offline', down);
+    return () => {
+      window.removeEventListener('online', up);
+      window.removeEventListener('offline', down);
+    };
+  }, []);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement)?.tagName;
