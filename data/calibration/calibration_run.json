@@ -1,0 +1,3306 @@
+{
+ "generated": "2026-12-11",
+ "years": [
+  2005,
+  2006,
+  2008,
+  2009,
+  2012,
+  2016,
+  2017,
+  2018,
+  2021,
+  2023
+ ],
+ "grid": {
+  "mosq.K0": [
+   700,
+   1000,
+   1500,
+   2000
+  ],
+  "migration.prevalence": [
+   0.001,
+   0.002,
+   0.004
+  ]
+ },
+ "seeds": [
+  20180601,
+  7,
+  1234
+ ],
+ "targets": {
+  "outbreak": {
+   "2012": {
+    "cases": 6,
+    "peakWeek": [
+     40,
+     40
+    ]
+   },
+   "2018": {
+    "cases": 6,
+    "peakWeek": [
+     39,
+     40
+    ]
+   },
+   "2023": {
+    "cases": 3,
+    "peakWeek": [
+     41,
+     41
+    ]
+   }
+  },
+  "quiet": [
+   2005,
+   2006,
+   2008,
+   2009,
+   2016,
+   2017,
+   2021
+  ]
+ },
+ "best": {
+  "set": {
+   "mosq.K0": 1000,
+   "migration.prevalence": 0.002
+  },
+  "score": -97.1140070676823,
+  "runs": [
+   {
+    "year": 2005,
+    "seed": 7,
+    "reported": 8,
+    "peakWeek": 38,
+    "infections": 678,
+    "horses": 16
+   },
+   {
+    "year": 2005,
+    "seed": 1234,
+    "reported": 5,
+    "peakWeek": 31,
+    "infections": 634,
+    "horses": 20
+   },
+   {
+    "year": 2005,
+    "seed": 20180601,
+    "reported": 2,
+    "peakWeek": 33,
+    "infections": 163,
+    "horses": 1
+   },
+   {
+    "year": 2006,
+    "seed": 7,
+    "reported": 21,
+    "peakWeek": 38,
+    "infections": 2819,
+    "horses": 53
+   },
+   {
+    "year": 2006,
+    "seed": 1234,
+    "reported": 3,
+    "peakWeek": 31,
+    "infections": 362,
+    "horses": 14
+   },
+   {
+    "year": 2006,
+    "seed": 20180601,
+    "reported": 3,
+    "peakWeek": 32,
+    "infections": 513,
+    "horses": 8
+   },
+   {
+    "year": 2008,
+    "seed": 7,
+    "reported": 17,
+    "peakWeek": 40,
+    "infections": 1479,
+    "horses": 36
+   },
+   {
+    "year": 2008,
+    "seed": 1234,
+    "reported": 0,
+    "peakWeek": null,
+    "infections": 87,
+    "horses": 4
+   },
+   {
+    "year": 2008,
+    "seed": 20180601,
+    "reported": 2,
+    "peakWeek": 33,
+    "infections": 269,
+    "horses": 1
+   },
+   {
+    "year": 2009,
+    "seed": 7,
+    "reported": 10,
+    "peakWeek": 22,
+    "infections": 2140,
+    "horses": 34
+   },
+   {
+    "year": 2009,
+    "seed": 1234,
+    "reported": 7,
+    "peakWeek": 40,
+    "infections": 1540,
+    "horses": 44
+   },
+   {
+    "year": 2009,
+    "seed": 20180601,
+    "reported": 17,
+    "peakWeek": 36,
+    "infections": 2007,
+    "horses": 42
+   },
+   {
+    "year": 2012,
+    "seed": 7,
+    "reported": 1,
+    "peakWeek": 46,
+    "infections": 454,
+    "horses": 4
+   },
+   {
+    "year": 2012,
+    "seed": 1234,
+    "reported": 2,
+    "peakWeek": 38,
+    "infections": 327,
+    "horses": 10
+   },
+   {
+    "year": 2012,
+    "seed": 20180601,
+    "reported": 2,
+    "peakWeek": 33,
+    "infections": 129,
+    "horses": 1
+   },
+   {
+    "year": 2016,
+    "seed": 7,
+    "reported": 7,
+    "peakWeek": 42,
+    "infections": 918,
+    "horses": 14
+   },
+   {
+    "year": 2016,
+    "seed": 1234,
+    "reported": 0,
+    "peakWeek": null,
+    "infections": 254,
+    "horses": 14
+   },
+   {
+    "year": 2016,
+    "seed": 20180601,
+    "reported": 3,
+    "peakWeek": 33,
+    "infections": 517,
+    "horses": 8
+   },
+   {
+    "year": 2017,
+    "seed": 7,
+    "reported": 3,
+    "peakWeek": 22,
+    "infections": 432,
+    "horses": 7
+   },
+   {
+    "year": 2017,
+    "seed": 1234,
+    "reported": 6,
+    "peakWeek": 29,
+    "infections": 423,
+    "horses": 12
+   },
+   {
+    "year": 2017,
+    "seed": 20180601,
+    "reported": 1,
+    "peakWeek": 43,
+    "infections": 71,
+    "horses": 0
+   },
+   {
+    "year": 2018,
+    "seed": 7,
+    "reported": 16,
+    "peakWeek": 38,
+    "infections": 2747,
+    "horses": 33
+   },
+   {
+    "year": 2018,
+    "seed": 1234,
+    "reported": 14,
+    "peakWeek": 44,
+    "infections": 2513,
+    "horses": 54
+   },
+   {
+    "year": 2018,
+    "seed": 20180601,
+    "reported": 4,
+    "peakWeek": 28,
+    "infections": 721,
+    "horses": 13
+   },
+   {
+    "year": 2021,
+    "seed": 7,
+    "reported": 1,
+    "peakWeek": 22,
+    "infections": 65,
+    "horses": 0
+   },
+   {
+    "year": 2021,
+    "seed": 1234,
+    "reported": 3,
+    "peakWeek": 29,
+    "infections": 152,
+    "horses": 5
+   },
+   {
+    "year": 2021,
+    "seed": 20180601,
+    "reported": 5,
+    "peakWeek": 21,
+    "infections": 533,
+    "horses": 3
+   },
+   {
+    "year": 2023,
+    "seed": 7,
+    "reported": 0,
+    "peakWeek": null,
+    "infections": 66,
+    "horses": 1
+   },
+   {
+    "year": 2023,
+    "seed": 1234,
+    "reported": 1,
+    "peakWeek": 29,
+    "infections": 225,
+    "horses": 11
+   },
+   {
+    "year": 2023,
+    "seed": 20180601,
+    "reported": 1,
+    "peakWeek": 28,
+    "infections": 78,
+    "horses": 0
+   }
+  ]
+ },
+ "table": [
+  {
+   "set": {
+    "mosq.K0": 1000,
+    "migration.prevalence": 0.002
+   },
+   "score": -97.1140070676823,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 8,
+     "peakWeek": 38,
+     "infections": 678,
+     "horses": 16
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 5,
+     "peakWeek": 31,
+     "infections": 634,
+     "horses": 20
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 163,
+     "horses": 1
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 21,
+     "peakWeek": 38,
+     "infections": 2819,
+     "horses": 53
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 31,
+     "infections": 362,
+     "horses": 14
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 32,
+     "infections": 513,
+     "horses": 8
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 17,
+     "peakWeek": 40,
+     "infections": 1479,
+     "horses": 36
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 87,
+     "horses": 4
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 269,
+     "horses": 1
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 10,
+     "peakWeek": 22,
+     "infections": 2140,
+     "horses": 34
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 7,
+     "peakWeek": 40,
+     "infections": 1540,
+     "horses": 44
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 17,
+     "peakWeek": 36,
+     "infections": 2007,
+     "horses": 42
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 46,
+     "infections": 454,
+     "horses": 4
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 2,
+     "peakWeek": 38,
+     "infections": 327,
+     "horses": 10
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 129,
+     "horses": 1
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 42,
+     "infections": 918,
+     "horses": 14
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 254,
+     "horses": 14
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 33,
+     "infections": 517,
+     "horses": 8
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 3,
+     "peakWeek": 22,
+     "infections": 432,
+     "horses": 7
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 6,
+     "peakWeek": 29,
+     "infections": 423,
+     "horses": 12
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 71,
+     "horses": 0
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 16,
+     "peakWeek": 38,
+     "infections": 2747,
+     "horses": 33
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 14,
+     "peakWeek": 44,
+     "infections": 2513,
+     "horses": 54
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 4,
+     "peakWeek": 28,
+     "infections": 721,
+     "horses": 13
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 65,
+     "horses": 0
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 29,
+     "infections": 152,
+     "horses": 5
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 21,
+     "infections": 533,
+     "horses": 3
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 66,
+     "horses": 1
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 29,
+     "infections": 225,
+     "horses": 11
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 28,
+     "infections": 78,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 1000,
+    "migration.prevalence": 0.004
+   },
+   "score": -106.96918893016529,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 8,
+     "peakWeek": 38,
+     "infections": 678,
+     "horses": 16
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 7,
+     "peakWeek": 30,
+     "infections": 1132,
+     "horses": 45
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 238,
+     "horses": 1
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 21,
+     "peakWeek": 38,
+     "infections": 2819,
+     "horses": 53
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 4,
+     "peakWeek": 31,
+     "infections": 784,
+     "horses": 39
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 11,
+     "peakWeek": 32,
+     "infections": 1479,
+     "horses": 18
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 17,
+     "peakWeek": 40,
+     "infections": 1480,
+     "horses": 36
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 30,
+     "infections": 852,
+     "horses": 33
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 8,
+     "peakWeek": 32,
+     "infections": 972,
+     "horses": 8
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 10,
+     "peakWeek": 22,
+     "infections": 2140,
+     "horses": 34
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 8,
+     "peakWeek": 32,
+     "infections": 1768,
+     "horses": 76
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 17,
+     "peakWeek": 36,
+     "infections": 2046,
+     "horses": 42
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 46,
+     "infections": 456,
+     "horses": 4
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 2,
+     "peakWeek": 38,
+     "infections": 339,
+     "horses": 10
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 4,
+     "peakWeek": 28,
+     "infections": 234,
+     "horses": 1
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 42,
+     "infections": 967,
+     "horses": 14
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 2,
+     "peakWeek": 36,
+     "infections": 1078,
+     "horses": 43
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 6,
+     "peakWeek": 32,
+     "infections": 1165,
+     "horses": 50
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 3,
+     "peakWeek": 22,
+     "infections": 432,
+     "horses": 7
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 7,
+     "peakWeek": 29,
+     "infections": 721,
+     "horses": 28
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 125,
+     "horses": 0
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 16,
+     "peakWeek": 38,
+     "infections": 2747,
+     "horses": 33
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 14,
+     "peakWeek": 44,
+     "infections": 2545,
+     "horses": 54
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 997,
+     "horses": 26
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 66,
+     "horses": 0
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 29,
+     "infections": 158,
+     "horses": 5
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 21,
+     "infections": 591,
+     "horses": 3
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 68,
+     "horses": 1
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 29,
+     "infections": 264,
+     "horses": 16
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 172,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 1000,
+    "migration.prevalence": 0.001
+   },
+   "score": -162.85709988131248,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 41,
+     "infections": 274,
+     "horses": 7
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 67,
+     "horses": 3
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 151,
+     "horses": 1
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 227,
+     "horses": 5
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 71,
+     "horses": 3
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 32,
+     "infections": 496,
+     "horses": 8
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 206,
+     "horses": 6
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 58,
+     "horses": 2
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 265,
+     "horses": 1
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 22,
+     "infections": 1776,
+     "horses": 28
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 60,
+     "horses": 1
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 0,
+     "horses": 0
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 46,
+     "infections": 439,
+     "horses": 4
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 92,
+     "horses": 5
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 33,
+     "infections": 120,
+     "horses": 1
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 42,
+     "infections": 447,
+     "horses": 12
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 88,
+     "horses": 2
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 33,
+     "infections": 506,
+     "horses": 8
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 41,
+     "infections": 197,
+     "horses": 7
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 42,
+     "horses": 2
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 66,
+     "horses": 0
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 42,
+     "infections": 2004,
+     "horses": 32
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 141,
+     "horses": 4
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 33,
+     "infections": 424,
+     "horses": 4
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 58,
+     "horses": 0
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 43,
+     "horses": 2
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 21,
+     "infections": 531,
+     "horses": 3
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 23,
+     "horses": 0
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 112,
+     "horses": 5
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 28,
+     "infections": 75,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 1500,
+    "migration.prevalence": 0.001
+   },
+   "score": -163.6051929787873,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 6,
+     "peakWeek": 22,
+     "infections": 1552,
+     "horses": 27
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 127,
+     "horses": 4
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 437,
+     "horses": 2
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 5,
+     "peakWeek": 32,
+     "infections": 1607,
+     "horses": 19
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 108,
+     "horses": 3
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 6,
+     "peakWeek": 43,
+     "infections": 1680,
+     "horses": 22
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 41,
+     "infections": 987,
+     "horses": 15
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 91,
+     "horses": 2
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 9,
+     "peakWeek": 37,
+     "infections": 1685,
+     "horses": 11
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 35,
+     "peakWeek": 35,
+     "infections": 5041,
+     "horses": 57
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 98,
+     "horses": 2
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 0,
+     "horses": 0
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 44,
+     "infections": 1317,
+     "horses": 11
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 140,
+     "horses": 5
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 474,
+     "horses": 4
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 44,
+     "infections": 1519,
+     "horses": 23
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 149,
+     "horses": 3
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 11,
+     "peakWeek": 41,
+     "infections": 2399,
+     "horses": 24
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 22,
+     "infections": 863,
+     "horses": 17
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 68,
+     "horses": 2
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 231,
+     "horses": 2
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 59,
+     "peakWeek": 38,
+     "infections": 9033,
+     "horses": 83
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 214,
+     "horses": 5
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 12,
+     "peakWeek": 37,
+     "infections": 2487,
+     "horses": 11
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 22,
+     "infections": 184,
+     "horses": 2
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 70,
+     "horses": 3
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 9,
+     "peakWeek": 32,
+     "infections": 1859,
+     "horses": 8
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 228,
+     "horses": 5
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 169,
+     "horses": 6
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 197,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 700,
+    "migration.prevalence": 0.004
+   },
+   "score": -163.85671319750506,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 128,
+     "horses": 1
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 2,
+     "peakWeek": 31,
+     "infections": 233,
+     "horses": 8
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 120,
+     "horses": 0
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 6,
+     "peakWeek": 22,
+     "infections": 550,
+     "horses": 14
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 150,
+     "horses": 6
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 36,
+     "infections": 459,
+     "horses": 4
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 6,
+     "peakWeek": 29,
+     "infections": 475,
+     "horses": 17
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 42,
+     "infections": 239,
+     "horses": 10
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 36,
+     "infections": 313,
+     "horses": 5
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 249,
+     "horses": 3
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 5,
+     "peakWeek": 29,
+     "infections": 460,
+     "horses": 20
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 6,
+     "peakWeek": 52,
+     "infections": 779,
+     "horses": 18
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 160,
+     "horses": 1
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 101,
+     "horses": 3
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 135,
+     "horses": 0
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 22,
+     "infections": 359,
+     "horses": 6
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 42,
+     "infections": 374,
+     "horses": 11
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 413,
+     "horses": 14
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 99,
+     "horses": 3
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 31,
+     "infections": 271,
+     "horses": 11
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 71,
+     "horses": 0
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 729,
+     "horses": 19
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 8,
+     "peakWeek": 40,
+     "infections": 1015,
+     "horses": 21
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 318,
+     "horses": 6
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 31,
+     "horses": 0
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 68,
+     "horses": 3
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 21,
+     "infections": 185,
+     "horses": 1
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 32,
+     "horses": 0
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 131,
+     "horses": 5
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 70,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 700,
+    "migration.prevalence": 0.002
+   },
+   "score": -193.26188338349314,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 127,
+     "horses": 1
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 2,
+     "peakWeek": 31,
+     "infections": 133,
+     "horses": 4
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 75,
+     "horses": 0
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 6,
+     "peakWeek": 22,
+     "infections": 550,
+     "horses": 14
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 137,
+     "horses": 6
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 133,
+     "horses": 2
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 6,
+     "peakWeek": 29,
+     "infections": 474,
+     "horses": 17
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 44,
+     "horses": 2
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 112,
+     "horses": 1
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 248,
+     "horses": 3
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 5,
+     "peakWeek": 29,
+     "infections": 416,
+     "horses": 14
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 6,
+     "peakWeek": 52,
+     "infections": 754,
+     "horses": 18
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 158,
+     "horses": 1
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 94,
+     "horses": 3
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 75,
+     "horses": 0
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 22,
+     "infections": 344,
+     "horses": 6
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 115,
+     "horses": 5
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 164,
+     "horses": 2
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 99,
+     "horses": 3
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 2,
+     "peakWeek": 31,
+     "infections": 143,
+     "horses": 6
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 43,
+     "horses": 0
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 728,
+     "horses": 19
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 8,
+     "peakWeek": 40,
+     "infections": 994,
+     "horses": 21
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 152,
+     "horses": 3
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 30,
+     "horses": 0
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 62,
+     "horses": 3
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 21,
+     "infections": 158,
+     "horses": 0
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 30,
+     "horses": 0
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 111,
+     "horses": 4
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 27,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 700,
+    "migration.prevalence": 0.001
+   },
+   "score": -217.8259366528409,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 39,
+     "horses": 1
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 50,
+     "horses": 2
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 69,
+     "horses": 0
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 49,
+     "horses": 2
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 54,
+     "horses": 2
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 125,
+     "horses": 2
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 76,
+     "horses": 3
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 38,
+     "horses": 2
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 108,
+     "horses": 1
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 1,
+     "peakWeek": 22,
+     "infections": 194,
+     "horses": 3
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 41,
+     "horses": 1
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 0,
+     "horses": 0
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 148,
+     "horses": 1
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 37,
+     "horses": 1
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 67,
+     "horses": 0
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 185,
+     "horses": 5
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 67,
+     "horses": 2
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 159,
+     "horses": 2
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 19,
+     "horses": 3
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 30,
+     "horses": 2
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 40,
+     "horses": 0
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 41,
+     "infections": 613,
+     "horses": 19
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 81,
+     "horses": 2
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 98,
+     "horses": 1
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 24,
+     "horses": 0
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 27,
+     "horses": 1
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 21,
+     "infections": 156,
+     "horses": 0
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 16,
+     "horses": 0
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 79,
+     "horses": 4
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 25,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 1500,
+    "migration.prevalence": 0.002
+   },
+   "score": -237.66218381292038,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 19,
+     "peakWeek": 40,
+     "infections": 2618,
+     "horses": 45
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 12,
+     "peakWeek": 40,
+     "infections": 1968,
+     "horses": 60
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 452,
+     "horses": 2
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 98,
+     "peakWeek": 38,
+     "infections": 14308,
+     "horses": 105
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 11,
+     "peakWeek": 40,
+     "infections": 1535,
+     "horses": 42
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 6,
+     "peakWeek": 43,
+     "infections": 1724,
+     "horses": 23
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 60,
+     "peakWeek": 38,
+     "infections": 8138,
+     "horses": 79
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 7,
+     "peakWeek": 31,
+     "infections": 1040,
+     "horses": 23
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 9,
+     "peakWeek": 37,
+     "infections": 1702,
+     "horses": 11
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 64,
+     "peakWeek": 42,
+     "infections": 8649,
+     "horses": 100
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 28,
+     "peakWeek": 33,
+     "infections": 4413,
+     "horses": 125
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 54,
+     "peakWeek": 36,
+     "infections": 6761,
+     "horses": 76
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 44,
+     "infections": 1338,
+     "horses": 12
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 8,
+     "peakWeek": 40,
+     "infections": 1387,
+     "horses": 30
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 489,
+     "horses": 4
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 16,
+     "peakWeek": 38,
+     "infections": 3360,
+     "horses": 26
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 5,
+     "peakWeek": 33,
+     "infections": 848,
+     "horses": 50
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 17,
+     "peakWeek": 47,
+     "infections": 3330,
+     "horses": 34
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 17,
+     "peakWeek": 38,
+     "infections": 2814,
+     "horses": 42
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 6,
+     "peakWeek": 30,
+     "infections": 1326,
+     "horses": 25
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 237,
+     "horses": 2
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 100,
+     "peakWeek": 38,
+     "infections": 12941,
+     "horses": 124
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 49,
+     "peakWeek": 37,
+     "infections": 6332,
+     "horses": 119
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 29,
+     "peakWeek": 38,
+     "infections": 4983,
+     "horses": 64
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 2,
+     "peakWeek": 22,
+     "infections": 194,
+     "horses": 2
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 30,
+     "infections": 645,
+     "horses": 11
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 9,
+     "peakWeek": 32,
+     "infections": 1862,
+     "horses": 8
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 351,
+     "horses": 6
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 3,
+     "peakWeek": 29,
+     "infections": 529,
+     "horses": 17
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 2,
+     "peakWeek": 28,
+     "infections": 205,
+     "horses": 0
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 2000,
+    "migration.prevalence": 0.001
+   },
+   "score": -237.90723056500565,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 38,
+     "peakWeek": 42,
+     "infections": 5644,
+     "horses": 57
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 159,
+     "horses": 5
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 21,
+     "infections": 1342,
+     "horses": 8
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 31,
+     "peakWeek": 42,
+     "infections": 4923,
+     "horses": 33
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 157,
+     "horses": 4
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 27,
+     "peakWeek": 43,
+     "infections": 4467,
+     "horses": 37
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 15,
+     "peakWeek": 32,
+     "infections": 2796,
+     "horses": 29
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 124,
+     "horses": 3
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 27,
+     "peakWeek": 37,
+     "infections": 4785,
+     "horses": 21
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 66,
+     "peakWeek": 36,
+     "infections": 9629,
+     "horses": 79
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 150,
+     "horses": 2
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 0,
+     "horses": 1
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 21,
+     "peakWeek": 42,
+     "infections": 3599,
+     "horses": 40
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 185,
+     "horses": 6
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 12,
+     "peakWeek": 40,
+     "infections": 2608,
+     "horses": 13
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 20,
+     "peakWeek": 42,
+     "infections": 3700,
+     "horses": 48
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 222,
+     "horses": 3
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 51,
+     "peakWeek": 37,
+     "infections": 8540,
+     "horses": 54
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 12,
+     "peakWeek": 32,
+     "infections": 2673,
+     "horses": 26
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 93,
+     "horses": 2
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 21,
+     "infections": 879,
+     "horses": 6
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 120,
+     "peakWeek": 38,
+     "infections": 18771,
+     "horses": 141
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 4,
+     "peakWeek": 41,
+     "infections": 292,
+     "horses": 7
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 54,
+     "peakWeek": 38,
+     "infections": 9407,
+     "horses": 37
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 31,
+     "infections": 637,
+     "horses": 11
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 103,
+     "horses": 3
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 37,
+     "peakWeek": 32,
+     "infections": 5298,
+     "horses": 21
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 41,
+     "infections": 637,
+     "horses": 10
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 234,
+     "horses": 8
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 429,
+     "horses": 2
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 1500,
+    "migration.prevalence": 0.004
+   },
+   "score": -304.80786708658746,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 19,
+     "peakWeek": 40,
+     "infections": 2619,
+     "horses": 45
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 23,
+     "peakWeek": 40,
+     "infections": 3692,
+     "horses": 132
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 14,
+     "peakWeek": 39,
+     "infections": 2206,
+     "horses": 13
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 98,
+     "peakWeek": 38,
+     "infections": 14311,
+     "horses": 105
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 23,
+     "peakWeek": 40,
+     "infections": 2929,
+     "horses": 121
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 42,
+     "peakWeek": 41,
+     "infections": 5252,
+     "horses": 45
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 60,
+     "peakWeek": 38,
+     "infections": 8140,
+     "horses": 79
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 30,
+     "peakWeek": 40,
+     "infections": 3858,
+     "horses": 100
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 41,
+     "peakWeek": 43,
+     "infections": 5068,
+     "horses": 44
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 64,
+     "peakWeek": 42,
+     "infections": 8650,
+     "horses": 100
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 36,
+     "peakWeek": 33,
+     "infections": 5763,
+     "horses": 235
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 54,
+     "peakWeek": 36,
+     "infections": 6824,
+     "horses": 76
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 7,
+     "peakWeek": 44,
+     "infections": 1344,
+     "horses": 12
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 8,
+     "peakWeek": 40,
+     "infections": 1407,
+     "horses": 30
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 726,
+     "horses": 8
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 22,
+     "peakWeek": 38,
+     "infections": 4365,
+     "horses": 48
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 26,
+     "peakWeek": 44,
+     "infections": 3749,
+     "horses": 128
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 36,
+     "peakWeek": 32,
+     "infections": 6578,
+     "horses": 152
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 17,
+     "peakWeek": 38,
+     "infections": 2814,
+     "horses": 42
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 16,
+     "peakWeek": 36,
+     "infections": 2576,
+     "horses": 83
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 1,
+     "peakWeek": 43,
+     "infections": 573,
+     "horses": 16
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 100,
+     "peakWeek": 38,
+     "infections": 12941,
+     "horses": 124
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 50,
+     "peakWeek": 37,
+     "infections": 6551,
+     "horses": 121
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 40,
+     "peakWeek": 38,
+     "infections": 6219,
+     "horses": 121
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 3,
+     "peakWeek": 22,
+     "infections": 384,
+     "horses": 11
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 4,
+     "peakWeek": 32,
+     "infections": 674,
+     "horses": 15
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 10,
+     "peakWeek": 32,
+     "infections": 2025,
+     "horses": 9
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 0,
+     "peakWeek": null,
+     "infections": 354,
+     "horses": 6
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 4,
+     "peakWeek": 29,
+     "infections": 711,
+     "horses": 31
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 379,
+     "horses": 2
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 2000,
+    "migration.prevalence": 0.002
+   },
+   "score": -561.5207976107905,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 80,
+     "peakWeek": 42,
+     "infections": 10476,
+     "horses": 117
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 23,
+     "peakWeek": 37,
+     "infections": 4975,
+     "horses": 153
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 21,
+     "infections": 1372,
+     "horses": 8
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 215,
+     "peakWeek": 35,
+     "infections": 32076,
+     "horses": 189
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 19,
+     "peakWeek": 33,
+     "infections": 3428,
+     "horses": 91
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 31,
+     "peakWeek": 43,
+     "infections": 4883,
+     "horses": 42
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 155,
+     "peakWeek": 35,
+     "infections": 20731,
+     "horses": 137
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 16,
+     "peakWeek": 40,
+     "infections": 1990,
+     "horses": 34
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 27,
+     "peakWeek": 37,
+     "infections": 4807,
+     "horses": 21
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 145,
+     "peakWeek": 35,
+     "infections": 19526,
+     "horses": 158
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 95,
+     "peakWeek": 38,
+     "infections": 11886,
+     "horses": 294
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 128,
+     "peakWeek": 35,
+     "infections": 15974,
+     "horses": 119
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 21,
+     "peakWeek": 42,
+     "infections": 3625,
+     "horses": 41
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 17,
+     "peakWeek": 33,
+     "infections": 2757,
+     "horses": 53
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 12,
+     "peakWeek": 40,
+     "infections": 2633,
+     "horses": 13
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 108,
+     "peakWeek": 42,
+     "infections": 15909,
+     "horses": 110
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 18,
+     "peakWeek": 40,
+     "infections": 2669,
+     "horses": 96
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 102,
+     "peakWeek": 38,
+     "infections": 12686,
+     "horses": 71
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 66,
+     "peakWeek": 42,
+     "infections": 8834,
+     "horses": 79
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 18,
+     "peakWeek": 30,
+     "infections": 2481,
+     "horses": 43
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 21,
+     "infections": 888,
+     "horses": 6
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 225,
+     "peakWeek": 39,
+     "infections": 34043,
+     "horses": 262
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 80,
+     "peakWeek": 42,
+     "infections": 11136,
+     "horses": 194
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 92,
+     "peakWeek": 42,
+     "infections": 17172,
+     "horses": 149
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 31,
+     "infections": 648,
+     "horses": 11
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 13,
+     "peakWeek": 30,
+     "infections": 1440,
+     "horses": 34
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 37,
+     "peakWeek": 32,
+     "infections": 5306,
+     "horses": 21
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 41,
+     "infections": 903,
+     "horses": 11
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 8,
+     "peakWeek": 30,
+     "infections": 1415,
+     "horses": 58
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 3,
+     "peakWeek": 28,
+     "infections": 447,
+     "horses": 2
+    }
+   ]
+  },
+  {
+   "set": {
+    "mosq.K0": 2000,
+    "migration.prevalence": 0.004
+   },
+   "score": -718.7598424232392,
+   "runs": [
+    {
+     "year": 2005,
+     "seed": 7,
+     "reported": 80,
+     "peakWeek": 42,
+     "infections": 10478,
+     "horses": 117
+    },
+    {
+     "year": 2005,
+     "seed": 1234,
+     "reported": 60,
+     "peakWeek": 37,
+     "infections": 10772,
+     "horses": 337
+    },
+    {
+     "year": 2005,
+     "seed": 20180601,
+     "reported": 34,
+     "peakWeek": 32,
+     "infections": 4695,
+     "horses": 30
+    },
+    {
+     "year": 2006,
+     "seed": 7,
+     "reported": 215,
+     "peakWeek": 35,
+     "infections": 32081,
+     "horses": 189
+    },
+    {
+     "year": 2006,
+     "seed": 1234,
+     "reported": 33,
+     "peakWeek": 40,
+     "infections": 5675,
+     "horses": 204
+    },
+    {
+     "year": 2006,
+     "seed": 20180601,
+     "reported": 91,
+     "peakWeek": 40,
+     "infections": 12541,
+     "horses": 92
+    },
+    {
+     "year": 2008,
+     "seed": 7,
+     "reported": 155,
+     "peakWeek": 35,
+     "infections": 20730,
+     "horses": 137
+    },
+    {
+     "year": 2008,
+     "seed": 1234,
+     "reported": 59,
+     "peakWeek": 42,
+     "infections": 9284,
+     "horses": 149
+    },
+    {
+     "year": 2008,
+     "seed": 20180601,
+     "reported": 86,
+     "peakWeek": 34,
+     "infections": 12062,
+     "horses": 85
+    },
+    {
+     "year": 2009,
+     "seed": 7,
+     "reported": 145,
+     "peakWeek": 35,
+     "infections": 19524,
+     "horses": 158
+    },
+    {
+     "year": 2009,
+     "seed": 1234,
+     "reported": 104,
+     "peakWeek": 34,
+     "infections": 14809,
+     "horses": 467
+    },
+    {
+     "year": 2009,
+     "seed": 20180601,
+     "reported": 128,
+     "peakWeek": 35,
+     "infections": 16059,
+     "horses": 119
+    },
+    {
+     "year": 2012,
+     "seed": 7,
+     "reported": 21,
+     "peakWeek": 42,
+     "infections": 3632,
+     "horses": 41
+    },
+    {
+     "year": 2012,
+     "seed": 1234,
+     "reported": 17,
+     "peakWeek": 33,
+     "infections": 2792,
+     "horses": 53
+    },
+    {
+     "year": 2012,
+     "seed": 20180601,
+     "reported": 14,
+     "peakWeek": 40,
+     "infections": 3296,
+     "horses": 21
+    },
+    {
+     "year": 2016,
+     "seed": 7,
+     "reported": 123,
+     "peakWeek": 42,
+     "infections": 18278,
+     "horses": 138
+    },
+    {
+     "year": 2016,
+     "seed": 1234,
+     "reported": 55,
+     "peakWeek": 42,
+     "infections": 8516,
+     "horses": 215
+    },
+    {
+     "year": 2016,
+     "seed": 20180601,
+     "reported": 154,
+     "peakWeek": 36,
+     "infections": 21351,
+     "horses": 273
+    },
+    {
+     "year": 2017,
+     "seed": 7,
+     "reported": 66,
+     "peakWeek": 42,
+     "infections": 8834,
+     "horses": 79
+    },
+    {
+     "year": 2017,
+     "seed": 1234,
+     "reported": 42,
+     "peakWeek": 32,
+     "infections": 5895,
+     "horses": 143
+    },
+    {
+     "year": 2017,
+     "seed": 20180601,
+     "reported": 8,
+     "peakWeek": 21,
+     "infections": 1591,
+     "horses": 42
+    },
+    {
+     "year": 2018,
+     "seed": 7,
+     "reported": 225,
+     "peakWeek": 39,
+     "infections": 34047,
+     "horses": 262
+    },
+    {
+     "year": 2018,
+     "seed": 1234,
+     "reported": 123,
+     "peakWeek": 37,
+     "infections": 16199,
+     "horses": 218
+    },
+    {
+     "year": 2018,
+     "seed": 20180601,
+     "reported": 129,
+     "peakWeek": 42,
+     "infections": 21186,
+     "horses": 258
+    },
+    {
+     "year": 2021,
+     "seed": 7,
+     "reported": 5,
+     "peakWeek": 31,
+     "infections": 1248,
+     "horses": 29
+    },
+    {
+     "year": 2021,
+     "seed": 1234,
+     "reported": 14,
+     "peakWeek": 30,
+     "infections": 1519,
+     "horses": 44
+    },
+    {
+     "year": 2021,
+     "seed": 20180601,
+     "reported": 43,
+     "peakWeek": 32,
+     "infections": 5873,
+     "horses": 23
+    },
+    {
+     "year": 2023,
+     "seed": 7,
+     "reported": 4,
+     "peakWeek": 41,
+     "infections": 905,
+     "horses": 11
+    },
+    {
+     "year": 2023,
+     "seed": 1234,
+     "reported": 12,
+     "peakWeek": 30,
+     "infections": 2149,
+     "horses": 127
+    },
+    {
+     "year": 2023,
+     "seed": 20180601,
+     "reported": 5,
+     "peakWeek": 28,
+     "infections": 1127,
+     "horses": 19
+    }
+   ]
+  }
+ ]
+}

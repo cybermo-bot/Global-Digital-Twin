@@ -1,5 +1,5 @@
 // Run one season on the real data bundle from the command line and print a summary.
-//   npx tsx scripts/run-season.ts [year] [--json] [--set key=value ...]
+//   npx tsx scripts/run-season.ts [year] [--json] [--seed n] [--set key=value ...]
 // Used for smoke tests, calibration and the backtest.
 
 import { readFileSync, existsSync } from 'node:fs';
@@ -51,7 +51,8 @@ if (process.argv[1] && resolve(process.argv[1]) === resolve(import.meta.filename
   }
   const { params, world } = loadBundle();
   const weather = loadWeather(year);
-  const sc = { ...baselineScenario(year), overrides };
+  const si = args.indexOf('--seed');
+  const sc = { ...baselineScenario(year, si >= 0 ? Number(args[si + 1]) : undefined), overrides };
   const t0 = performance.now();
   const r = runSeason(world, weather, params, sc, { storeCells: false });
   const ms = performance.now() - t0;

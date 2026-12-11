@@ -1,0 +1,366 @@
+{
+ "generated": "2026-12-11",
+ "seeds": [
+  20180601,
+  7,
+  1234
+ ],
+ "summary": {
+  "outbreakYearsMean": 4.566666666666666,
+  "quietYearsMean": 5.885714285714285,
+  "otherYearsMean": 3.242857142857143,
+  "unknownYearsMean": 8.075
+ },
+ "rows": [
+  {
+   "year": 2005,
+   "modelReportedMean": 5,
+   "modelReportedRange": [
+    2,
+    8
+   ],
+   "modelPeakWeeks": [
+    33,
+    38,
+    31
+   ],
+   "modelInfectionsMean": 492,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2006,
+   "modelReportedMean": 9,
+   "modelReportedRange": [
+    3,
+    21
+   ],
+   "modelPeakWeeks": [
+    32,
+    38,
+    31
+   ],
+   "modelInfectionsMean": 1231,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2007,
+   "modelReportedMean": 0.7,
+   "modelReportedRange": [
+    0,
+    1
+   ],
+   "modelPeakWeeks": [
+    33,
+    38
+   ],
+   "modelInfectionsMean": 226,
+   "nationalReported": 2,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2008,
+   "modelReportedMean": 6.3,
+   "modelReportedRange": [
+    0,
+    17
+   ],
+   "modelPeakWeeks": [
+    33,
+    40
+   ],
+   "modelInfectionsMean": 612,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2009,
+   "modelReportedMean": 11.3,
+   "modelReportedRange": [
+    7,
+    17
+   ],
+   "modelPeakWeeks": [
+    36,
+    22,
+    40
+   ],
+   "modelInfectionsMean": 1896,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2010,
+   "modelReportedMean": 2.7,
+   "modelReportedRange": [
+    2,
+    4
+   ],
+   "modelPeakWeeks": [
+    33,
+    22,
+    38
+   ],
+   "modelInfectionsMean": 471,
+   "nationalReported": 2,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2011,
+   "modelReportedMean": 5.3,
+   "modelReportedRange": [
+    0,
+    14
+   ],
+   "modelPeakWeeks": [
+    41,
+    40
+   ],
+   "modelInfectionsMean": 841,
+   "nationalReported": 4,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2012,
+   "modelReportedMean": 1.7,
+   "modelReportedRange": [
+    1,
+    2
+   ],
+   "modelPeakWeeks": [
+    33,
+    46,
+    38
+   ],
+   "modelInfectionsMean": 303,
+   "nationalReported": 98,
+   "regionalReported": 6,
+   "kind": "outbreak"
+  },
+  {
+   "year": 2013,
+   "modelReportedMean": 2,
+   "modelReportedRange": [
+    1,
+    3
+   ],
+   "modelPeakWeeks": [
+    43,
+    38,
+    38
+   ],
+   "modelInfectionsMean": 275,
+   "nationalReported": 17,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2014,
+   "modelReportedMean": 4,
+   "modelReportedRange": [
+    1,
+    9
+   ],
+   "modelPeakWeeks": [
+    33,
+    38,
+    31
+   ],
+   "modelInfectionsMean": 579,
+   "nationalReported": 34,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2015,
+   "modelReportedMean": 4.3,
+   "modelReportedRange": [
+    3,
+    7
+   ],
+   "modelPeakWeeks": [
+    33,
+    22,
+    29
+   ],
+   "modelInfectionsMean": 761,
+   "nationalReported": 35,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2016,
+   "modelReportedMean": 3.3,
+   "modelReportedRange": [
+    0,
+    7
+   ],
+   "modelPeakWeeks": [
+    33,
+    42
+   ],
+   "modelInfectionsMean": 563,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2017,
+   "modelReportedMean": 3.3,
+   "modelReportedRange": [
+    1,
+    6
+   ],
+   "modelPeakWeeks": [
+    43,
+    22,
+    29
+   ],
+   "modelInfectionsMean": 309,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2018,
+   "modelReportedMean": 11.3,
+   "modelReportedRange": [
+    4,
+    16
+   ],
+   "modelPeakWeeks": [
+    28,
+    38,
+    44
+   ],
+   "modelInfectionsMean": 1994,
+   "nationalReported": 114,
+   "regionalReported": 6,
+   "kind": "outbreak"
+  },
+  {
+   "year": 2019,
+   "modelReportedMean": 3.3,
+   "modelReportedRange": [
+    0,
+    6
+   ],
+   "modelPeakWeeks": [
+    41,
+    29
+   ],
+   "modelInfectionsMean": 482,
+   "nationalReported": null,
+   "regionalReported": null,
+   "kind": "unknown"
+  },
+  {
+   "year": 2020,
+   "modelReportedMean": 5.3,
+   "modelReportedRange": [
+    4,
+    7
+   ],
+   "modelPeakWeeks": [
+    21,
+    38,
+    31
+   ],
+   "modelInfectionsMean": 737,
+   "nationalReported": null,
+   "regionalReported": null,
+   "kind": "unknown"
+  },
+  {
+   "year": 2021,
+   "modelReportedMean": 3,
+   "modelReportedRange": [
+    1,
+    5
+   ],
+   "modelPeakWeeks": [
+    21,
+    22,
+    29
+   ],
+   "modelInfectionsMean": 250,
+   "nationalReported": 0,
+   "regionalReported": 0,
+   "kind": "quiet"
+  },
+  {
+   "year": 2022,
+   "modelReportedMean": 3.7,
+   "modelReportedRange": [
+    1,
+    8
+   ],
+   "modelPeakWeeks": [
+    43,
+    40,
+    29
+   ],
+   "modelInfectionsMean": 340,
+   "nationalReported": 3,
+   "regionalReported": null,
+   "kind": "other"
+  },
+  {
+   "year": 2023,
+   "modelReportedMean": 0.7,
+   "modelReportedRange": [
+    0,
+    1
+   ],
+   "modelPeakWeeks": [
+    28,
+    29
+   ],
+   "modelInfectionsMean": 123,
+   "nationalReported": 20,
+   "regionalReported": 3,
+   "kind": "outbreak"
+  },
+  {
+   "year": 2024,
+   "modelReportedMean": 12,
+   "modelReportedRange": [
+    0,
+    32
+   ],
+   "modelPeakWeeks": [
+    28,
+    38
+   ],
+   "modelInfectionsMean": 1841,
+   "nationalReported": null,
+   "regionalReported": null,
+   "kind": "unknown"
+  },
+  {
+   "year": 2025,
+   "modelReportedMean": 11.7,
+   "modelReportedRange": [
+    6,
+    22
+   ],
+   "modelPeakWeeks": [
+    47,
+    38,
+    29
+   ],
+   "modelInfectionsMean": 1822,
+   "nationalReported": null,
+   "regionalReported": null,
+   "kind": "unknown"
+  }
+ ]
+}
