@@ -855,6 +855,22 @@
    "bytes": 64889388,
    "sha256": "ed7d049117cc944a8c47a416b16ade642cbd1392bbcce3c677450d3234dbf680",
    "fetchedUtc": "2026-11-21T01:47:46Z"
+  },
+  {
+   "assetId": "micro.virion.7kva",
+   "path": "assets/original/micro.virion.7kva/7KVA.cif",
+   "url": "https://files.rcsb.org/download/7KVA.cif",
+   "bytes": 1458173,
+   "sha256": "c52b8a5c4b9eb80036a6b35e72bc932b8e811f8c4f06be791f6dfaccc83af083",
+   "fetchedUtc": "2026-11-21T10:13:15Z"
+  },
+  {
+   "assetId": "micro.virion.7kva",
+   "path": "assets/original/micro.virion.7kva/7KVA_entry.json",
+   "url": "https://data.rcsb.org/rest/v1/core/entry/7KVA",
+   "bytes": 15220,
+   "sha256": "7d01327e2e04679b053bb0589b1da9335e777ac3002571451c17732e085acf4d",
+   "fetchedUtc": "2026-11-21T10:13:17Z"
   }
  ]
 }

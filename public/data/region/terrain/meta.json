@@ -1,0 +1,23 @@
+{
+ "bbox": [
+  9.4,
+  36.55,
+  10.6,
+  37.35
+ ],
+ "width": 2400,
+ "height": 1600,
+ "pixelDeg": 0.0005,
+ "crs": "EPSG:4326",
+ "origin": "NW corner, row 0 north",
+ "minElevation": -3.49,
+ "maxElevation": 763.01,
+ "encoding": "terrarium",
+ "decode": "elevation_m = R*256 + G + B/256 - 32768",
+ "verticalDatum": "EGM2008 geoid",
+ "resampling": "area average from 1 arc-second (about 30 m)",
+ "source": "copernicus-dem-glo30",
+ "attribution": "Produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+ "missingPixels": 0,
+ "note": "Sea and lagoon surfaces are 0 m or flattened water levels in the source DEM (DSM: includes buildings and trees)."
+}

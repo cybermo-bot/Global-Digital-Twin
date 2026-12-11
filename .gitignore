@@ -14,3 +14,9 @@ tools/gltf-transform/node_modules/
 video/out/
 video/frames/
 .vite/
+
+# local-only
+__pycache__/
+*.pyc
+scratch/
+Claude outputs/

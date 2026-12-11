@@ -31,6 +31,7 @@ export function hashKey(a: number, b: number, c = 0, d = 0): number {
 /** Small fast generator (sfc32, public domain) with helpers for the distributions we need. */
 export class Rng {
   private a: number;
+  private spare = NaN;
   private b: number;
   private c: number;
   private d: number;
@@ -44,6 +45,7 @@ export class Rng {
   }
 
   reseed(seed: number): this {
+    this.spare = NaN;
     this.a = hash32(seed ^ 0xdeadbeef);
     this.b = hash32(seed ^ 0x41c64e6d);
     this.c = hash32(seed ^ 0x6c078965);
@@ -72,22 +74,33 @@ export class Rng {
     return (this.nextU32() + 0.5) / 4294967296;
   }
 
+  /** Standard normal (Box-Muller; the second value of each pair is kept for the next call). */
   normal(): number {
+    if (this.spare === this.spare) {
+      const s = this.spare;
+      this.spare = NaN;
+      return s;
+    }
     const u = this.nextOpen();
     const v = this.nextOpen();
-    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+    const r = Math.sqrt(-2 * Math.log(u));
+    this.spare = r * Math.sin(2 * Math.PI * v);
+    return r * Math.cos(2 * Math.PI * v);
   }
 
   /** Poisson draw. Exact inversion for small means, normal approximation above 30. */
   poisson(mean: number): number {
     if (!(mean > 0)) return 0;
     if (mean < 30) {
-      const L = Math.exp(-mean);
+      // Sequential search inversion: exact, one uniform per draw.
+      let pk = Math.exp(-mean);
+      let F = pk;
+      const u = this.next();
       let k = 0;
-      let p = this.next();
-      while (p > L) {
+      while (u > F && k < 400) {
         k++;
-        p *= this.next();
+        pk *= mean / k;
+        F += pk;
       }
       return k;
     }
@@ -96,9 +109,10 @@ export class Rng {
   }
 
   /**
-   * Binomial draw for n trials with probability p.
-   * Exact Bernoulli sum for tiny n, Poisson limit for rare events, normal approximation
-   * otherwise. Always returns an integer in [0, n].
+   * Binomial draw for n trials with probability p, always an integer in [0, n].
+   * Exact inversion (BINV, Kachitvichyanukul and Schmeiser 1988) when n*p < 20: one uniform and
+   * about n*p steps. Above that, the normal approximation with continuity rounding, whose error
+   * is negligible at those means for this model's purposes.
    */
   binomial(n: number, p: number): number {
     n = Math.floor(n);
@@ -106,18 +120,22 @@ export class Rng {
     if (p >= 1) return n;
     if (p > 0.5) return n - this.binomial(n, 1 - p);
     const mean = n * p;
-    let x: number;
-    if (n < 25) {
-      x = 0;
-      for (let i = 0; i < n; i++) if (this.next() < p) x++;
+    if (mean < 20) {
+      const q = 1 - p;
+      const s = p / q;
+      const a = (n + 1) * s;
+      let r = Math.pow(q, n);
+      let u = this.next();
+      let x = 0;
+      while (u > r) {
+        u -= r;
+        x++;
+        if (x >= n) return n;
+        r *= a / x - s;
+      }
       return x;
     }
-    if (mean < 12) {
-      x = this.poisson(mean);
-    } else {
-      const sd = Math.sqrt(mean * (1 - p));
-      x = Math.round(mean + sd * this.normal());
-    }
+    let x = Math.round(mean + Math.sqrt(mean * (1 - p)) * this.normal());
     if (x < 0) x = 0;
     if (x > n) x = n;
     return x;

@@ -1,0 +1,97 @@
+/* Sentinel design tokens. One coherent language: a dark, quiet field instrument.
+   Ground and panels take the colour of the Tunis lagoons at night; text is salt-flat pale;
+   one accent (lagoon light) for the time cursor, focus and selection only. */
+
+@font-face { font-display: swap; }
+
+:root {
+  --ground: #0d1b1d;
+  --surface: #13272a;
+  --surface-2: #183235;
+  --line: #2a4246;
+  --text: #dde5df;
+  --muted: #8ea19c;
+  --accent: #7fe0d8;
+  --accent-ink: #072523;
+  --scrim: rgba(9, 20, 22, 0.78);
+
+  /* Data states. Signal states validated with the dataviz validator (--pairs all, dark surface):
+     all checks pass, worst CVD dE 8.5. Susceptible is the recessive neutral class by design.
+     Vaccinated shares the immune hue and is told apart by a ringed glyph (secondary encoding). */
+  --s-susceptible: #6f8783;
+  --s-exposed: #b8861f;
+  --s-infectious: #e8336f;
+  --s-recovered: #8378d6;
+  --s-vaccinated: #8378d6;
+  --s-dead: #f2efe9;
+  --fork: #9280dd;
+
+  --font-ui: 'Readex Pro Variable', 'Readex Pro', system-ui, sans-serif;
+  --font-text: 'Markazi Text Variable', 'Markazi Text', Georgia, serif;
+
+  /* Type scale (1.2 minor third), sized for a 1080p projector viewed from the back of a room. */
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.3125rem;
+  --t-xl: 1.75rem;
+  --t-xxl: 2.5rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-s: 3px;
+  --radius-m: 6px;
+  --edge: clamp(16px, 2.2vw, 40px);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Bright room: projectors wash out dark interfaces. Pale cool-grey survey paper, ink text. */
+:root[data-theme='bright'] {
+  --ground: #e4ebe7;
+  --surface: #f2f6f3;
+  --surface-2: #dde6e1;
+  --line: #a9bab3;
+  --text: #0e2224;
+  --muted: #3f5753;
+  --accent: #0a7a72;
+  --accent-ink: #ffffff;
+  --scrim: rgba(236, 242, 239, 0.9);
+  --s-susceptible: #5d726e;
+  --s-exposed: #a06d00;
+  --s-infectious: #c4004f;
+  --s-recovered: #5a4fb3;
+  --s-vaccinated: #5a4fb3;
+  --s-dead: #1a1a1a;
+  --fork: #7a55c8;
+}
+
+/* High contrast: pure black and white chrome, maximum separation of states. */
+:root[data-theme='contrast'] {
+  --ground: #000000;
+  --surface: #000000;
+  --surface-2: #101010;
+  --line: #ffffff;
+  --text: #ffffff;
+  --muted: #e6e6e6;
+  --accent: #00ffee;
+  --accent-ink: #000000;
+  --scrim: rgba(0, 0, 0, 0.92);
+  --s-susceptible: #b0b0b0;
+  --s-exposed: #ffd400;
+  --s-infectious: #ff2a6d;
+  --s-recovered: #b7a6ff;
+  --s-vaccinated: #b7a6ff;
+  --s-dead: #ffffff;
+  --fork: #b7a6ff;
+}
+
+:root[dir='rtl'] {
+  --font-ui: 'Readex Pro Variable', 'Readex Pro', 'Segoe UI', sans-serif;
+}

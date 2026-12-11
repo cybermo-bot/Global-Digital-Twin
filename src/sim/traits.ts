@@ -64,10 +64,16 @@ export class TraitTable {
   static readonly STEP = 0.1;
   readonly values: Float32Array;
 
-  constructor(readonly curve: TraitCurve) {
+  constructor(curve: TraitCurve | ((T: number) => number)) {
     const n = Math.round((TraitTable.TMAX - TraitTable.TMIN) / TraitTable.STEP) + 1;
     this.values = new Float32Array(n);
-    for (let i = 0; i < n; i++) this.values[i] = evalTrait(curve, TraitTable.TMIN + i * TraitTable.STEP);
+    const f = typeof curve === 'function' ? curve : (T: number) => evalTrait(curve, T);
+    for (let i = 0; i < n; i++) this.values[i] = f(TraitTable.TMIN + i * TraitTable.STEP);
+  }
+
+  /** Table from any function of temperature (used for composite traits such as EFD = EFGC x a). */
+  static fromFn(f: (T: number) => number): TraitTable {
+    return new TraitTable(f);
   }
 
   at(T: number): number {

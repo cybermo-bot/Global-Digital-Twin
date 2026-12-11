@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "version": "1",
+    "updated": "2026-11-21",
+    "purpose": "Calibration targets for the Sentinel WNV digital twin: reported human West Nile cases in Tunisia by year, with deaths, onset dates and whatever geographical detail the primary sources print.",
+    "window": "2005 to 2025 as requested, plus the 1997 and 2003 epidemics which precede the window but are the historical anchors every Tunisian source refers back to.",
+    "sentinelGovernorates": ["Tunis", "Ariana", "Manouba", "Ben Arous", "Bizerte"],
+    "caseDefinitionWarning": "Tunisian national surveillance is built around NEUROINVASIVE disease. A suspect case is a patient with clear (non purulent) cerebrospinal fluid taken after a febrile episode with meningitis or meningoencephalitis and no identified cause. Patients with West Nile fever and no neurological signs do not meet the definition and are almost never tested, so 'cases reported' in this file is close to 'neuroinvasive cases ascertained', not total infections. Compare against the model's neuroinvasive output multiplied by surv.reporting.neuro, not against total human infections.",
+    "classificationWarning": "From 2018 onward ONMNE publishes four classes: confirmed primary infection (RT-PCR), probable primary infection (IgM+ and IgG+), isolated IgM positive, and old infection (isolated IgG+). Only the first two should be summed as incident cases for a given season. Isolated IgM can reflect cross reaction with Usutu virus, which circulates in Tunisia, and old IgG is past exposure. Earlier years mix these classes differently, so year to year totals are not strictly comparable.",
+    "conflictPolicy": "Where sources disagree the numbers are recorded side by side in 'alternatives' with their own source. Nothing is averaged or reconciled.",
+    "fieldNotes": {
+      "humanCasesReported": "Best single figure for incident human cases reported that season, on the definition given in 'countedAs'. null where no accessible source gives a number.",
+      "neuroinvasive": "Cases with neurological disease, where the source separates them.",
+      "deaths": "Deaths among reported cases.",
+      "onsetFirst / onsetLast": "Date of onset of signs of the first and last case of the season as printed by the source, not date of report.",
+      "peakMonth": "Month containing the epidemic peak by date of onset.",
+      "status": "CITED (number read in the named source at the named location), INFERRED (not printed but follows necessarily from a printed statement, reasoning in the note), or UNKNOWN (no accessible source)."
+    },
+    "citationKeys": "Keys match data/parameters.json and data/sources/literature.json."
+  },
+
+  "years": [
+    {
+      "year": 1997,
+      "scope": "national",
+      "countedAs": "cases reported during the epidemic, definition not stated by the source",
+      "humanCasesReported": 111,
+      "neuroinvasive": null,
+      "deaths": 8,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": "Centre Est of Tunisia through to the gulf of Gabes, as printed. The Sentinel region in the north was not involved.",
+      "source": "onmne2018dispositif",
+      "location": "Section 'La Tunisie': 'En Tunisie, deux epidemies a VWN ont eu lieu : en 1997 (111 cas, 8 deces) et en 2003 (112 cas, 9 deces) et ont touche les regions du Centre Est jusqu'au golfe de Gabes.'",
+      "status": "CITED",
+      "alternatives": [
+        {
+          "humanCasesReported": 173,
+          "deaths": 8,
+          "countedAs": "neuroinvasive outbreak cases",
+          "source": "barhoumi2025",
+          "location": "Introduction: 'In Tunisia, neuroinvasive outbreaks in humans were reported in 1997 (173 cases with eight deaths), in 2003 (21 cases and three deaths), and in 2012 (86 cases and 12 deaths)'",
+          "status": "CITED"
+        }
+      ],
+      "note": "CONFLICT, UNRESOLVED. The health ministry observatory says 111 cases, the 2025 peer reviewed surveillance paper says 173. The two agree on 8 deaths. The difference is most likely a different case definition (all reported cases versus laboratory confirmed, or hospital series versus national notification); neither source states which. Use the ONMNE figure for consistency with the other ONMNE years and keep the higher figure as the upper bound. Outside the Sentinel region in any case."
+    },
+    {
+      "year": 2003,
+      "scope": "national",
+      "countedAs": "cases reported during the epidemic, definition not stated by the source",
+      "humanCasesReported": 112,
+      "neuroinvasive": null,
+      "deaths": 9,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": "Centre Est of Tunisia through to the gulf of Gabes, as printed. Not the Sentinel region.",
+      "source": "onmne2018dispositif",
+      "location": "Section 'La Tunisie', same sentence as the 1997 entry",
+      "status": "CITED",
+      "alternatives": [
+        {
+          "humanCasesReported": 21,
+          "deaths": 3,
+          "countedAs": "neuroinvasive outbreak cases",
+          "source": "barhoumi2025",
+          "location": "Introduction, same sentence as the 1997 alternative",
+          "status": "CITED"
+        }
+      ],
+      "note": "CONFLICT, UNRESOLVED AND LARGE: 112 cases with 9 deaths versus 21 cases with 3 deaths, a factor of five. Do not average. The ONMNE figure makes 2003 comparable in size to 1997, the Barhoumi figure makes it a small event. The deaths differ too, so this is not simply a confirmed versus notified distinction. Flag to the user wherever 2003 is displayed."
+    },
+
+    { "year": 2005, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 0, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": "onmne2013", "location": "Section I 'Contexte': 'La surveillance humaine d'infections a VWN de 2004 a 2011 a permis d'isoler des cas sporadiques dans les gouvernorats de Kairouan (2 cas en 2007), Jendouba (2 cas en 2010), Kebili (3 cas en 2011) et Sfax (1 cas en 2011).'", "status": "INFERRED", "note": "Not printed as zero. The source enumerates every sporadic case found by national human surveillance over 2004 to 2011 and names no case in this year, so zero reported cases follows. Absence of reported cases is not absence of transmission: no serosurvey covered this year." },
+    { "year": 2006, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 0, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": "onmne2013", "location": "Section I 'Contexte', same enumeration", "status": "INFERRED", "note": "Same reasoning as 2005." },
+    { "year": 2007, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 2, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": "Kairouan (2 cases). Not the Sentinel region.", "source": "onmne2013", "location": "Section I 'Contexte': '(2 cas en 2007)' for Kairouan", "status": "CITED", "note": "Kairouan is the governorate where bahri2011 later measured the highest human seroprevalence in Tunisia (27.7 percent), so these two cases sit on top of substantial silent circulation." },
+    { "year": 2008, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 0, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": "onmne2013", "location": "Section I 'Contexte', same enumeration", "status": "INFERRED", "note": "Same reasoning as 2005." },
+    { "year": 2009, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 0, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": "onmne2013", "location": "Section I 'Contexte', same enumeration", "status": "INFERRED", "note": "Same reasoning as 2005. IMPORTANT CONTRAST: this is the year of the national equine survey that found 28 percent of 1189 equids seropositive (bargaoui2015, see data/calibration/equine_serology.json). Zero reported human cases alongside widespread equine exposure is the clearest Tunisian evidence that human surveillance sees only the neuroinvasive tip of the iceberg, and is a strong constraint on surv.reporting.neuro and surv.reporting.fever." },
+    { "year": 2010, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 2, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": "Jendouba (2 cases). Not the Sentinel region, but Jendouba is the north west governorate on the upper Medjerda, immediately upstream of the Sentinel bbox.", "source": "onmne2013", "location": "Section I 'Contexte': '(2 cas en 2010)' for Jendouba", "status": "CITED", "note": "The revised surveillance system was handed to ONMNE in 2010, so ascertainment improves from this year on." },
+    { "year": 2011, "scope": "national", "countedAs": "sporadic cases detected by human surveillance", "humanCasesReported": 4, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": "Kebili (3 cases) and Sfax (1 case). Not the Sentinel region.", "source": "onmne2013", "location": "Section I 'Contexte': '(3 cas en 2011)' for Kebili and '(1 cas en 2011)' for Sfax", "status": "CITED", "note": "Sum of the two printed figures. Silent vector circulation was already under way in the centre east: monastiri2018 found WNV RNA in a Culex pipiens pool captured in October 2011 in the Monastir region with no human cases reported there that year, which they read as silent circulation preceding the 2012 epidemic." },
+
+    {
+      "year": 2012,
+      "scope": "national",
+      "countedAs": "laboratory confirmed cases, of which the neuroinvasive subset is given separately",
+      "humanCasesReported": 98,
+      "neuroinvasive": 86,
+      "deaths": 12,
+      "onsetFirst": "2012-07-17",
+      "onsetLast": "2012-12-21",
+      "peakMonth": "2012-10",
+      "peakIsoWeek": 40,
+      "caseFatalityOfNeuroinvasive": 0.14,
+      "incidencePer100000": 0.8,
+      "regions": "Thirteen governorates. First case Monastir (onset 17 July), then Sousse (26 July), Gabes (11 August), Kebili (21 August), Jendouba (12 September), Medenine (15 September), Mahdia (1 October), Bizerte (3 October), Tozeur (10 October), Sfax (17 October), Sidi Bouzid (20 October), Kairouan (29 October), Nabeul (5 November).",
+      "byGovernorate": {
+        "Gabes": 20, "Monastir": 15, "Kebili": 13, "Mahdia": 9, "Bizerte": 6, "Sousse": 6, "Jendouba": 5, "Medenine": 3, "SidiBouzid": 3, "Sfax": 2, "Kairouan": 2, "Tozeur": 1, "Nabeul": 1
+      },
+      "byGovernorateNote": "Confirmed NEUROINVASIVE cases by governorate, read from figure 4 of the bulletin. The thirteen values sum to exactly 86, which matches the printed total, so the figure was read correctly.",
+      "incidenceByGovernoratePer100000": { "Kebili": 8.4, "Gabes": 5.4, "Monastir": 2.9, "Mahdia": 2.3, "Jendouba": 1.2, "Bizerte": 1.1, "Sfax": 0.2, "Nabeul": 0.1 },
+      "incidenceByGovernorateNote": "As printed in the text. The bulletin prints '5,4/10.000 H' for Gabes, which is an obvious typographic slip for 5.4 per 100,000 given the 20 cases and the governorate population; recorded as per 100,000. Governorates not listed had intermediate incidence and no figure was printed.",
+      "weeklyNeuroinvasiveByOnset": {
+        "29": 1, "30": 1, "31": 0, "32": 2, "33": 0, "34": 3, "35": 1, "36": 5, "37": 5, "38": 7, "39": 3,
+        "40": 16, "41": 8, "42": 14, "43": 6, "44": 3, "45": 5, "46": 2, "47": 2, "48": 1, "49": 0, "50": 0, "51": 1
+      },
+      "weeklySeriesNote": "ISO week of onset of signs, read from figure 2 of the bulletin (N=86). The 23 values sum to exactly 86, matching the printed total, which validates the reading. ISO week 29 of 2012 begins 16 July and week 51 begins 17 December, consistent with the printed first onset 17 July and last onset 21 December. THIS IS THE PRINCIPAL SEASONAL SHAPE TARGET for the model: a slow build through August and September, a sharp peak in the first week of October, and a long tail to late December.",
+      "demographics": {
+        "sexRatioMF": 1.9, "males": 56, "females": 30,
+        "medianAgeYears": 53, "ageRangeYears": [0.375, 93], "ageKnownFor": 79,
+        "shareOver40": 0.633,
+        "ageDistributionPercent": { "<=20": 15.2, "20-40": 21.5, "40-60": 22.8, "60-80": 32.9, ">80": 7.6 },
+        "medianAgeAtDeathYears": 72,
+        "caseFatalityFemale": 0.167, "caseFatalityMale": 0.125
+      },
+      "surveillanceDelaysDays": { "onsetToHospitalisationMedian": 4.0, "onsetToHospitalisationMean": 5.7, "hospitalisationToDespatchMedian": 2.0, "receiptToConfirmationMedian": 6.5, "onsetToConfirmationMedian": 18.0, "onsetToConfirmationMean": 20.2, "onsetToConfirmationRange": [5, 82] },
+      "source": "onmne2013",
+      "location": "Section IV: 'Au total 98 cas ont ete confirme positifs au VWN par les differents laboratoires dont 86 cas de formes neurologiques'; header 'Bilan annee 2012: 86 cas confirme de formes neurologiques, 12 deces, Debut de l'epidemie : 17 juillet, Fin de l'epidemie : 21 decembre'; figures 2, 4, 5, 6, 7 and tables 3 and 4",
+      "status": "CITED",
+      "alternatives": [
+        { "humanCasesReported": 86, "deaths": 12, "countedAs": "neuroinvasive outbreak cases", "source": "barhoumi2025", "location": "Introduction: 'in 2012 (86 cases and 12 deaths)'", "status": "CITED", "note": "Agrees exactly with ONMNE on the neuroinvasive count and the deaths. 2012 is the one Tunisian epidemic where the sources do not conflict." }
+      ],
+      "note": "THE BEST CALIBRATION YEAR by a wide margin: it is the only Tunisian season with a published weekly onset curve, a governorate breakdown, an age distribution, a death list and measured reporting delays. BUT the Sentinel region barely participated: Bizerte contributed 6 of 86 cases and Tunis, Ariana, Manouba and Ben Arous contributed none. The epicentre was the Sahel (Monastir, Sousse, Mahdia) and the south (Gabes, Kebili). The epidemic also ran past the bulletin's closing date: monastiri2018 detected WNV RNA in cerebrospinal fluid of 4 patients in November 2012, 1 in December 2012 and 2 more in January 2013, so the true tail extends into 2013."
+    },
+
+    {
+      "year": 2013,
+      "scope": "national",
+      "countedAs": "see alternatives, the two sources count differently",
+      "humanCasesReported": 17,
+      "neuroinvasive": null,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": null,
+      "source": "onmne2018dispositif",
+      "location": "Section V 'Justification du nouveau protocole': 'Le systeme de surveillance a permis d'identifier en 2013, 17 cas IgM+ et IgG+, 34 cas en 2014, 35 cas en 2015 et 13 cas en 2016.'",
+      "status": "CITED",
+      "alternatives": [
+        { "humanCasesReported": 5, "countedAs": "recent infection confirmed by seroneutralisation at the Marseille arbovirus reference centre", "source": "onmne2018dispositif", "location": "Same section: '55 cas ont pu etres confirmes infection recente par le virus West Nile, 36 cas en 2012, 5 cas en 2013, 2 cas en 2014 et 12 cas en 2015.'", "status": "CITED" },
+        { "humanCasesReported": 7, "countedAs": "confirmed cases", "source": "onmne2018bulletin", "location": "Section IV: 'le nombre de cas confirmes en 2018 a depasse celui des annees precedentes : 7 cas en 2013, 7 cas en 2014, 15 cas en 2015, 0 en 2016 et 0 en 2017'", "status": "CITED" }
+      ],
+      "note": "THREE DIFFERENT NUMBERS FOR THE SAME YEAR, all from ONMNE: 17 screened positive on IgM and IgG, 5 confirmed by seroneutralisation, 7 called confirmed in the 2018 bulletin. They are not contradictory so much as three different rungs of the confirmation ladder, and the 5 versus 7 gap is unexplained. For calibration use the seroneutralisation figure as the lower bound and the IgM+IgG figure as the upper bound. The Institut Pasteur de Tunis could not run seroneutralisation itself in these years, so samples went to Marseille, which is why the confirmed counts are both small and late."
+    },
+    {
+      "year": 2014,
+      "scope": "national",
+      "countedAs": "see alternatives",
+      "humanCasesReported": 34,
+      "neuroinvasive": null,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": null,
+      "source": "onmne2018dispositif",
+      "location": "Section V, same sentence: '34 cas en 2014'",
+      "status": "CITED",
+      "alternatives": [
+        { "humanCasesReported": 2, "countedAs": "recent infection confirmed by seroneutralisation", "source": "onmne2018dispositif", "location": "Section V, same sentence: '2 cas en 2014'", "status": "CITED" },
+        { "humanCasesReported": 7, "countedAs": "confirmed cases", "source": "onmne2018bulletin", "location": "Section IV: '7 cas en 2014'", "status": "CITED" }
+      ],
+      "note": "Same three-rung problem as 2013. Note the striking mismatch: 34 people screened IgM and IgG positive but only 2 confirmed by neutralisation, a 17 to 1 ratio. Usutu virus circulates in Tunisia and cross reacts in ELISA (ayadi2017 found Usutu antibodies in Tunisian doves; barhoumi2025 state they could not run neutralisation), so a large part of the IgM and IgG signal in these quiet years is probably not WNV. Treat ELISA-only counts as an upper bound everywhere in this file."
+    },
+    {
+      "year": 2015,
+      "scope": "national",
+      "countedAs": "see alternatives",
+      "humanCasesReported": 35,
+      "neuroinvasive": null,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": null,
+      "source": "onmne2018dispositif",
+      "location": "Section V, same sentence: '35 cas en 2015'",
+      "status": "CITED",
+      "alternatives": [
+        { "humanCasesReported": 12, "countedAs": "recent infection confirmed by seroneutralisation", "source": "onmne2018dispositif", "location": "Section V, same sentence: '12 cas en 2015'", "status": "CITED" },
+        { "humanCasesReported": 15, "countedAs": "confirmed cases", "source": "onmne2018bulletin", "location": "Section IV: '15 cas en 2015'", "status": "CITED" }
+      ],
+      "note": "The two confirmation-based figures (12 and 15) are close here, so 2015 looks like a genuine small transmission season rather than pure serological noise. There is independent support for virus circulation around this time: monastiri2018 cite a central Tunisian study detecting WNV in Culex pipiens during the 2014 transmission season."
+    },
+    {
+      "year": 2016,
+      "scope": "national",
+      "countedAs": "see alternatives",
+      "humanCasesReported": 0,
+      "neuroinvasive": null,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": null,
+      "source": "onmne2018bulletin",
+      "location": "Section IV: '0 en 2016 et 0 en 2017'",
+      "status": "CITED",
+      "alternatives": [
+        { "humanCasesReported": 13, "countedAs": "IgM positive and IgG positive on screening, not confirmed", "source": "onmne2018dispositif", "location": "Section V, same sentence: '13 cas en 2016'", "status": "CITED" }
+      ],
+      "note": "QUIET YEAR for calibration purposes: zero confirmed cases despite 13 screening positives. Use 2016 and 2017 as the model's 'no outbreak' targets."
+    },
+    {
+      "year": 2017,
+      "scope": "national",
+      "countedAs": "confirmed cases",
+      "humanCasesReported": 0,
+      "neuroinvasive": null,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": null,
+      "source": "onmne2018bulletin",
+      "location": "Section IV: '0 en 2016 et 0 en 2017'",
+      "status": "CITED",
+      "note": "QUIET YEAR. No screening figure is published for 2017, only the confirmed count of zero."
+    },
+
+    {
+      "year": 2018,
+      "scope": "national",
+      "countedAs": "confirmed plus probable primary infections, out of 377 notified suspects",
+      "humanCasesReported": 114,
+      "confirmedRtPcr": 49,
+      "probable": 65,
+      "isolatedIgmPositive": 59,
+      "oldInfection": 10,
+      "pendingAnalysis": 15,
+      "negative": 179,
+      "suspectedNotified": 377,
+      "neuroinvasive": null,
+      "deaths": 2,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": "2018-10",
+      "peakIsoWeek": [39, 40],
+      "lastConfirmedIsoWeek": 46,
+      "incidencePer100000": { "confirmedAndProbable": 1.14, "confirmedOnly": 0.49 },
+      "byGovernorateConfirmed": { "Sousse": 11, "Monastir": 6, "Mahdia": 6, "Kairouan": 5, "Sfax": 5, "SidiBouzid": 4, "Bizerte": 3, "Gabes": 3, "Tunis": 3, "Beja": 1, "Zaghouan": 1, "Gafsa": 1 },
+      "byGovernorateNote": "RT-PCR confirmed cases only, as printed on 30 November 2018. The twelve values sum to exactly 49, matching the printed total. No governorate breakdown of the 65 probable cases is published.",
+      "incidenceByGovernorateConfirmedPer100000": { "Sousse": 1.53, "Mahdia": 1.39, "Sfax": 0.89, "Gabes": 0.50 },
+      "incidenceByGovernorateAllPer100000": { "Sousse": 5.16, "Mahdia": 2.80 },
+      "demographics": { "sexRatioMF": 1.4, "sharemale": 0.41, "shareFemale": 0.59, "meanAgeYears": 40, "sdAgeYears": 25.8, "ageRangeYears": [0, 85], "share0to15": 0.133, "share65to85": 0.133, "share25to34": 0.088 },
+      "clinicalPictureOfNotified": { "signsRecordedFor": 0.55, "meetingCaseDefinition": 0.414, "meningitis": 0.45, "meningoencephalitis": 0.222, "isolatedFever": 0.175 },
+      "source": "onmne2018bulletin",
+      "location": "Header 'Bilan a la date du 30/11/2018: 65 cas probables de primo-infection a VWN, 49 cas confirmes primo-infection a VWN, 2 deces confirmes a VWN'; section I and table 1; section II A, B and C; section IV",
+      "status": "CITED",
+      "note": "SECOND BEST CALIBRATION YEAR and the most relevant one for the Sentinel region: Tunis (3) and Bizerte (3) together contributed 6 of the 49 confirmed cases, 12 percent, which is the largest documented Sentinel-region share of any Tunisian season. The epicentre was still Sousse and Mahdia. Timing as printed: first probable cases in the second week of August, one week after heavy rainfall in some regions; confirmed cases from week 35 (end of August); peak in weeks 39 and 40; progressive decline from week 40; still confirming cases at week 46. The bulletin attributes the epidemic to high temperature and rainfall in summer and autumn 2018 plus intensified WNV circulation around the Mediterranean. CAUTION on the epidemic curve: figure 1 is a stacked bar chart of three overlapping categories and the per-week confirmed counts cannot be read reliably from it, so no weekly series is recorded here, unlike 2012. The 2 deaths are stated as confirmed WNV deaths; no breakdown is given. SEPARATE SOURCE: fares2021 sequenced strains from this outbreak and is the genetic companion to these epidemiological numbers."
+    },
+
+    { "year": 2019, "scope": "national", "countedAs": null, "humanCasesReported": null, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": null, "location": null, "status": "UNKNOWN", "note": "No accessible ONMNE bulletin or peer reviewed source gives a 2019 figure. The ONMNE website's West Nile section currently serves only the surveillance protocol and its annexes, and the 2018 season bulletins reachable through the Internet Archive stop at 30 November 2018. Do not assume zero: the surveillance system was active and publishing in 2018 and again in 2023." },
+    { "year": 2020, "scope": "national", "countedAs": null, "humanCasesReported": null, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": null, "location": null, "status": "UNKNOWN", "note": "No accessible source. Reporting in 2020 was also competing with the COVID-19 pandemic response, which plausibly depressed both testing for other causes of meningitis and the publication of bulletins, so a zero would be particularly unsafe to assume." },
+
+    {
+      "year": 2021,
+      "scope": "national, sampled through the national meningitis surveillance programme",
+      "countedAs": "WNV RNA positive by real time RT-PCR among tested suspects",
+      "humanCasesReported": 0,
+      "neuroinvasive": null,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": "Samples over 2021 and 2022 came from ten governorates: Tunis, Bizerte, Nabeul, Sfax, Ariana, Sousse, Kairouan, Beja, Gafsa and Mahdia. Tunis, Ariana and Bizerte are Sentinel governorates.",
+      "serologyOfSuspects": { "serumTested": 25, "igmPositiveIggPositive": 4, "igmPositiveIggNegative": 0, "igmNegativeIggPositive": 2, "bothNegative": 19 },
+      "source": "barhoumi2025",
+      "location": "Table 1 'Summary of serological and molecular results of human samples collected in Tunisia (2021-2022)', row 2021; Methods section 2.1",
+      "status": "CITED",
+      "note": "NOT a national case count: this is a research series of suspected viral meningitis patients, 25 sera in 2021, none RT-PCR positive. Four patients had IgM and IgG reactive to WNV antigen, which the authors say 'may indicate exposure to WNV or related flaviviruses', so it does not establish 2021 cases. Read as evidence of a quiet year with some background flavivirus exposure, not as zero transmission. In the same programme, Culex pipiens collected at Ichkeul in Bizerte, inside the Sentinel region, tested WNV positive (2 of 31 pools, minimum infection rate 1.04 percent) over November 2021 to October 2022."
+    },
+    {
+      "year": 2022,
+      "scope": "national, sampled through the national meningitis surveillance programme",
+      "countedAs": "WNV RNA positive by real time RT-PCR among tested suspects",
+      "humanCasesReported": 3,
+      "neuroinvasive": 3,
+      "deaths": null,
+      "onsetFirst": null,
+      "onsetLast": null,
+      "peakMonth": null,
+      "regions": "The paper states the RT-PCR positive patients 'originated from the governorates of Mahdia, Sousse, Kairouan, Beja, and Tunis', naming five governorates for three cases. Tunis is a Sentinel governorate.",
+      "serologyOfSuspects": { "serumTested": 62, "igmPositiveIggPositive": 7, "igmPositiveIggNegative": 6, "igmNegativeIggPositive": 1, "bothNegative": 48, "urineTested": 51, "urineRtPcrPositive": 3, "csfTested": 33, "csfRtPcrPositive": 0 },
+      "source": "barhoumi2025",
+      "location": "Table 1, row 2022 and row 2021-2022 urine; Results section 3.1: 'WNV infection etiology was confirmed by RRT-PCR in three human cases, among 51 tested urine sample collected in 2022. These cases presented clinical symptoms of meningoencephalitis and originated from the governorates of Mahdia, Sousse, Kairouan, Beja, and Tunis.'",
+      "status": "CITED",
+      "note": "INTERNAL INCONSISTENCY IN THE SOURCE, recorded as printed: three cases are attributed to five governorates. The sentence most likely lists the governorates of the sequenced samples (three human plus one mosquito) or mixes case origins with sampling sites. Do not use this as a governorate breakdown. All three positives were found in URINE, none in cerebrospinal fluid or serum, which is a useful methodological point: WNV RNA persists longer in urine, so a programme testing only CSF would have reported zero cases in 2022. This is direct evidence that Tunisian ascertainment depends strongly on which specimen is tested, and supports a low value for surv.reporting.neuro. These are research detections, not an ONMNE national figure."
+    },
+
+    {
+      "year": 2023,
+      "scope": "national",
+      "countedAs": "confirmed plus probable primary infections, out of 183 notified suspects",
+      "humanCasesReported": 20,
+      "confirmedRtPcr": 11,
+      "probable": 9,
+      "isolatedIgmPositive": 17,
+      "oldInfection": 7,
+      "negative": 139,
+      "suspectedNotified": 183,
+      "neuroinvasive": null,
+      "deaths": 4,
+      "onsetFirst": null,
+      "onsetLast": "2023-10-21",
+      "peakMonth": "2023-10",
+      "peakIsoWeek": 41,
+      "byGovernorateConfirmed": { "Tozeur": 6, "Gabes": 2, "Monastir": 1, "Kef": 1, "Sfax": 1 },
+      "byGovernorateProbable": { "BenArous": 3, "Tozeur": 2, "Sousse": 1, "Jendouba": 1, "Tataouine": 1, "Nabeul": 1 },
+      "weeklyConfirmedByOnset": { "37": 1, "38": 2, "39": 1, "41": 6, "42": 1 },
+      "weeklySeriesNote": "Printed in words in the bulletin: 'Les cas confirmes ont ete detectes S37 (1 cas), S38 (2 cas), S39 (1 cas), S41 (6 cas) et S42 (1 cas).' The five values sum to 11, matching the confirmed total. ISO week 37 of 2023 begins 11 September and week 42 begins 16 October. Note the bulletin says 'detectes', which may mean date of detection rather than date of onset; the figure caption is by date of onset of signs, so the two are used interchangeably here with that caveat.",
+      "demographics": { "sexRatioMF": 1.7, "shareMale": 0.636, "shareFemale": 0.364, "meanAgeYears": 33.6, "ageRangeYears": [0, 99], "share0to15": 0.240, "share65to85": 0.132 },
+      "clinicalPictureOfNotified": { "signsRecordedFor": 0.462, "meetingCaseDefinition": 0.825, "meningoencephalitis": 0.478, "meningitis": 0.275, "isolatedFever": 0.175 },
+      "source": "onmne2023bulletin",
+      "location": "Header '183 cas suspects de primo-infection a VWN, 11 cas confirmes primo-infection a VWN, 9 cas probables'; section I including 'Quatre deces ont ete enregistres parmi les cas confirmes dans la region de Tozeur'; table 1; section II A, B, C; section IV",
+      "status": "CITED",
+      "note": "SMALL, SOUTHERN AND UNUSUAL. The epicentre moved to the Tozeur oases in the south west, where all four deaths occurred, a case fatality among confirmed cases of 4 in 11. Sentinel region involvement was limited to 3 probable cases in Ben Arous and no confirmed cases. The entomological investigation in Tozeur is directly useful for the intervention parameters: the oasis water drainage canals were themselves the source of the larval habitat in Tozeur and Degueche towns, and the one productive site found held Culex pipiens larvae at low density beside the ONAS wastewater station. Vector control and a media campaign were run, as in 2018."
+    },
+
+    { "year": 2024, "scope": "national", "countedAs": null, "humanCasesReported": null, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": null, "location": null, "status": "UNKNOWN", "note": "No accessible ONMNE bulletin for 2024 and no peer reviewed figure found. The ONMNE site's West Nile page serves only the surveillance protocol documents. Do not assume zero." },
+    { "year": 2025, "scope": "national", "countedAs": null, "humanCasesReported": null, "neuroinvasive": null, "deaths": null, "onsetFirst": null, "onsetLast": null, "peakMonth": null, "regions": null, "source": null, "location": null, "status": "UNKNOWN", "note": "No case numbers from a primary source. What is established: ONMNE published 'Circulaire no 37/2025: Renforcement du plan de veille et de prevention contre la propagation du virus West Nile' on 20 September 2025 (https://www.onmne.tn/?p=17560), which shows the surveillance system was active and responding to a perceived threat in the 2025 season. Tunisian news outlets reported West Nile cases and at least one death in Zaghouan in September and October 2025, but news reports are not primary sources and no number from them is recorded here. If a 2025 bulletin becomes available, this entry should be the first to be filled." }
+  ],
+
+  "outbreakYears": [1997, 2003, 2012, 2018, 2023],
+  "outbreakYearsNote": "The four epidemics named by ONMNE itself in the 2023 bulletin are 1997, 2003, 2012 and 2018, with the virus circulating sporadically between epidemic seasons. 2023 is included here as a fifth outbreak year because it produced a clear case cluster and four deaths, although no Tunisian source has yet called it an epidemic.",
+  "quietYears": [2005, 2006, 2008, 2009, 2016, 2017, 2021],
+  "quietYearsNote": "Years with zero reported or zero confirmed cases from an accessible source. 2016, 2017 and 2021 are the most useful quiet targets because surveillance was demonstrably active and still found nothing. 2019, 2020, 2024 and 2025 are NOT listed as quiet: they are unknown.",
+
+  "regionShareNote": {
+    "summary": "The Sentinel region (Tunis, Ariana, Manouba, Ben Arous, Bizerte) has never been the epicentre of a Tunisian West Nile epidemic. Every documented epicentre has been the Sahel (Monastir, Sousse, Mahdia), the south east (Gabes, Medenine) or the south west oases (Kebili, Tozeur).",
+    "byYear": {
+      "2012": "6 of 86 confirmed neuroinvasive cases, 7.0 percent, all in Bizerte, with onset of the first Bizerte case on 3 October, late in the season. Zero cases in Tunis, Ariana, Manouba and Ben Arous. Bizerte incidence 1.1 per 100,000 against 8.4 in Kebili.",
+      "2018": "6 of 49 confirmed cases, 12.2 percent: Tunis 3 and Bizerte 3. The highest Sentinel share on record. No breakdown of the 65 probable cases is published, so the true regional share is unknown.",
+      "2022": "Tunis is named among the governorates of the 3 RT-PCR positive research cases, but the source names five governorates for three cases so no share can be computed.",
+      "2023": "0 of 11 confirmed cases. 3 of 9 probable cases were in Ben Arous."
+    },
+    "entomologicalEvidenceInRegion": "Vector infection HAS been demonstrated inside the Sentinel bbox: barhoumi2025 found 2 of 31 Culex pipiens pools positive at Ichkeul in Bizerte governorate (minimum infection rate 1.04 percent) between November 2021 and October 2022, a period with no reported human cases there. So the virus is present in the region's vectors even in quiet years; what the region has not shown is epidemic human amplification.",
+    "modellingImplication": "If the model is calibrated to national case totals it will be calibrated mostly to the Sahel and the south. For the Sentinel region the only direct human targets are 6 Bizerte cases in 2012, 3 Tunis plus 3 Bizerte cases in 2018, and 3 Ben Arous probable cases in 2023. These are small numbers with wide Poisson uncertainty: a model run reproducing between 0 and 12 regional cases in an outbreak year is consistent with everything that has been observed. Supplement them with the equine serology, which has far more statistical power (see data/calibration/equine_serology.json).",
+    "populationContext": "The Sentinel governorates hold roughly a quarter of Tunisia's population. Under a null model of equal per capita risk they would have produced about 21 of the 86 cases in 2012 and about 12 of the 49 in 2018, against 6 and 6 observed, so the region's risk has been roughly a third of the national average. Population shares were not read from a primary source and this sentence is arithmetic for orientation only."
+  },
+
+  "seasonalityNote": {
+    "sharedShape": "All three documented seasons with timing data peak between the last week of September and the third week of October: 2012 peaked in ISO week 40, 2018 in weeks 39 to 40, 2023 in week 41. Onsets begin in mid July to mid August and the tail runs into November and December.",
+    "tail": "2012 is the extreme case: onset of the last neuroinvasive case 21 December, and monastiri2018 confirmed two further patients by RT-PCR with samples from January 2013. A model that shuts transmission off in October will not reproduce Tunisia.",
+    "rainTrigger": "The 2018 bulletin states that the first probable cases appeared one week after heavy rainfall in some regions, and attributes the epidemic to high temperatures plus summer and autumn rainfall. This is the only Tunisian statement found that links rainfall timing to case timing, and it supports the model's rainfall-driven habitat term, though one week is far shorter than the egg-to-adult development time so it cannot be a direct causal lag."
+  }
+}

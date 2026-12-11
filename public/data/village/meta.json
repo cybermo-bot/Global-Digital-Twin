@@ -1,0 +1,261 @@
+{
+ "name": "Raoued",
+ "bbox": [
+  10.168158,
+  36.941484,
+  10.201842,
+  36.968516
+ ],
+ "center": [
+  10.185,
+  36.955
+ ],
+ "sizeM": [
+  3000,
+  3000
+ ],
+ "whyChosen": "Highest combined score of the three region.json candidates on mapped OSM buildings, farmland, nearby inland water and wetland, and mapped stables or farmyards (weights {'buildings': 0.3, 'farmland': 0.25, 'waterWetland': 0.25, 'stables': 0.2}). See data-pipeline/README.md.",
+ "candidates": [
+  {
+   "name": "Raoued",
+   "lon": 10.185,
+   "lat": 36.955,
+   "bbox": [
+    10.168158,
+    36.941484,
+    10.201842,
+    36.968516
+   ],
+   "buildings": 1425,
+   "buildingsWithLevels": 0,
+   "buildingTypes": {
+    "yes": 1425
+   },
+   "roads": 557,
+   "tracks": 4,
+   "osmFarmlandKm2": 2.985,
+   "osmWaterFeatures": 14,
+   "osmWaterAreaKm2": 1.063,
+   "osmWaterwayKm": 4.33,
+   "stablesFarmyards": 3,
+   "landusePolygons": 206,
+   "trees": 0,
+   "worldcover": {
+    "box": {
+     "crop": 2.778,
+     "built": 3.892,
+     "tree": 0.015,
+     "grass": 1.843,
+     "inlandWater": 0.002,
+     "wetland": 0.17,
+     "sea": 0.0
+    },
+    "ring1km": {
+     "crop": 7.886,
+     "built": 7.232,
+     "tree": 0.281,
+     "grass": 6.88,
+     "inlandWater": 0.11,
+     "wetland": 1.098,
+     "sea": 0.105
+    }
+   },
+   "score": {
+    "buildings": 1.0,
+    "farmland": 0.562,
+    "waterWetland": 1.0,
+    "stables": 0.075
+   },
+   "scoreTotal": 0.706
+  },
+  {
+   "name": "Kalaat el Andalous",
+   "lon": 10.118,
+   "lat": 37.064,
+   "bbox": [
+    10.101134,
+    37.050484,
+    10.134866,
+    37.077516
+   ],
+   "buildings": 7,
+   "buildingsWithLevels": 0,
+   "buildingTypes": {
+    "yes": 6,
+    "industrial": 1
+   },
+   "roads": 380,
+   "tracks": 12,
+   "osmFarmlandKm2": 4.559,
+   "osmWaterFeatures": 36,
+   "osmWaterAreaKm2": 0.109,
+   "osmWaterwayKm": 11.43,
+   "stablesFarmyards": 40,
+   "landusePolygons": 61,
+   "trees": 0,
+   "worldcover": {
+    "box": {
+     "crop": 4.334,
+     "built": 2.399,
+     "tree": 0.328,
+     "grass": 1.607,
+     "inlandWater": 0.002,
+     "wetland": 0.206,
+     "sea": 0.0
+    },
+    "ring1km": {
+     "crop": 14.736,
+     "built": 2.599,
+     "tree": 0.97,
+     "grass": 5.302,
+     "inlandWater": 0.006,
+     "wetland": 1.107,
+     "sea": 0.0
+    }
+   },
+   "score": {
+    "buildings": 0.005,
+    "farmland": 0.867,
+    "waterWetland": 0.577,
+    "stables": 1.0
+   },
+   "scoreTotal": 0.562
+  },
+  {
+   "name": "Utique",
+   "lon": 10.058,
+   "lat": 37.055,
+   "bbox": [
+    10.041136,
+    37.041484,
+    10.074864,
+    37.068516
+   ],
+   "buildings": 38,
+   "buildingsWithLevels": 0,
+   "buildingTypes": {
+    "yes": 37,
+    "mosque": 1
+   },
+   "roads": 65,
+   "tracks": 37,
+   "osmFarmlandKm2": 4.31,
+   "osmWaterFeatures": 8,
+   "osmWaterAreaKm2": 0,
+   "osmWaterwayKm": 6.51,
+   "stablesFarmyards": 0,
+   "landusePolygons": 4,
+   "trees": 0,
+   "worldcover": {
+    "box": {
+     "crop": 5.949,
+     "built": 0.088,
+     "tree": 0.181,
+     "grass": 2.716,
+     "inlandWater": 0.0,
+     "wetland": 0.065,
+     "sea": 0.0
+    },
+    "ring1km": {
+     "crop": 18.655,
+     "built": 0.718,
+     "tree": 0.463,
+     "grass": 4.693,
+     "inlandWater": 0.002,
+     "wetland": 0.409,
+     "sea": 0.0
+    }
+   },
+   "score": {
+    "buildings": 0.027,
+    "farmland": 1.0,
+    "waterWetland": 0.206,
+    "stables": 0.0
+   },
+   "scoreTotal": 0.31
+  }
+ ],
+ "heightmap": {
+  "file": "village/heightmap.png",
+  "width": 600,
+  "height": 600,
+  "pixelM": [
+   5.0,
+   5.0
+  ],
+  "encoding": "terrarium",
+  "decode": "elevation_m = R*256 + G + B/256 - 32768",
+  "resampling": "bicubic from Copernicus DEM GLO-30 (30 m); detail finer than 30 m is interpolation, not data",
+  "minElevation": 0.64,
+  "maxElevation": 9.67,
+  "roundtripMaxErrorM": 0.0039,
+  "source": "copernicus-dem-glo30"
+ },
+ "vectors": {
+  "buildings": "village/buildings.geojson",
+  "roads": "village/roads.geojson",
+  "water": "village/water.geojson",
+  "landuse": "village/landuse.geojson",
+  "stables": "village/stables.geojson",
+  "trees": "village/trees.geojson"
+ },
+ "osmTimestamp": "2026-11-21T05:20:01Z",
+ "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+ "imagery": {
+  "file": "village/s2_village.jpg",
+  "date": "2025-09-01",
+  "width": 2048,
+  "height": 2048,
+  "nativePx": [
+   300,
+   300
+  ],
+  "nativeResolutionM": 10,
+  "resampling": "TCI 10 m nearest onto the box grid, then Lanczos upsampling to 2048 px (no added detail)",
+  "items": [
+   "S2A_32SNF_20250901_0_L2A",
+   "S2A_32SPF_20250901_0_L2A",
+   "S2B_32SNF_20250901_1_L2A",
+   "S2B_32SPF_20250901_1_L2A"
+  ],
+  "grading": {
+   "input": "Sentinel-2 L2A TCI (visual asset) uint8",
+   "greyWorldStrength": 0.25,
+   "landMedianRGB": [
+    208.0,
+    153.0,
+    104.0
+   ],
+   "channelGains": [
+    0.9382,
+    1.0131,
+    1.1157
+   ],
+   "blackPoint": 15.01,
+   "whitePoint": 278.93,
+   "gamma": 0.95,
+   "saturation": 0.95,
+   "formula": "x_c = TCI_c * gain_c; v = clip((x - black) / (white - black), 0, 1)^gamma; out = clip(luma + sat*(v - luma)); luma Rec.709",
+   "statisticsOver": "valid land pixels (WorldCover sea mask)",
+   "note": "same parameters as the region image"
+  },
+  "attribution": "Contains modified Copernicus Sentinel data 2025"
+ },
+ "ndvi": {
+  "file": "village/ndvi_village.png",
+  "date": "2025-09-01",
+  "width": 300,
+  "height": 300,
+  "resolutionM": 10,
+  "bands": "B04 red, B08 nir (L2A surface reflectance)",
+  "encoding": "8-bit grey + alpha: ndvi = L / 255 * 2 - 1; alpha 0 = no data",
+  "boaOffsetApplied": true,
+  "reflectance": "DN / 10000",
+  "stats": {
+   "mean": 0.156,
+   "min": -0.084,
+   "max": 0.854
+  },
+  "attribution": "Contains modified Copernicus Sentinel data 2025"
+ }
+}

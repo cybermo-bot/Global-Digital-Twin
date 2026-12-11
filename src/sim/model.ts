@@ -329,6 +329,7 @@ export function runSeason(
   // Scratch buffers for dispersal.
   const dF = new Float64Array(nL); // float deltas
   const dI = new Int32Array(nL);
+  const nbScratch = new Int32Array(8);
   const tmpAge = new Array<number>(nAge).fill(0);
   const ageProbs = new Array<number>(nAge).fill(0);
   const pNeuroAge = P.human.pNeuroByAge;
@@ -922,18 +923,22 @@ export function runSeason(
     for (let c = 0; c < nL; c++) x[c] += dI[c];
   }
 
-  /** Spread movers evenly at random over the land neighbours (sequential binomial multinomial). */
+  /**
+   * Spread movers over the land neighbours: an even share each, and the remainder (fewer than
+   * nn movers) to neighbours drawn at random. Conserves movers exactly and costs at most nn
+   * draws; the stochasticity that matters, how many leave, is already in the binomial above.
+   */
   function splitMovers(r: KeyedRng, c: number, movers: number, nn: number) {
-    let left = movers;
-    let slots = nn;
-    for (let j = 0; j < 8 && left > 0; j++) {
+    const base = Math.floor(movers / nn);
+    let rem = movers - base * nn;
+    let n = 0;
+    for (let j = 0; j < 8; j++) {
       const nb = world.neighbours[c * 8 + j];
       if (nb < 0) continue;
-      const take = slots === 1 ? left : r.binomial(left, 1 / slots);
-      dI[nb] += take;
-      left -= take;
-      slots--;
+      nbScratch[n++] = nb;
+      if (base > 0) dI[nb] += base;
     }
+    while (rem-- > 0) dI[nbScratch[Math.min(n - 1, Math.floor(r.next() * n))]] += 1;
   }
 
   function disperseStage(x: Int32Array, s: number, frac: number, d: number) {

@@ -107,6 +107,7 @@ export interface ModelParams {
     };
   };
   env: {
+    /** Degrees C per metre of elevation gain (negative). */
     lapseRate: number;
     rainWindowDays: number;
     rainRef: number;
@@ -114,6 +115,8 @@ export interface ModelParams {
     tempWindowDays: number;
     /** Permanent urban larval habitat (drains, cisterns, septic pits) per km2 of built-up land. */
     urbanPermHabitat: number;
+    /** Fraction of min(water, land) area in a cell acting as shoreline breeding habitat. */
+    waterMarginFactor: number;
   };
   hostWeight: { human: number; horse: number; livestock: number };
   bird: {
@@ -137,6 +140,7 @@ export interface ModelParams {
     autumnEnd: number;
     prevalence: number;
     agentWeight: number;
+    /** Migrant agents entering per passage season (real birds = agents x agentWeight). */
     passagePerSeason: number;
     stopoverDays: number;
     moveProb: number;

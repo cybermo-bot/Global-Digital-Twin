@@ -1,0 +1,345 @@
+{
+ "source": "gbif-occurrences-region",
+ "status": "DATA",
+ "retrieved": "2026-11-21",
+ "description": "GBIF occurrence records per group inside the region bbox, all years. Effort-biased.",
+ "citation": "GBIF.org (2026-11-21) GBIF Occurrence Search, https://www.gbif.org/occurrence/search?decimal_latitude=36.55,37.35&decimal_longitude=9.4,10.6&has_coordinate=true&has_geospatial_issue=false&taxon_key=5231190&taxon_key=5231209&taxon_key=5229490&taxon_key=10676018&taxon_key=2482468&taxon_key=2495414&taxon_key=2489099&taxon_key=2490719&taxon_key=2480922&taxon_key=2480872&taxon_key=2480830&taxon_key=4352332&taxon_key=2498056",
+ "citationNote": "A DOI-citable GBIF download needs a GBIF account (see HUMAN_TODO); this API search is reproducible from data-pipeline/11_birds.py.",
+ "groups": {
+  "peridomestic": [
+   "Passer domesticus",
+   "Passer hispaniolensis",
+   "Pica pica",
+   "Pica mauritanica",
+   "Corvus (genus)",
+   "Columba livia",
+   "Sturnus (genus)",
+   "Turdus merula"
+  ],
+  "wetland": [
+   "Ardea (genus)",
+   "Egretta (genus)",
+   "Bubulcus ibis",
+   "Phoenicopterus roseus",
+   "Anas (genus)"
+  ]
+ },
+ "perTaxon": {
+  "Passer domesticus": {
+   "key": 5231190,
+   "group": "peridomestic",
+   "records": 366,
+   "apiCount": 366
+  },
+  "Passer hispaniolensis": {
+   "key": 5231209,
+   "group": "peridomestic",
+   "records": 837,
+   "apiCount": 837
+  },
+  "Pica pica": {
+   "key": 5229490,
+   "group": "peridomestic",
+   "records": 1,
+   "apiCount": 1
+  },
+  "Pica mauritanica": {
+   "key": 10676018,
+   "group": "peridomestic",
+   "records": 8,
+   "apiCount": 8
+  },
+  "Corvus (genus)": {
+   "key": 2482468,
+   "group": "peridomestic",
+   "records": 171,
+   "apiCount": 171
+  },
+  "Columba livia": {
+   "key": 2495414,
+   "group": "peridomestic",
+   "records": 612,
+   "apiCount": 612
+  },
+  "Sturnus (genus)": {
+   "key": 2489099,
+   "group": "peridomestic",
+   "records": 1177,
+   "apiCount": 1177
+  },
+  "Turdus merula": {
+   "key": 2490719,
+   "group": "peridomestic",
+   "records": 740,
+   "apiCount": 740
+  },
+  "Ardea (genus)": {
+   "key": 2480922,
+   "group": "wetland",
+   "records": 388,
+   "apiCount": 388
+  },
+  "Egretta (genus)": {
+   "key": 2480872,
+   "group": "wetland",
+   "records": 432,
+   "apiCount": 432
+  },
+  "Bubulcus ibis": {
+   "key": 2480830,
+   "group": "wetland",
+   "records": 438,
+   "apiCount": 438
+  },
+  "Phoenicopterus roseus": {
+   "key": 4352332,
+   "group": "wetland",
+   "records": 473,
+   "apiCount": 473
+  },
+  "Anas (genus)": {
+   "key": 2498056,
+   "group": "wetland",
+   "records": 458,
+   "apiCount": 458
+  }
+ },
+ "recordsKept": 6097,
+ "droppedUncertaintyOver5km": 4,
+ "monthlyRecords": {
+  "peridomestic": [
+   407,
+   348,
+   416,
+   541,
+   398,
+   212,
+   146,
+   97,
+   281,
+   345,
+   339,
+   374
+  ],
+  "wetland": [
+   267,
+   197,
+   308,
+   303,
+   141,
+   82,
+   64,
+   41,
+   165,
+   229,
+   174,
+   214
+  ]
+ },
+ "recordsByYear": {
+  "1922": 2,
+  "1923": 2,
+  "1930": 1,
+  "1933": 1,
+  "1935": 1,
+  "1940": 1,
+  "1953": 1,
+  "1954": 2,
+  "1955": 2,
+  "1956": 1,
+  "1958": 2,
+  "1960": 1,
+  "1963": 1,
+  "1965": 1,
+  "1970": 1,
+  "1971": 2,
+  "1972": 1,
+  "1973": 1,
+  "1975": 2,
+  "1976": 1,
+  "1977": 1,
+  "1978": 1,
+  "1979": 14,
+  "1980": 7,
+  "1981": 6,
+  "1982": 11,
+  "1983": 3,
+  "1984": 3,
+  "1985": 2,
+  "1986": 20,
+  "1987": 34,
+  "1988": 9,
+  "1989": 19,
+  "1990": 14,
+  "1991": 4,
+  "1992": 40,
+  "1993": 11,
+  "1994": 19,
+  "1995": 3,
+  "1996": 28,
+  "1997": 13,
+  "1998": 47,
+  "1999": 27,
+  "2000": 14,
+  "2001": 24,
+  "2002": 4,
+  "2003": 25,
+  "2004": 27,
+  "2005": 34,
+  "2006": 56,
+  "2007": 36,
+  "2008": 30,
+  "2009": 148,
+  "2010": 35,
+  "2011": 41,
+  "2012": 111,
+  "2013": 67,
+  "2014": 52,
+  "2015": 218,
+  "2016": 169,
+  "2017": 227,
+  "2018": 325,
+  "2019": 470,
+  "2020": 404,
+  "2021": 310,
+  "2022": 508,
+  "2023": 405,
+  "2024": 868,
+  "2025": 1081,
+  "2026": 38,
+  "None": 7
+ },
+ "licences": {
+  "http://creativecommons.org/licenses/by-nc/4.0/legalcode": 294,
+  "http://creativecommons.org/licenses/by/4.0/legalcode": 5793,
+  "http://creativecommons.org/publicdomain/zero/1.0/legalcode": 10
+ },
+ "basisOfRecord": {
+  "HUMAN_OBSERVATION": 6063,
+  "PRESERVED_SPECIMEN": 14,
+  "OCCURRENCE": 20
+ },
+ "datasets": [
+  {
+   "key": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+   "title": "EOD – eBird Observation Dataset",
+   "publisher": "e2e717bf-551a-4917-bdc9-4fa0f342c530",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "doi": "10.15468/aomfnb",
+   "records": 5649
+  },
+  {
+   "key": "8a863029-f435-446a-821e-275f4f641165",
+   "title": "Observation.org, Nature data from around the World",
+   "publisher": "c8d737e0-2ff8-42e8-b8fc-6b805d26fc5f",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/5nilie",
+   "records": 193
+  },
+  {
+   "key": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "title": "iNaturalist Research-grade Observations",
+   "publisher": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/ab3s5x",
+   "records": 97
+  },
+  {
+   "key": "6ff8b3b0-ef0f-4f79-a310-5a5615c6aa0b",
+   "title": "Birda - Global Observation Dataset",
+   "publisher": "0c6d40e3-5d96-4a2d-9342-b02833aaa766",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/6kud7x",
+   "records": 69
+  },
+  {
+   "key": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+   "title": "NABU|naturgucker",
+   "publisher": "bb646dff-a905-4403-a49b-6d378c2cf0d9",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "doi": "10.15468/uc1apo",
+   "records": 28
+  },
+  {
+   "key": "b1047888-ae52-4179-9dd5-5448ea342a24",
+   "title": "Xeno-canto - Bird sounds from around the world",
+   "publisher": "1f00d75c-f6fc-4224-a595-975e82d7689c",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/qv0ksn",
+   "records": 25
+  },
+  {
+   "key": "84c58b60-f762-11e1-a439-00145eb45e9a",
+   "title": "Western Palearctic migratory birds in continental Africa",
+   "publisher": "3f72d721-27e1-4b80-9038-20430911ba0c",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "doi": "10.15468/qjmrtx",
+   "records": 20
+  },
+  {
+   "key": "e5c5cad9-b987-4bb4-b07b-85488c5fdd80",
+   "title": "NHMD Ornithology Collection",
+   "publisher": "2e7df380-8356-4533-bcb3-5459e23c794e",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "doi": "10.15468/zq2fhw",
+   "records": 6
+  },
+  {
+   "key": "ba0c03ab-fa61-4a3c-8db7-35c8c3454168",
+   "title": "The birds collection (ZO) of the Muséum national d'Histoire Naturelle (MNHN - Paris)",
+   "publisher": "2cd829bb-b713-433d-99cf-64bef11e5b3e",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "doi": "10.15468/h0xtwv",
+   "records": 3
+  },
+  {
+   "key": "e3b959d6-fcbe-4a28-a166-e4a807c340a0",
+   "title": "MVZ Bird Collection (Arctos)",
+   "publisher": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "doi": "10.15468/r1woj3",
+   "records": 2
+  },
+  {
+   "key": "a6f91225-b3bc-4ded-8374-c6c8c205baae",
+   "title": "Collection ornithologique A. Maës",
+   "publisher": "32b45fb7-1992-4f30-95c8-1604a38a57fa",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/udvrl6",
+   "records": 1
+  },
+  {
+   "key": "0c4bf92b-95c9-4a2a-9756-67d98195459f",
+   "title": "RBINS Bird collection",
+   "publisher": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/4gzrjh",
+   "records": 1
+  },
+  {
+   "key": "8138eb72-f762-11e1-a439-00145eb45e9a",
+   "title": "RBINS DaRWIN",
+   "publisher": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/qxy4mc",
+   "records": 1
+  },
+  {
+   "key": "1066dc76-6416-477a-a953-aec2bcd8de6b",
+   "title": "Historical Ringing Data of Birds with Polish Rings",
+   "publisher": "e147be40-75eb-11d9-b257-b8a03c50a862",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "doi": "10.15468/2jbra3",
+   "records": 1
+  },
+  {
+   "key": "292a71df-588b-48fa-9ab5-29ae868ba88c",
+   "title": "Bird ringing and recovery database (TIPU)",
+   "publisher": "39adeab9-6ec9-4c56-801e-7144d0eb630c",
+   "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+   "doi": "10.15468/kht1r3",
+   "records": 1
+  }
+ ],
+ "nDatasets": 15
+}

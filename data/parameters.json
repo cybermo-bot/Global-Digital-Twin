@@ -1,0 +1,2227 @@
+{
+  "meta": {
+    "version": "1",
+    "updated": "2026-11-21",
+    "notes": "Sentinel WNV digital twin parameter set for northern Tunisia (lower Medjerda valley, Ichkeul, Bizerte, Ghar el Melh, Sebkhet Ariana, Lake of Tunis). Every CITED value was read in the primary source named in 'source' at the place named in 'location'. Every DOI was confirmed against the Crossref API on 2026-11-21. ASSUMED values are not measurements: they are modelling choices with a stated reason. CALIBRATED values are the free parameters of model-spec section 10 and carry an initial guess plus a plausible range. Thermal trait coefficients are the posterior MEDIANS reported by Shocket et al. 2020, not posterior means (their appendix table captions say median). Where sources disagree (notably the size of the 1997 and 2003 Tunisian outbreaks) both numbers are recorded in data/calibration/tunisia_wnv_cases.json rather than silently averaged. Array parameters human.ageBins, human.ageStructure and human.neuroRiskByAge are index aligned and must be edited together; human.neuroRiskByAge holds ABSOLUTE per-infection probabilities whose share-weighted mean equals human.pNeuro. All cost.* values are in 2005 United States dollars or a stated 2005 USD equivalent, matching cost.hospitalisedNeuroCase."
+  },
+  "citations": {
+    "shocket2020": {
+      "authors": "Shocket MS, Verwillow AB, Numazu MG, Slamani H, Cohen JM, El Moustaid F, Rohr J, Johnson LR, Mordecai EA",
+      "year": 2020,
+      "title": "Transmission of West Nile and five other temperate mosquito-borne viruses peaks at temperatures between 23 C and 26 C",
+      "journal": "eLife",
+      "volume": "9",
+      "pages": "e58511",
+      "doi": "10.7554/eLife.58511",
+      "url": "https://doi.org/10.7554/eLife.58511",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "komar2003": {
+      "authors": "Komar N, Langevin S, Hinten S, Nemeth N, Edwards E, Hettler D, Davis B, Bowen R, Bunning M",
+      "year": 2003,
+      "title": "Experimental infection of North American birds with the New York 1999 strain of West Nile virus",
+      "journal": "Emerging Infectious Diseases",
+      "volume": "9",
+      "pages": "311-322",
+      "doi": "10.3201/eid0903.020628",
+      "url": "https://doi.org/10.3201/eid0903.020628",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "busch2008": {
+      "authors": "Busch MP, Kleinman SH, Tobler LH, Kamel HT, Norris PJ, Walsh I, Matud JL, Prince HE, Lanciotti RS, Wright DJ, Linnen JM, Caglioti S",
+      "year": 2008,
+      "title": "Virus and antibody dynamics in acute West Nile virus infection",
+      "journal": "The Journal of Infectious Diseases",
+      "volume": "198",
+      "pages": "984-993",
+      "doi": "10.1086/591467",
+      "url": "https://doi.org/10.1086/591467",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "banerjee2016": {
+      "authors": "Banerjee S, Guedj J, Ribeiro RM, Moses M, Perelson AS",
+      "year": 2016,
+      "title": "Estimating biologically relevant parameters under uncertainty for experimental within-host murine West Nile virus infection",
+      "journal": "Journal of the Royal Society Interface",
+      "volume": "13",
+      "pages": "20160130",
+      "doi": "10.1098/rsif.2016.0130",
+      "url": "https://doi.org/10.1098/rsif.2016.0130",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "rizzoli2015": {
+      "authors": "Rizzoli A, Bolzoni L, Chadwick EA, Capelli G, Montarsi F, Grisenti M, de la Puente JM, Munoz J, Figuerola J, Soriguer R, Anfora G, Di Luca M, Rosa R",
+      "year": 2015,
+      "title": "Understanding West Nile virus ecology in Europe: Culex pipiens host feeding preference in a hotspot of virus emergence",
+      "journal": "Parasites and Vectors",
+      "volume": "8",
+      "pages": "213",
+      "doi": "10.1186/s13071-015-0831-4",
+      "url": "https://doi.org/10.1186/s13071-015-0831-4",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "rodriguezValencia2025": {
+      "authors": "Rodriguez-Valencia V, Olive MM, Le Goff G, Faisse M, et al.",
+      "year": 2025,
+      "title": "Host-feeding preferences of Culex pipiens and its potential significance for flavivirus transmission in the Camargue, France",
+      "journal": "Medical and Veterinary Entomology",
+      "volume": "39",
+      "pages": "614-625",
+      "doi": "10.1111/mve.12802",
+      "url": "https://doi.org/10.1111/mve.12802",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "eidson2001crowdensity": {
+      "authors": "Eidson M, Miller J, Kramer L, Cherry B, Hagiwara Y, West Nile Virus Bird Mortality Analysis Group",
+      "year": 2001,
+      "title": "Dead crow densities and human cases of West Nile virus, New York State, 2000",
+      "journal": "Emerging Infectious Diseases",
+      "volume": "7",
+      "pages": "662-664",
+      "doi": "10.3201/eid0704.010411",
+      "url": "https://doi.org/10.3201/eid0704.010411",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "eidson2001deadbird": {
+      "authors": "Eidson M, Kramer L, Stone W, Hagiwara Y, Schmit K, New York State West Nile Virus Avian Surveillance Team",
+      "year": 2001,
+      "title": "Dead bird surveillance as an early warning system for West Nile virus",
+      "journal": "Emerging Infectious Diseases",
+      "volume": "7",
+      "pages": "631-635",
+      "doi": "10.3201/eid0704.010405",
+      "url": "https://doi.org/10.3201/eid0704.010405",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "barber2010": {
+      "authors": "Barber LM, Schleier JJ 3rd, Peterson RKD",
+      "year": 2010,
+      "title": "Economic cost analysis of West Nile virus outbreak, Sacramento County, California, USA, 2005",
+      "journal": "Emerging Infectious Diseases",
+      "volume": "16",
+      "pages": "480-486",
+      "doi": "10.3201/eid1603.090667",
+      "url": "https://doi.org/10.3201/eid1603.090667",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "staples2014": {
+      "authors": "Staples JE, Shankar MB, Sejvar JJ, Meltzer MI, Fischer M",
+      "year": 2014,
+      "title": "Initial and long-term costs of patients hospitalized with West Nile virus disease",
+      "journal": "The American Journal of Tropical Medicine and Hygiene",
+      "volume": "90",
+      "pages": "402-409",
+      "doi": "10.4269/ajtmh.13-0206",
+      "url": "https://doi.org/10.4269/ajtmh.13-0206",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "barhoumi2025": {
+      "authors": "Barhoumi W, Khedhiri M, M'Ghirbi Y, Bougatef S, Touzi H, Rhim A, Karray H, Trabelsi A, Mastouri M, Hannachi N, Bouattour A, Triki H, Ben Alaya NB, Fares W",
+      "year": 2025,
+      "title": "Surveillance of West Nile virus in Tunisia: evidence from human and entomological investigation",
+      "journal": "Viruses",
+      "volume": "17",
+      "pages": "1562",
+      "doi": "10.3390/v17121562",
+      "url": "https://doi.org/10.3390/v17121562",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "badr2025": {
+      "authors": "Badr C, Handous M, Nsiri J, ElBehi I, Arbi M, Maaroufi A, Bennour MA, Ben Osman R, Dachraoui K, Abbes M, Mahmoudi A, Khosrof I, Abrougui S, Lachheb J, Zhioua E, Larbi I",
+      "year": 2025,
+      "title": "First report of West Nile virus infections in horses in Tunisia from 2018 to 2023",
+      "journal": "Virology Journal",
+      "volume": "22",
+      "pages": "318",
+      "doi": "10.1186/s12985-025-02918-0",
+      "url": "https://doi.org/10.1186/s12985-025-02918-0",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "monastiri2018": {
+      "authors": "Monastiri A, Mechri B, Vazquez-Gonzalez A, Ar Gouilh M, Chakroun M, Loussaief C, Mastouri M, Dimassi N, Boughzala L, Aouni M, Serra-Cobo J",
+      "year": 2018,
+      "title": "A four-year survey (2011-2014) of West Nile virus infection in humans, mosquitoes and birds, including the 2012 meningoencephalitis outbreak in Tunisia",
+      "journal": "Emerging Microbes and Infections",
+      "volume": "7",
+      "pages": "28",
+      "doi": "10.1038/s41426-018-0028-y",
+      "url": "https://doi.org/10.1038/s41426-018-0028-y",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "bahri2011": {
+      "authors": "Bahri O, Dhifallah I, Ben Alaya-Bouafif N, Fekih H, Gargouri J, Triki H",
+      "year": 2011,
+      "title": "Etude seroepidemiologique de la circulation du virus West Nile chez l'Homme en Tunisie",
+      "journal": "Bulletin de la Societe de Pathologie Exotique",
+      "volume": "104",
+      "pages": "272-276",
+      "doi": "10.1007/s13149-010-0100-x",
+      "url": "https://doi.org/10.1007/s13149-010-0100-x",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "bargaoui2015": {
+      "authors": "Bargaoui R, Lecollinet S, Lancelot R",
+      "year": 2015,
+      "title": "Mapping the serological prevalence rate of West Nile fever in equids, Tunisia",
+      "journal": "Transboundary and Emerging Diseases",
+      "volume": "62",
+      "pages": "55-66",
+      "doi": "10.1111/tbed.12077",
+      "url": "https://doi.org/10.1111/tbed.12077",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "fares2021": {
+      "authors": "Fares W, Gdoura M, Dhrif H, Touzi H, Hogga N, Hannachi N, Mhalla S, Kacem S, Karray H, Bougatef S, et al.",
+      "year": 2021,
+      "title": "Genetic characterization of West Nile virus strains during neuroinvasive infection outbreak in Tunisia, 2018",
+      "journal": "Transboundary and Emerging Diseases",
+      "volume": "68",
+      "pages": "2414-2421",
+      "doi": "10.1111/tbed.13905",
+      "url": "https://doi.org/10.1111/tbed.13905",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "cailly2012": {
+      "authors": "Cailly P, Tran A, Balenghien T, L'Ambert G, Toty C, Ezanno P",
+      "year": 2012,
+      "title": "A climate-driven abundance model to assess mosquito control strategies",
+      "journal": "Ecological Modelling",
+      "volume": "227",
+      "pages": "7-17",
+      "doi": "10.1016/j.ecolmodel.2011.10.027",
+      "url": "https://doi.org/10.1016/j.ecolmodel.2011.10.027",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "gould2025": {
+      "authors": "Gould CV, Staples JE, Guagliardo SAJ, Martin SW, Lyons S, Hills SL, Nett RJ, et al.",
+      "year": 2025,
+      "title": "West Nile virus: a review",
+      "journal": "JAMA",
+      "volume": "334",
+      "pages": "618",
+      "doi": "10.1001/jama.2025.8737",
+      "url": "https://doi.org/10.1001/jama.2025.8737",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "cdc2026clinical": {
+      "authors": "Centers for Disease Control and Prevention",
+      "year": 2025,
+      "title": "West Nile virus: clinical signs and symptoms (healthcare provider page)",
+      "journal": "CDC West Nile Virus website",
+      "volume": "n/a",
+      "pages": "n/a",
+      "doi": null,
+      "url": "https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "woah2018wnf": {
+      "authors": "World Organisation for Animal Health (WOAH, formerly OIE)",
+      "year": 2018,
+      "title": "West Nile fever, Chapter 3.1.25, Manual of Diagnostic Tests and Vaccines for Terrestrial Animals",
+      "journal": "WOAH Terrestrial Manual",
+      "volume": "Chapter 3.1.25",
+      "pages": "1-20",
+      "doi": null,
+      "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.01.25_WEST_NILE.pdf",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "onmne2013": {
+      "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE), Bougatef S, Ben Alaya Bouafif N, Achour N",
+      "year": 2013,
+      "title": "Bilan de la surveillance des infections a virus West Nile en Tunisie, annee 2012 (Bulletin no 2)",
+      "journal": "ONMNE, Ministere de la Sante, Tunisia",
+      "volume": "Bulletin 2",
+      "pages": "1-13",
+      "doi": null,
+      "url": "https://web.archive.org/web/20200327150943/http://www.onmne.tn/fr/images/Bulletin2WN.pdf",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "onmne2018bulletin": {
+      "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE)",
+      "year": 2018,
+      "title": "Bulletin de veille et de riposte aux infections a virus West Nile en Tunisie, bilan a la date du 30/11/2018",
+      "journal": "ONMNE, Ministere de la Sante, Tunisia",
+      "volume": "30 November 2018",
+      "pages": "1-8",
+      "doi": null,
+      "url": "https://web.archive.org/web/20190204104315/http://www.onmne.tn/fr/images/30112018_Bulletin%20SWN%202018.pdf",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "onmne2023bulletin": {
+      "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE)",
+      "year": 2023,
+      "title": "Bulletin de veille et de riposte aux infections a virus West Nile en Tunisie, 05 decembre 2023",
+      "journal": "ONMNE, Ministere de la Sante, Tunisia",
+      "volume": "5 December 2023",
+      "pages": "1-4",
+      "doi": null,
+      "url": "https://www.onmne.tn/wp-content/uploads/2023/12/bulletin-VWN-05122023-NBA.pdf",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "onmne2018dispositif": {
+      "authors": "Observatoire National des Maladies Nouvelles et Emergentes (ONMNE)",
+      "year": 2018,
+      "title": "Dispositif de surveillance integree du virus West Nile en Tunisie",
+      "journal": "ONMNE, Ministere de la Sante, Tunisia",
+      "volume": "n/a",
+      "pages": "1-60",
+      "doi": null,
+      "url": "https://web.archive.org/web/20211228220236/https://www.onmne.tn/wp-content/uploads/2020/10/Dispositif-de-surveillance-integree-du-virus-West-Nile.pdf",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "worldbank": {
+      "authors": "World Bank",
+      "year": 2026,
+      "title": "World Development Indicators, Tunisia (indicators SH.MED.BEDS.ZS and SH.MED.PHYS.ZS)",
+      "journal": "World Bank Open Data API",
+      "volume": "n/a",
+      "pages": "n/a",
+      "doi": null,
+      "url": "https://api.worldbank.org/v2/country/TUN/indicator/SH.MED.BEDS.ZS?format=json",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "beji2017": {
+      "authors": "Beji M, Rhim A, Roiz D, Bouattour A",
+      "year": 2017,
+      "title": "Ecophysiological characterization and molecular differentiation of Culex pipiens forms (Diptera: Culicidae) in Tunisia",
+      "journal": "Parasites and Vectors",
+      "volume": "10",
+      "pages": "327",
+      "doi": "10.1186/s13071-017-2265-7",
+      "url": "https://doi.org/10.1186/s13071-017-2265-7",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "field2022": {
+      "authors": "Field EN, Shepard JJ, Clifton ME, Price KJ, Witmier BJ, Johnson K, Boze B, Abadam C, Ebel GD, Armstrong PM, Smith RC",
+      "year": 2022,
+      "title": "Semi-field and surveillance data define the natural diapause timeline for Culex pipiens across the United States",
+      "journal": "Communications Biology",
+      "volume": "5",
+      "pages": "1300",
+      "doi": "10.1038/s42003-022-04276-x",
+      "url": "https://doi.org/10.1038/s42003-022-04276-x",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "hamer2014": {
+      "authors": "Hamer GL, Anderson TK, Donovan DJ, Brawn JD, Krebs BL, Gardner AM, Ruiz MO, Brown WM, Kitron UD, Newman CM, Goldberg TL, Walker ED",
+      "year": 2014,
+      "title": "Dispersal of adult Culex mosquitoes in an urban West Nile virus hotspot: a mark-capture study incorporating stable isotope enrichment of natural larval habitats",
+      "journal": "PLoS Neglected Tropical Diseases",
+      "volume": "8",
+      "pages": "e2768",
+      "doi": "10.1371/journal.pntd.0002768",
+      "url": "https://doi.org/10.1371/journal.pntd.0002768",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "djenontin2014": {
+      "authors": "Djenontin A, Pennetier C, Zogo B, Soukou KB, Ole-Sangba M, Akogbeto M, Chandre F, Yadav R, Corbel V",
+      "year": 2014,
+      "title": "Field efficacy of Vectobac GR as a mosquito larvicide for the control of anopheline and culicine mosquitoes in natural habitats in Benin, West Africa",
+      "journal": "PLoS ONE",
+      "volume": "9",
+      "pages": "e87934",
+      "doi": "10.1371/journal.pone.0087934",
+      "url": "https://doi.org/10.1371/journal.pone.0087934",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "dachraoui2025": {
+      "authors": "Dachraoui K, Ben Osman R, Ben Slama S, Sayadi A, Maachach Y, Trifi M, Labidi I, Lachheb J, Badr C, Larbi I, Zhioua E",
+      "year": 2025,
+      "title": "West Nile virus antibody prevalence in horses during the 2023 outbreak in Tunisia, North Africa",
+      "journal": "Vector-Borne and Zoonotic Diseases",
+      "volume": "25",
+      "pages": "558-564",
+      "doi": "10.1177/15303667251359822",
+      "url": "https://doi.org/10.1177/15303667251359822",
+      "accessed": "2026-11-21",
+      "openAccess": false
+    },
+    "lindsey2010": {
+      "authors": "Lindsey NP, Staples JE, Lehman JA, Fischer M",
+      "year": 2010,
+      "title": "Surveillance for human West Nile virus disease, United States, 1999-2008",
+      "journal": "MMWR Surveillance Summaries",
+      "volume": "59 (SS-2)",
+      "pages": "1-17",
+      "doi": null,
+      "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5902a1.htm",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "worldbankAge": {
+      "authors": "World Bank (data sourced from UN World Population Prospects)",
+      "year": 2026,
+      "title": "World Development Indicators, Tunisia population by five-year age band (SP.POP.<band>.FE.5Y and .MA.5Y with SP.POP.TOTL.FE.IN and SP.POP.TOTL.MA.IN), 2024",
+      "journal": "World Bank Open Data API",
+      "volume": "n/a",
+      "pages": "n/a",
+      "doi": null,
+      "url": "https://api.worldbank.org/v2/country/TUN/indicator/SP.POP.TOTL?format=json",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "romiti2025": {
+      "authors": "Romiti F, Casini R, Del Lesto I, Magliano A, et al.",
+      "year": 2025,
+      "title": "Characterization of overwintering sites (hibernacula) of the West Nile vector Culex pipiens in Central Italy",
+      "journal": "Parasites and Vectors",
+      "volume": "18",
+      "pages": "74",
+      "doi": "10.1186/s13071-025-06710-5",
+      "url": "https://doi.org/10.1186/s13071-025-06710-5",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "hammouda2015": {
+      "authors": "Hammouda A, Lecollinet S, Hamza F, Nasri I, Neb A, Selmi S",
+      "year": 2015,
+      "title": "Exposure of resident sparrows to West Nile virus evidenced in South Tunisia",
+      "journal": "Epidemiology and Infection",
+      "volume": "143",
+      "pages": "3546-3549",
+      "doi": "10.1017/S0950268814003860",
+      "url": "https://doi.org/10.1017/S0950268814003860",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "ayadi2017": {
+      "authors": "Ayadi T, Hammouda A, Poux A, Boulinier T, Lecollinet S, Selmi S",
+      "year": 2017,
+      "title": "Evidence of exposure of laughing doves (Spilopelia senegalensis) to West Nile and Usutu viruses in southern Tunisian oases",
+      "journal": "Epidemiology and Infection",
+      "volume": "145",
+      "pages": "2808-2816",
+      "doi": "10.1017/S0950268817001789",
+      "url": "https://doi.org/10.1017/S0950268817001789",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "ouni2025": {
+      "authors": "Ouni A, Aounallah H, Rebai WK, Llorente F, Chendoul W, Hammami W, Rhim A, Jimenez-Clavero MA, Perez-Ramirez E, Bouattour A, M'Ghirbi Y",
+      "year": 2025,
+      "title": "The role of ruminants as sentinel animals in the circulation of the West Nile virus in Tunisia",
+      "journal": "Pathogens",
+      "volume": "14",
+      "pages": "267",
+      "doi": "10.3390/pathogens14030267",
+      "url": "https://doi.org/10.3390/pathogens14030267",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "tran2013": {
+      "authors": "Tran A, L'Ambert G, Lacour G, Benoit R, Demarchi M, Cros M, Cailly P, Aubry-Kientz M, Balenghien T, Ezanno P",
+      "year": 2013,
+      "title": "A rainfall- and temperature-driven abundance model for Aedes albopictus populations",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "volume": "10",
+      "pages": "1698-1719",
+      "doi": "10.3390/ijerph10051698",
+      "url": "https://doi.org/10.3390/ijerph10051698",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "demeillon1967": {
+      "authors": "de Meillon B, Sebastian A, Khan ZH",
+      "year": 1967,
+      "title": "The duration of egg, larval and pupal stages of Culex pipiens fatigans in Rangoon, Burma",
+      "journal": "Bulletin of the World Health Organization",
+      "volume": "36",
+      "pages": "7-14",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2476349/",
+      "pmid": "4227199",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "goymann2010": {
+      "authors": "Goymann W, Spina F, Ferri A, Fusani L",
+      "year": 2010,
+      "title": "Body fat influences departure from stopover sites in migratory birds: evidence from whole-island telemetry",
+      "journal": "Biology Letters",
+      "volume": "6",
+      "pages": "478-481",
+      "doi": "10.1098/rsbl.2009.1028",
+      "url": "https://doi.org/10.1098/rsbl.2009.1028",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    },
+    "klinner2025": {
+      "authors": "Klinner T, Karwinkel T, Packmor F, Schmaljohann H",
+      "year": 2025,
+      "title": "Stopover departure decisions in spring: pre-Saharan migrants stay longer and are more selective for favourable wind than trans-Saharan migrants",
+      "journal": "Movement Ecology",
+      "volume": "13",
+      "pages": "64",
+      "doi": "10.1186/s40462-025-00575-0",
+      "url": "https://doi.org/10.1186/s40462-025-00575-0",
+      "accessed": "2026-11-21",
+      "openAccess": true
+    }
+  },
+  "parameters": {
+    "mosq.trait.a": {
+      "value": {
+        "form": "briere",
+        "c": 0.00017,
+        "T0": 9.4,
+        "Tm": 39.6
+      },
+      "unit": "bites per female per day; Briere c*T*(T-T0)*sqrt(Tm-T)",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 2, row 'Biting rate (a), Cx. pipiens'",
+      "note": "Posterior MEDIAN coefficients for Culex pipiens (data of Li 2017, Madder 1983, Ruybal 2016, Tekle 1960). Reported optimum 32.7 C. The paper's 'biting rate' data are inverse gonotrophic cycle durations, so a(T) also sets the gonotrophic cycle length used to convert EFGC to eggs per female per day.",
+      "range": [
+        0.000118,
+        0.000229
+      ]
+    },
+    "mosq.trait.a.ci": {
+      "value": {
+        "c": [
+          0.000118,
+          0.000229
+        ],
+        "T0": [
+          2.8,
+          13.4
+        ],
+        "Tm": [
+          37.9,
+          40.6
+        ],
+        "Topt": [
+          31.3,
+          33.6
+        ]
+      },
+      "unit": "95 percent credible intervals on the Briere coefficients",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 2",
+      "note": "Credible intervals for mosq.trait.a, used for sensitivity runs."
+    },
+    "mosq.trait.EFGC": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.598,
+        "T0": 5.3,
+        "Tm": 38.9
+      },
+      "unit": "eggs per female per gonotrophic cycle; quadratic -c*(T-T0)*(T-Tm)",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 2, row 'Fecundity, Cx. pipiens (EFGC)'",
+      "note": "Posterior median. This is the only fecundity form Shocket et al. fit for Cx. pipiens. CONVERSION TO THE MODEL'S EFD: the paper states EFD = EFGC * a, because the gonotrophic cycle length is the inverse of the biting rate. So eggs per female per day = EFGC(T) * a(T), and the model's egg laying term O = sexRatio * EFGC(T) * a(T) * alpha * adults. Reported optimum 22.1 C.",
+      "range": [
+        0.431,
+        0.791
+      ]
+    },
+    "mosq.trait.EFD": {
+      "value": {
+        "form": "product",
+        "factors": [
+          "mosq.trait.EFGC",
+          "mosq.trait.a"
+        ]
+      },
+      "unit": "eggs per female per day",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1, 'R0 Model Specifications', text above equation A1",
+      "note": "Not an independently fitted curve. Shocket et al. write: 'Accordingly, EFD = EFGC * a'. The simulation must evaluate EFGC(T) and a(T) separately and multiply them. At 25 C this gives about 198 eggs per gonotrophic cycle times 0.118 cycles per day, roughly 23 eggs per female per day."
+    },
+    "mosq.trait.EV": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.00211,
+        "T0": 3.2,
+        "Tm": 42.6
+      },
+      "unit": "proportion of eggs hatching (0 to 1); quadratic, clipped at 1",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 2, row 'Egg viability (EV), Cx. pipiens'",
+      "note": "Posterior median, optimum 23.0 C. Multiplies the egg laying term alongside pEA in the aquatic stage.",
+      "range": [
+        0.00136,
+        0.00305
+      ]
+    },
+    "mosq.trait.pEA": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.0036,
+        "T0": 7.8,
+        "Tm": 38.4
+      },
+      "unit": "probability of surviving egg (larva) to adult (0 to 1); quadratic, clipped at 1",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 3, row 'Larval survival (pLA), Cx. pipiens'",
+      "note": "Posterior median, optimum 23.1 C. Shocket et al. call this pLA (larval to adult survival); the model spec calls it pEA. Converted to an aquatic mortality rate in the model by mu_aq = -ln(pEA) * MDR.",
+      "range": [
+        0.00296,
+        0.00442
+      ]
+    },
+    "mosq.trait.MDR": {
+      "value": {
+        "form": "briere",
+        "c": 3.76e-05,
+        "T0": 0.1,
+        "Tm": 38.5
+      },
+      "unit": "1/day, immature development rate (inverse of egg to adult development time)",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 3, row 'Mosquito Dev. Rate (MDR), Cx. pipiens'",
+      "note": "Posterior median, optimum 30.9 C. At 25 C this gives MDR about 0.086 per day, that is about 12 days from egg to adult, which is why env.rainWindowDays of 14 covers roughly one immature generation.",
+      "range": [
+        3.36e-05,
+        4.47e-05
+      ]
+    },
+    "mosq.trait.lf": {
+      "value": {
+        "form": "linear",
+        "m": 4.86,
+        "z": 169.8,
+        "Tmax": 34.9,
+        "plateauBelowT": 15.0
+      },
+      "unit": "days of adult female lifespan; linear lf(T) = -m*T + z, clipped to 0 above Tmax = z/m",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 6, row 'Lifespan (lf), Cx. pipiens'; plateau rule from Materials and Methods ('for temperatures below the coldest observed data point, we substituted the trait estimate at the coldest observed data point') and from the authors' code Trait Fits/6V_R0Calculation_inf.R comment 'Cpip = 15C (i = 141)'",
+      "note": "Posterior median coefficients, NOT a Briere or quadratic. Adult mortality mu_A = 1/lf(T). The linear fit must be held flat below 15 C (the coldest Cx. pipiens observation in their lifespan dataset, confirmed in their TraitData_lf.csv), otherwise lifespan grows without limit at low temperature. At 15 C the plateau value is lf = 169.8 - 4.86*15 = 96.9 days. The authors warn these functions 'do not represent the real quantitative thermal responses below the coldest observations'.",
+      "range": [
+        3.83,
+        5.84
+      ]
+    },
+    "mosq.trait.lf.ci": {
+      "value": {
+        "m": [
+          3.83,
+          5.84
+        ],
+        "z": [
+          142.1,
+          195.6
+        ],
+        "Tmax": [
+          32.9,
+          37.9
+        ]
+      },
+      "unit": "95 percent credible intervals on the linear lifespan coefficients",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 6",
+      "note": "Credible intervals for mosq.trait.lf, used for sensitivity runs."
+    },
+    "mosq.trait.bc": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.00305,
+        "T0": 16.8,
+        "Tm": 38.9
+      },
+      "unit": "vector competence b*c, proportion of exposed mosquitoes becoming infectious (0 to 1); quadratic, clipped at 1",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4, row 'Vector competence (bc), WNV | Cx. pipiens'",
+      "note": "SPECIES AND VIRUS: West Nile virus in Culex pipiens, fitted to Kilpatrick et al. 2008 data. Posterior median, optimum 27.8 C. This single bc curve is what sets the lower thermal limit of WNV transmission in Cx. pipiens (T0 = 16.8 C). The model uses bc as the product; see trans.b and trans.c for the split.",
+      "range": [
+        0.00168,
+        0.00487
+      ]
+    },
+    "mosq.trait.bc.ci": {
+      "value": {
+        "c": [
+          0.00168,
+          0.00487
+        ],
+        "T0": [
+          15.0,
+          17.9
+        ],
+        "Tm": [
+          36.1,
+          44.1
+        ],
+        "Topt": [
+          26.6,
+          30.1
+        ]
+      },
+      "unit": "95 percent credible intervals on the bc quadratic coefficients",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4",
+      "note": "Credible intervals for mosq.trait.bc, used for sensitivity runs."
+    },
+    "mosq.trait.c": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.00256,
+        "T0": 15.6,
+        "Tm": 52.2
+      },
+      "unit": "infection efficiency c, proportion of exposed mosquitoes developing a disseminated infection (0 to 1)",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4, row 'Infection efficiency (c), WNV | Cx. pipiens'",
+      "note": "West Nile virus in Culex pipiens (Dohm 2002, Kilpatrick 2008 data). Posterior median, optimum 33.9 C. Use this ONLY if the simulation needs b and c separately; Shocket et al. did not fit a transmission efficiency b for Cx. pipiens, so the main model should use mosq.trait.bc.",
+      "range": [
+        0.00205,
+        0.00319
+      ]
+    },
+    "mosq.trait.b.tarsalis": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.00294,
+        "T0": 11.3,
+        "Tm": 41.9
+      },
+      "unit": "transmission efficiency b, proportion of infected mosquitoes that transmit (0 to 1)",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4, row 'Transmission efficiency (b), WNV | Cx. tarsalis'",
+      "note": "SPECIES WARNING: this is Culex TARSALIS, not Cx. pipiens (Reisen et al. 2006 data). Shocket et al. report no b curve for Cx. pipiens. Recorded only as a fallback if the model ever needs b and c separately for a Cx. pipiens run; using it mixes species and should be flagged in the UI. Optimum 26.6 C.",
+      "range": [
+        0.00191,
+        0.00448
+      ]
+    },
+    "mosq.trait.bc.univittatus": {
+      "value": {
+        "form": "quadratic",
+        "c": 0.00232,
+        "T0": 4.2,
+        "Tm": 45.2
+      },
+      "unit": "vector competence b*c for WNV in Culex univittatus (0 to 1)",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4, row 'Vector competence (bc), WNV | Cx. univittatus'",
+      "note": "Culex univittatus is an African and Middle Eastern WNV vector (Cornel et al. 1993 data), reported here as an alternative competence curve for sensitivity analysis because it is far less thermally restrictive than the Cx. pipiens fit (T0 = 4.2 C versus 16.8 C). Optimum 23.7 C. NOT the default.",
+      "range": [
+        0.00158,
+        0.00368
+      ]
+    },
+    "mosq.trait.PDR": {
+      "value": {
+        "form": "briere",
+        "c": 7.38e-05,
+        "T0": 11.4,
+        "Tm": 45.2
+      },
+      "unit": "1/day, parasite (virus) development rate; EIP = 1/PDR",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 5, row 'Parasite Dev. Rate (PDR), WNV | Cx. pipiens'",
+      "note": "West Nile virus in Culex pipiens (Dohm 2002, Kilpatrick 2008 data). Posterior median, optimum 37.5 C. At 25 C, PDR is about 0.085 per day, an EIP of roughly 12 days; at 30 C about 0.133 per day, an EIP of roughly 8 days.",
+      "range": [
+        5.38e-05,
+        9.94e-05
+      ]
+    },
+    "mosq.trait.PDR.ci": {
+      "value": {
+        "c": [
+          5.38e-05,
+          9.94e-05
+        ],
+        "T0": [
+          7.3,
+          15.0
+        ],
+        "Tm": [
+          40.7,
+          50.3
+        ]
+      },
+      "unit": "95 percent credible intervals on the PDR Briere coefficients",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 5",
+      "note": "Credible intervals for mosq.trait.PDR, used for sensitivity runs."
+    },
+    "mosq.validation.R0peakT": {
+      "value": {
+        "Tmin": 16.8,
+        "Topt": 24.5,
+        "Tmax": 34.9,
+        "thermalBreadth": 18.2
+      },
+      "unit": "degrees C, thermal limits and optimum of relative R0 for WNV in Culex pipiens",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Table 2, row 'WNV in Cx. pipiens'; the optimum is repeated in Table 3",
+      "note": "VALIDATION TARGET. Medians with 95 percent credible intervals: Tmin 16.8 (14.9 to 17.8), optimum 24.5 (23.6 to 25.5), Tmax 34.9 (32.9 to 37.6). If the Sentinel vector and transmission layer is driven at constant temperature, its R0 curve should peak near 24.5 C and fall to zero near 16.8 and 34.9 C. Published alternatives for the same pair: 24.9 C (Paull et al. 2017) and 28 C (Vogels et al. 2017), listed in Table 3.",
+      "range": [
+        23.6,
+        25.5
+      ]
+    },
+    "mosq.eipStages": {
+      "value": 3,
+      "unit": "count, Erlang shape k for the latent (exposed) adult stages",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Modelling choice, not a measurement. k = 1 (a single exponential stage) lets some mosquitoes become infectious the day after they feed, which is biologically impossible for an EIP of 8 to 12 days; k tending to infinity gives a rigid delay with no individual variation. k = 3 gives a coefficient of variation of 1/sqrt(3), about 0.58, on the EIP, so with a mean EIP of 12 days at 25 C the spread is roughly 5 to 25 days, which brackets the observed range in Culex pipiens EIP experiments summarised by shocket2020 (Appendix 1 table 5 data sources, Dohm 2002 and Kilpatrick 2008). Sensitivity should be tested over k = 2 to 6.",
+      "range": [
+        2,
+        6
+      ]
+    },
+    "mosq.sexRatio": {
+      "value": 0.5,
+      "unit": "fraction of emerging adults that are female",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Culex emergence sex ratio is close to 1:1 and the model spec fixes the 0.5 factor in the oviposition term. Only female mosquitoes blood feed, so this halves the eggs that produce biting adults. Departures from 0.5 in the field are small relative to the uncertainty in mosq.K0."
+    },
+    "trans.b": {
+      "value": null,
+      "unit": "probability of mosquito to vertebrate transmission per infectious bite",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4",
+      "note": "NOT SEPARATELY FITTED FOR Culex pipiens, and the loader's derivation needs a caveat. Shocket et al. fit only the PRODUCT bc for WNV in Cx. pipiens (mosq.trait.bc, from Kilpatrick et al. 2008) and fit a standalone transmission efficiency b only for Cx. tarsalis (mosq.trait.b.tarsalis). src/sim/params.ts derives b(T) = bc(T) / c(T), capped at 1. THIS IS ACCEPTABLE BUT NOT WHAT THE PAPER VALIDATED. Two cautions. First, bc and c are INDEPENDENT Bayesian fits to overlapping but different datasets (bc from Kilpatrick 2008 alone; c from Dohm 2002 plus Kilpatrick 2008), so they are not constrained to satisfy bc = b*c and their ratio carries the error of both. Second, their thermal limits differ: bc has T0 = 16.8 C and Tm = 38.9 C while c has T0 = 15.6 C and Tm = 52.2 C, so between 15.6 and 16.8 C the ratio is 0/positive = 0 (harmless), and above 38.9 C it is 0 as well. Numerically the ratio behaves: evaluated across 17 to 38 C it stays within roughly 0.07 to 0.51 and never needs the cap. RECOMMENDATION: use bc(T) directly as a single factor wherever the model only needs the product, which is the case for mosquito to bird and bird to mosquito transmission combined, and treat the derived b(T) as a display quantity only."
+    },
+    "trans.c": {
+      "value": null,
+      "unit": "probability of bird to mosquito transmission per bite on an infectious bird",
+      "status": "CITED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 4, row 'Infection efficiency (c), WNV | Cx. pipiens'",
+      "note": "Available as a fitted curve for WNV in Cx. pipiens: see mosq.trait.c (quadratic, c = 2.56e-3, T0 = 15.6, Tm = 52.2, optimum 33.9 C), fitted to Dohm et al. 2002 and Kilpatrick et al. 2008. src/sim/params.ts reads mosq.trait.c directly for c(T) and derives b(T) = bc(T)/c(T). This key is a pointer rather than a second number, so that c is never counted twice. See the trans.b note for why the product bc is the safer quantity to use."
+    },
+    "mosq.hostFeeding.birdFraction": {
+      "value": 0.77,
+      "unit": "fraction of Culex pipiens blood meals taken on birds",
+      "status": "CITED",
+      "source": "rizzoli2015",
+      "location": "Results, 'Mosquito collection and feeding preference indices in the field'",
+      "note": "188 hosts identified from Culex pipiens blood meals in the Veneto region of northern Italy, a West Nile virus emergence hotspot with a Mediterranean avifauna: 144 (77 percent) avian, of which 117 (62 percent) wild birds and 27 (14 percent) domestic; 43 (22.9 percent) mammals including 13 (6.9 percent) human; 1 (0.5 percent) reptile. The same paper reports the human share rising from 3.6 percent of blood meals in May to June to 8.3 percent in July to September, so sigma_B should be treated as seasonally variable, falling late in the season exactly when WNV spills over. No published Culex pipiens blood meal study from Tunisia was found. The range given is the span across Mediterranean studies and a seasonal shift.",
+      "range": [
+        0.6,
+        0.9
+      ]
+    },
+    "wh.model.equations": {
+      "value": "target-cell-limited with eclipse phase and prescribed antibody",
+      "unit": "n/a",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Equations 2.1 to 2.4 (target cell limited), 2.5 (antibody), 2.6 to 2.9 (humoral), 2.10 (virus clearance fit), 3.1 (within-host R0)",
+      "equations": {
+        "targetCellLimited": [
+          "dT/dt = -beta*T*V",
+          "dI1/dt = beta*T*V - k*I1",
+          "dI2/dt = k*I1 - delta*I2",
+          "dV/dt = p*I2 - gamma*V - beta*T*V"
+        ],
+        "antibody": "A(t) = 0 for t < ti;  A(t) = eta*(t - ti) for t >= ti",
+        "humoral": [
+          "dT/dt = -beta*T*V",
+          "dI1/dt = beta*T*V - k*I1",
+          "dI2/dt = k*I1 - delta*I2",
+          "dV/dt = p*I2 - gamma*V - beta*T*V - rho*A(t)*V"
+        ],
+        "clearanceFit": "dV/dt = -(gamma + beta_bar*T0_bar)*V",
+        "withinHostR0": "R0 = p*beta*T0 / (delta*(gamma + beta*T0))"
+      },
+      "note": "T target cells, I1 infected cells in the eclipse phase (not yet producing virus), I2 productively infected cells, V infectious virus (PFU per ml), A neutralising antibody titre (PRNT). Innate interferon and T cell responses are NOT explicit: the authors state they are absorbed into the virus clearance rate gamma and the infected cell death rate delta. There is no separate antibody ODE; A(t) is the prescribed piecewise linear function above. The Sentinel body scale adds a CNS compartment that is NOT in this paper and must be labelled ASSUMED (see wh.cns.*)."
+    },
+    "wh.T0": {
+      "value": 230000.0,
+      "unit": "target cells per ml",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption (representative parameter set); bounded range in Table 1 and section 2.5",
+      "note": "MURINE parameter. Table 1 bounds T0 to 2.2e4 to 2.4e7 per ml (section 2.5 of the same paper prints 2.3e4 to 2.3e7, an internal inconsistency in the paper, reported here as printed). The value used is the one in the representative parameter set of Figure 5.",
+      "range": [
+        22000.0,
+        24000000.0
+      ]
+    },
+    "wh.beta": {
+      "value": 0.0004,
+      "unit": "ml per day (infection rate constant)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption; constraint and estimated range in Table 2",
+      "note": "MURINE. Table 2: imposed constraint [1e-5, 1e-2], estimated range [2e-4, 9e-3], mean 1.3e-3. The Figure 5 representative set value is used as the default so the whole parameter set is internally consistent.",
+      "range": [
+        0.0002,
+        0.009
+      ]
+    },
+    "wh.p": {
+      "value": 57.88,
+      "unit": "PFU per infected cell per day (virus production rate)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption; constraint and estimated range in Table 2",
+      "note": "MURINE. Table 2: imposed constraint [0.3, 120], estimated range [5.2, 118.2], mean 32.8. The Table 2 caption prints the unit of p as 'day-1' while the Figure 5 caption prints 'PFU day-1'; the latter is the physically correct unit and is used here.",
+      "range": [
+        5.2,
+        118.2
+      ]
+    },
+    "wh.delta": {
+      "value": 23.0341,
+      "unit": "1/day (death rate of productively infected cells)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption; constraint and estimated range in Table 2",
+      "note": "MURINE. Table 2: imposed constraint [0.3, 24], estimated range [1.7, 24], mean 11.8 plus or minus 1.7. The Discussion states the productively infected cell lifespan 1/delta is between 1 and 14 hours.",
+      "range": [
+        1.7,
+        24.0
+      ]
+    },
+    "wh.gamma": {
+      "value": 44.43,
+      "unit": "1/day (clearance rate of free infectious virus)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption; Table 1 row 'WNV clearance rate'",
+      "note": "MURINE. Table 1 gives gamma at most 44.4 per day (95 percent of values in 29.5 to 54), fitted to a viral decay study in wild-type C57BL/6 mice; the authors also ran the model with gamma fixed at 10 and 20 per day for sensitivity. The corresponding virus half-life ln2/gamma is at least 22.5 minutes (95 percent 18.5 to 33.8 minutes).",
+      "range": [
+        10.0,
+        54.0
+      ]
+    },
+    "wh.k": {
+      "value": 3.0,
+      "unit": "1/day (rate of transition from eclipse phase I1 to productive I2)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Table 1 row 'k, rate of transition I1 to I2'; section 2.5 (eclipse phase 6 to 10 hours)",
+      "note": "MURINE. Table 1 constrains k to 2.4 to 4 per day, derived from an eclipse phase of 6 to 10 hours. The midpoint 3.0 per day (8 hours) is used; the paper does not print a single preferred value, so this is the midpoint of their printed interval and is flagged as such.",
+      "range": [
+        2.4,
+        4.0
+      ]
+    },
+    "wh.rho": {
+      "value": 28.2,
+      "unit": "antibody neutralisation efficacy constant (per PRNT titre unit per day)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Table 2 row 'rho'",
+      "note": "MURINE. Table 2: imposed constraint [1, 60], estimated range [2.1, 60], mean 28.2 plus or minus 18.3. The printed unit in Table 2 is a typeset image that could not be read, so the unit above is inferred from the term rho*A(t)*V in equation 2.9 and should be treated as provisional.",
+      "range": [
+        2.1,
+        60.0
+      ]
+    },
+    "wh.eta": {
+      "value": 54.7,
+      "unit": "1/day (rate of linear IgM titre increase after ti)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Table 1 row 'eta, rate of IgM production'",
+      "note": "MURINE. Fitted to an antibody titre study in wild-type C57BL/6J mice (PRNT50, Diamond et al. 2003 J Virol)."
+    },
+    "wh.ti": {
+      "value": 3.5,
+      "unit": "days post infection at which antibody first appears",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption; constraint and estimated range in Table 2",
+      "note": "MURINE. Table 2: imposed constraint [2, 4] days, estimated range [3.1, 3.9], mean 3.6 plus or minus 0.1. Figure 5 representative set uses 3.5 days.",
+      "range": [
+        3.1,
+        3.9
+      ]
+    },
+    "wh.V0": {
+      "value": 4.3487,
+      "unit": "PFU per ml (initial virus in the knockout-mouse fit)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Figure 5 caption; constraint and estimated range in Table 2",
+      "note": "MURINE. Figure 5 gives V0 = 4.3487 PFU/ml for the IgM knockout fit and V0 = 4 PFU/ml for the wild-type fit. Table 2: imposed constraint [1e-4, 3.3e3], estimated range [0.01, 3.3e3], mean 5 plus or minus 4. Initial infected cell densities I1(0) and I2(0) are zero.",
+      "range": [
+        0.01,
+        3300.0
+      ]
+    },
+    "wh.I1_0": {
+      "value": 0,
+      "unit": "infected cells per ml at t = 0",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Section 2.2, initial conditions",
+      "note": "MURINE. 'the initial density of infected cells (I1 and I2) is assumed to be zero'."
+    },
+    "wh.I2_0": {
+      "value": 0,
+      "unit": "productively infected cells per ml at t = 0",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Section 2.2, initial conditions",
+      "note": "MURINE. Same as wh.I1_0."
+    },
+    "wh.R0": {
+      "value": 2.3,
+      "unit": "dimensionless, within-host basic reproductive number",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Abstract and Results section 3.1; formula at equation 3.1; Table 2 row 'R0'",
+      "note": "MURINE. Abstract and Results give mean 2.3 with 95 percent of values in 1.7 to 3 (the abstract prints the upper bound as 2.9, the Results and Discussion print 3). Table 2 prints a wider estimated range of 1.4 to 7.1. Both are recorded; the authors' stated value is 2.3. VALIDATION TARGET for the body scale: a correctly implemented within-host model should reproduce R0 near 2.3.",
+      "range": [
+        1.7,
+        3.0
+      ]
+    },
+    "wh.burstSize": {
+      "value": 2.9,
+      "unit": "PFU per productively infected cell (p/delta)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Abstract and Results section 3.1; Table 2 row 'p/delta'",
+      "note": "MURINE. Mean 2.9 PFU with 95 percent of values in 1.7 to 4.7 (Table 2 prints the estimated range as 1.7 to 12.8). The Discussion adds about 500 RNA copies per PFU and 850 to 2350 RNA copies produced per productively infected cell lifetime.",
+      "range": [
+        1.7,
+        4.7
+      ]
+    },
+    "wh.cellsInfectedPerVirion": {
+      "value": null,
+      "unit": "dimensionless, beta*T0/(gamma + beta*T0)",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Abstract and Results section 3.1",
+      "note": "MURINE. Reported as a range only, between 0.3 and 0.99, with higher values more common. No single point value is printed, so value is null and the range carries the information.",
+      "range": [
+        0.3,
+        0.99
+      ]
+    },
+    "wh.dataSource": {
+      "value": "murine",
+      "unit": "n/a",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Section 2.1 and figure captions",
+      "note": "IMPORTANT LABEL FOR THE UI. All wh.* parameters above are MOUSE parameters, not human. Viral decay study: wild-type C57BL/6 mice, 1e5 PFU WNV 3356 NY2000 intravenously. Wild-type and knockout kinetics: sIgM-/- C57BL/6J (IgM knockout) and wild-type, 100 PFU WNV 3000.0259 NY2000 subcutaneously (section 2.5 of the same paper says footpad, an internal inconsistency reported as printed), plaque assay on BHK-21 cells, data of Diamond et al. 2003 J Exp Med. Antibody titres from Diamond et al. 2003 J Virol. Viremia is in PFU per ml of serum. Knockout mice at 100 PFU are described as 100 percent lethal."
+    },
+    "wh.human.viremiaDurationDays": {
+      "value": 13.2,
+      "unit": "days from first RNA detection to RNA negativity",
+      "status": "CITED",
+      "source": "busch2008",
+      "location": "Abstract, Results",
+      "note": "HUMAN. Median time from WNV RNA detection to RNA negativity by single-replicate transcription-mediated amplification was 13.2 days in 245 viremic blood donors followed weekly. By 6-replicate TMA, RNA remained detectable a further 6.1 days on average, so total detectable RNA is about 19 days. Note this is measured from the index donation (first detection), not from infection, so it underestimates total viremia duration by the few days of undetected early viremia.",
+      "range": [
+        13.2,
+        19.3
+      ]
+    },
+    "wh.human.igmOnsetDay": {
+      "value": 3.9,
+      "unit": "days from first RNA detection to IgM seroconversion",
+      "status": "CITED",
+      "source": "busch2008",
+      "location": "Abstract, Results",
+      "note": "HUMAN. Median 3.9 days to IgM seroconversion and 7.7 days to IgG seroconversion, in the same 245 donor cohort. The authors note IgM and IgG develop before RNA becomes undetectable. Mean times to IgM and IgA negativity were 156 and 220 days.",
+      "range": [
+        3.9,
+        7.7
+      ]
+    },
+    "wh.human.igmDurationDays": {
+      "value": 156,
+      "unit": "days, mean time from detection to IgM negativity",
+      "status": "CITED",
+      "source": "busch2008",
+      "location": "Abstract, Results",
+      "note": "HUMAN. Mean 156 days for IgM, 220 days for IgA. Relevant because Tunisian surveillance classifies probable cases on IgM, so a positive IgM can reflect an infection months earlier, which matters when interpreting the ONMNE case counts."
+    },
+    "wh.human.peakViremia": {
+      "value": null,
+      "unit": "copies per ml",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "NOT YET SOURCED. Busch et al. 2008 report the TIMING of viremia in blood donors but the peak titre figure was not read in the abstract, and the full text is paywalled. Blood donor cohorts also systematically miss the true peak because donors are screened while asymptomatic. Left null rather than guessed; see docs/research/wnv-tunisia.md gap list and HUMAN_TODO."
+    },
+    "human.viraemiaDays": {
+      "value": 13.2,
+      "unit": "days of detectable viraemia after infection",
+      "status": "CITED",
+      "source": "busch2008",
+      "location": "Abstract, Results",
+      "note": "HUMAN. Same measurement as wh.human.viremiaDurationDays, exposed under the human.* namespace because the population model uses it for the infectious or detectable window of a human agent. Median 13.2 days by single-replicate TMA from first detection, extending about 6.1 days further by 6-replicate TMA. Humans are dead-end hosts in this model, so this duration drives diagnostics and the body scale display only, not onward transmission.",
+      "range": [
+        13.2,
+        19.3
+      ]
+    },
+    "human.incubation": {
+      "value": {
+        "mean": 4,
+        "min": 2,
+        "max": 14
+      },
+      "unit": "days from infectious bite to symptom onset",
+      "status": "CITED",
+      "source": "cdc2026clinical",
+      "location": "Key points and 'Signs and symptoms' section",
+      "note": "HUMAN. CDC states the incubation period is 'typically 2 to 6 days but ranges from 2 to 14 days and may be longer in immunocompromised patients'. The mean of 4 days is the midpoint of the typical 2 to 6 day window as printed; the 2 to 14 day range is the printed full range.",
+      "range": [
+        2,
+        14
+      ]
+    },
+    "human.pAsymptomatic": {
+      "value": 0.8,
+      "unit": "fraction of infections that are subclinical",
+      "status": "CITED",
+      "source": "cdc2026clinical",
+      "location": "'Asymptomatic infection' section",
+      "note": "HUMAN. 'An estimated 80% of human WNV infections are subclinical or asymptomatic.' The Tunisian Ministry of Health note of 27 September 2018 states the same figure ('80 % des personnes infectees ne presentent aucun symptome'), so the Tunisian surveillance system assumes the same split."
+    },
+    "human.pFever": {
+      "value": 0.1933,
+      "unit": "fraction of all infections that become West Nile fever (non-neuroinvasive febrile illness)",
+      "status": "CITED",
+      "source": "cdc2026clinical",
+      "location": "Derived from the 'Asymptomatic infection' and 'Neuroinvasive disease' sections",
+      "note": "HUMAN, DERIVED NOT PRINTED. CDC prints 80 percent asymptomatic and less than 1 percent neuroinvasive, and says that if symptomatic 'most people develop an acute systemic febrile illness'. Taking pNeuro = 0.0067 (1 in 150), the febrile fraction is 1 - 0.80 - 0.0067 = 0.1933. CDC does not print a febrile percentage directly, so this is arithmetic on two printed CDC numbers, not a measured value. The range spans pNeuro between 1 in 250 and 1 in 100.",
+      "range": [
+        0.19,
+        0.196
+      ]
+    },
+    "human.pNeuro": {
+      "value": 0.0067,
+      "unit": "fraction of all infections that become neuroinvasive disease",
+      "status": "CITED",
+      "source": "cdc2026clinical",
+      "location": "'Neuroinvasive disease' section",
+      "note": "HUMAN. CDC prints 'Less than 1% of infected patients develop neuroinvasive disease'. The widely used 1 in 150 figure (0.0067) is consistent with that bound and is what the Sentinel model uses; note that the current CDC page does NOT itself print '1 in 150', so the exact value is an interpretation of 'less than 1 percent'. The Tunisian Ministry of Health 2018 note independently states 'Moins de 1 % des personnes infectees presentent des symptomes graves'.",
+      "range": [
+        0.004,
+        0.01
+      ]
+    },
+    "human.neuro.cfr": {
+      "value": 0.1,
+      "unit": "case fatality among neuroinvasive cases",
+      "status": "CITED",
+      "source": "cdc2026clinical",
+      "location": "'Neuroinvasive disease' section",
+      "note": "HUMAN. 'Among patients with neuroinvasive disease, the overall case-fatality is approximately 10%.' Strongly age dependent: about 20 percent at age 70 and over, about 2 percent below 50 (see human.neuroRiskByAge for the age gradient). The Tunisian 2018 Ministry note quotes 4 to 14 percent. OBSERVED TUNISIAN VALUES for calibration: 14 percent in 2012 (12 deaths among 86 confirmed neuroinvasive cases, ONMNE), which is at the top of the international range.",
+      "range": [
+        0.04,
+        0.14
+      ]
+    },
+    "human.neuro.cfrByAge": {
+      "value": {
+        "under50": 0.02,
+        "70plus": 0.2
+      },
+      "unit": "case fatality among neuroinvasive cases, by age",
+      "status": "CITED",
+      "source": "cdc2026clinical",
+      "location": "'Neuroinvasive disease' section",
+      "note": "HUMAN. 'Mortality is ~20% for patients aged >=70 years compared with ~2% for people <50 years.' CDC also notes 30 to 40 percent for patients with haematologic malignancies, transplant recipients and those on anti-CD20 therapy, which the Sentinel model does not represent."
+    },
+    "horse.latentPeriod": {
+      "value": 4,
+      "unit": "days from infection to infectiousness or clinical onset",
+      "status": "ASSUMED",
+      "source": "woah2018wnf",
+      "location": "Section B, 'The incubation period for equine WN encephalitis following mosquito transmission is estimated to be 3-15 days'",
+      "note": "WOAH gives an equine incubation period of 3 to 15 days but no central value. 4 days is used as the latent period because the WOAH text says 'a low titre level viraemia may precede clinical onset', so viraemia (the model's E to I transition) begins earlier than the clinical range implies. Horses are dead-end hosts in this model, so this parameter only shifts the timing of equine cases, not transmission.",
+      "range": [
+        3,
+        15
+      ]
+    },
+    "horse.infectiousPeriod": {
+      "value": 5,
+      "unit": "days of detectable viraemia",
+      "status": "ASSUMED",
+      "source": "woah2018wnf",
+      "location": "Section B.1, 'Attempts to detect virus from live, clinically ill horses are not usually successful due to the fleeting viraemia'",
+      "note": "WOAH states equine viraemia is 'fleeting' and low titre but prints no duration. 5 days is assumed by analogy with the low-level viraemia duration in other dead-end mammalian hosts. Because horses are dead-end hosts in the Sentinel model (they do not infect mosquitoes), this value only controls how long a horse agent is displayed as infectious and has no effect on transmission dynamics.",
+      "range": [
+        2,
+        10
+      ]
+    },
+    "horse.pClinical": {
+      "value": 0.08,
+      "unit": "fraction of infected horses developing clinical neurological disease",
+      "status": "CITED",
+      "source": "badr2025",
+      "location": "Background, first paragraph: 'While most equine infections remain asymptomatic, neurological disease occurs in 1-10% of cases, with a case-fatality rate around 33%'",
+      "note": "Badr et al. 2025 state 1 to 10 percent. WOAH independently says 'WN viral encephalitis occurs in only a small percentage of infected horses; the majority of infected horses do not display clinical signs' without a number. 0.08 is chosen near the upper end of the Badr range because Tunisian equine detections come from a passive surveillance stream that only samples neurologically affected or dead horses. Treat as uncertain across the printed 1 to 10 percent band.",
+      "range": [
+        0.01,
+        0.1
+      ]
+    },
+    "horse.cfrClinical": {
+      "value": 0.33,
+      "unit": "case fatality among clinically affected horses",
+      "status": "CITED",
+      "source": "woah2018wnf",
+      "location": "Section B, 'The mortality rate is approximately one in three clinically affected unvaccinated horses'",
+      "note": "WOAH gives approximately 1 in 3 for unvaccinated clinically affected horses. Badr et al. 2025 independently state 'a case-fatality rate around 33%', so two sources agree. Applies to UNVACCINATED horses.",
+      "range": [
+        0.28,
+        0.4
+      ]
+    },
+    "surv.deadBird.leadTimeWeeks": {
+      "value": 2,
+      "unit": "weeks that a rise in dead bird reports precedes the first human case onset",
+      "status": "CITED",
+      "source": "eidson2001crowdensity",
+      "location": "Results, Staten Island analysis: 'a steep rise in the density of dead crows began 2 weeks before the onset of the first human case on July 20, before laboratory confirmation of viral activity'",
+      "note": "Measured in New York State in 2000, the best quantified dead bird early warning signal available. The companion paper (eidson2001deadbird) reports the same direction: 'The steep increase in dead crow sightings in early July predates the onset date for the first human case (July 20) and the increase in WN virus-positive birds by several weeks.' CAUTION FOR TUNISIA: this lead time rests on American crows, which suffer near 100 percent mortality from WNV lineage 1; northern Tunisia has no American crow and its corvids (Pica pica, Corvus corax) are far less sampled, so the real Tunisian lead time is probably shorter and noisier. Sensitivity range 1 to 4 weeks.",
+      "range": [
+        1,
+        4
+      ]
+    },
+    "system.hospitalBedsPer1000": {
+      "value": 1.82,
+      "unit": "hospital beds per 1000 population",
+      "status": "DATA",
+      "source": "worldbank",
+      "location": "World Bank indicator SH.MED.BEDS.ZS, country TUN, year 2023 (latest available; API lastupdated 2026-11-11)",
+      "note": "Tunisia, 2023 value 1.82. The series is flat near 1.8 from 2004 to 2019, rises to 2.42 in 2020 and 2.46 in 2021 (the COVID-19 surge capacity years) and returns to 1.82 in 2023. The pre-pandemic baseline of about 1.8 is the right figure for a normal WNV season.",
+      "range": [
+        1.72,
+        2.46
+      ]
+    },
+    "system.physiciansPer1000": {
+      "value": 1.315,
+      "unit": "physicians per 1000 population",
+      "status": "DATA",
+      "source": "worldbank",
+      "location": "World Bank indicator SH.MED.PHYS.ZS, country TUN, year 2021 (latest available)",
+      "note": "Tunisia, 2021 value 1.315. The series rises from 1.011 in 2007 to 1.315 in 2020 and 2021."
+    },
+    "cost.hospitalisedNeuroCase": {
+      "value": 33143,
+      "unit": "USD 2005, inpatient treatment cost per West Nile neuroinvasive disease case",
+      "status": "CITED",
+      "source": "barber2010",
+      "location": "Results, 'Medical Costs for WNND', and Table 2 row 'Inpatient treatment costs'",
+      "note": "Sacramento County, California, 2005 outbreak. Inpatient treatment alone was about 33,143 USD per case. Including outpatient care, nursing home and transport the medical total was 2,140,409 USD over 46 cases (about 46,531 per case), and including productivity loss the all-in total was 2,844,338 USD (about 61,833 per case). The sensitivity analysis gives a per-inpatient range of 13,201 to 140,257 USD. CURRENCY YEAR 2005 USD, United States prices: Tunisian hospital costs are much lower, so this figure is a labelled proxy, not a Tunisian cost. Staples et al. 2014 give an independent United States median initial cost of 20,105 USD for encephalitis and 25,117 USD for acute flaccid paralysis.",
+      "range": [
+        13201,
+        140257
+      ]
+    },
+    "cost.feverCase": {
+      "value": 1170,
+      "unit": "USD 2005, cost per reported West Nile fever case",
+      "status": "CITED",
+      "source": "barber2010",
+      "location": "Results, 'Medical Costs for WNF', and Table 4",
+      "note": "Sacramento County 2005: total 136,839 USD for 117 reported West Nile fever cases, so about 1,170 USD per case. Components as printed: about 167 USD for the diagnostic physician visit, about 135 USD for the diagnostic test, and productivity loss of about 955 USD for patients under 60 and 625 USD for patients 60 and over. Sensitivity range on the total 132,008 to 144,458 USD, that is about 1,128 to 1,235 USD per case. CURRENCY YEAR 2005 USD, United States prices, a labelled proxy for Tunisia.",
+      "range": [
+        1128,
+        1235
+      ]
+    },
+    "human.neuro.lengthOfStay": {
+      "value": 15,
+      "unit": "days, average hospital length of stay for a neuroinvasive case",
+      "status": "CITED",
+      "source": "barber2010",
+      "location": "Table 1, row 'WNND totals or averages', column 'Average ALOS'",
+      "note": "Sacramento County 2005 hospital discharge data: average length of stay 15 days across 27 neuroinvasive cases, range 10 to 36. By diagnosis code: 16 days for West Nile fever with encephalitis (range 12 to 36), 13 days for other neurological manifestation (range 10 to 14), 21 days for other complications (range 13 to 29). United States data; Tunisian stays may differ.",
+      "range": [
+        10,
+        36
+      ]
+    },
+    "wh.model": {
+      "value": "target-cell-limited with eclipse phase and prescribed antibody (Banerjee et al. 2016)",
+      "unit": "n/a",
+      "status": "CITED",
+      "source": "banerjee2016",
+      "location": "Equations 2.1 to 2.4 (target cell limited), 2.5 (antibody), 2.6 to 2.9 (humoral), 2.10 (virus clearance fit), 3.1 (within-host R0)",
+      "note": "MURINE MODEL. Equations transcribed from the typeset equation images on the PMC copy of the paper (PMC4874436). The humoral model is the target cell limited model plus the single extra clearance term rho*A(t)*V in the virus equation. Default parameter values are in wh.T0, wh.beta, wh.p, wh.delta, wh.gamma, wh.k, wh.rho, wh.eta, wh.ti and wh.V0; these are the internally consistent representative set from the paper's Figure 5 caption, with the fitted ranges from its Table 2 carried in each entry's range field. Validate an implementation against wh.R0 (2.3) and wh.burstSize (2.9 PFU). Human viraemia timing for the Sentinel body scale comes from wh.human.* (Busch et al. 2008), not from this mouse model.",
+      "equations": {
+        "targetCellLimited": [
+          "dT/dt = -beta*T*V",
+          "dI1/dt = beta*T*V - k*I1",
+          "dI2/dt = k*I1 - delta*I2",
+          "dV/dt = p*I2 - gamma*V - beta*T*V"
+        ],
+        "antibody": "A(t) = 0 for t < ti;  A(t) = eta*(t - ti) for t >= ti",
+        "humoral": [
+          "dT/dt = -beta*T*V",
+          "dI1/dt = beta*T*V - k*I1",
+          "dI2/dt = k*I1 - delta*I2",
+          "dV/dt = p*I2 - gamma*V - beta*T*V - rho*A(t)*V"
+        ],
+        "clearanceFit": "dV/dt = -(gamma + beta_bar*T0_bar)*V",
+        "withinHostR0": "R0 = p*beta*T0 / (delta*(gamma + beta*T0))",
+        "symbols": {
+          "T": "target cells per ml",
+          "I1": "infected cells in the eclipse phase, not yet producing virus",
+          "I2": "productively infected cells",
+          "V": "infectious virus, PFU per ml",
+          "A": "neutralising antibody titre (PRNT)",
+          "beta": "infection rate constant, ml/day",
+          "k": "1/day, eclipse to productive transition; 1/k is the mean transition time",
+          "delta": "1/day, death rate of productively infected cells; 1/delta is their mean lifespan",
+          "p": "PFU per infected cell per day, virus production",
+          "gamma": "1/day, clearance rate of free infectious virus",
+          "rho": "antibody neutralisation efficacy",
+          "eta": "1/day, rate of linear IgM titre increase",
+          "ti": "days post infection at which antibody appears"
+        },
+        "initialConditions": "I1(0) = I2(0) = 0; V(0) = V0; T(0) = T0; A(t) = 0 for t < ti",
+        "stateNotModelled": "No explicit interferon or T cell compartment: the authors state these are absorbed into gamma and delta. No separate antibody ODE: A(t) is the prescribed piecewise linear function above. No CNS compartment: the Sentinel body scale adds one, which is ASSUMED and must be labelled ILLUSTRATIVE (see wh.cns.*)."
+      }
+    },
+    "human.ageBins": {
+      "value": [
+        "0-19",
+        "20-39",
+        "40-59",
+        "60-69",
+        "70+"
+      ],
+      "unit": "age bin labels, years",
+      "status": "ASSUMED",
+      "source": "lindsey2010",
+      "location": null,
+      "note": "Bin edges chosen by the modeller to line up with the age breaks at which the cited United States surveillance report gives West Nile neuroinvasive risk and case fatality, so that human.neuroRiskByAge attaches to them without further interpolation. lindsey2010 prints incidence endpoints for under 10 and 70 plus, and case fatality grouped as under 40, 40 to 59, and 60 plus. The bins are a modelling choice, hence ASSUMED. Order is identical to human.ageStructure and human.neuroRiskByAge; all three arrays must stay aligned."
+    },
+    "human.ageStructure": {
+      "value": [
+        0.3124,
+        0.2877,
+        0.2558,
+        0.0881,
+        0.0562
+      ],
+      "unit": "fraction of the Tunisian population in each bin of human.ageBins (sums to 1)",
+      "status": "DATA",
+      "source": "worldbankAge",
+      "location": "World Bank indicators SP.POP.<band>.FE.5Y and SP.POP.<band>.MA.5Y with SP.POP.TOTL.FE.IN and SP.POP.TOTL.MA.IN, Tunisia, year 2024",
+      "note": "Computed, not guessed. The World Bank publishes five-year age bands only as a percentage of each sex separately, so the combined-sex share of each band was rebuilt as (female_pct/100)*female_total + (male_pct/100)*male_total divided by the total population, using 2024 values (female 6,208,686; male 6,068,423; total 12,277,109), then summed into the five bins. Underlying 2024 five-year shares in percent: 0-4 7.059, 5-9 8.498, 10-14 8.482, 15-19 7.196, 20-24 6.513, 25-29 6.856, 30-34 7.621, 35-39 7.775, 40-44 7.454, 45-49 6.728, 50-54 5.914, 55-59 5.480, 60-64 4.894, 65-69 3.911, 70-74 2.726, 75-79 1.495, 80+ 1.398. The five binned values sum to 1.0002 before rounding and are reported to four decimals. Cross-check against the World Bank broad aggregates for Tunisia 2024: 0-14 24.04 percent, 15-64 66.43 percent, 65+ 9.53 percent. Ultimate source is the UN World Population Prospects. Tunisia is an ageing population, so the share in the high-risk 60+ bins is growing year on year."
+    },
+    "human.neuroRiskByAge": {
+      "value": [
+        0.0014131,
+        0.0028262,
+        0.0070654,
+        0.016957,
+        0.0381533
+      ],
+      "unit": "ABSOLUTE probability of neuroinvasive disease per infection, one value per bin of human.ageBins",
+      "status": "CITED",
+      "source": "lindsey2010",
+      "location": "'Incidence by Age and Sex' section: neuroinvasive incidence 'ranging from 0.05 per 100,000 among persons aged <10 years to 1.35 among those aged >=70 years'",
+      "note": "ABSOLUTE PROBABILITIES, PARTLY INTERPOLATED, READ BEFORE USING. The cited United States surveillance summary for 1999 to 2008 prints only the two ENDPOINTS of the age gradient: neuroinvasive incidence 0.05 per 100,000 population for under 10 years and 1.35 per 100,000 for 70 and over, a 27-fold ratio. That ratio fixes the first and last relative weights. The intermediate bands appear only in the report's Figure 7, an image that could not be read, so the middle relative weights (2, 5, 12) are a monotonic interpolation across the 27-fold span, not printed numbers; they are consistent with the report's printed case-fatality gradient over the same ages (0.8 percent fatal under 40, 3 percent for 40 to 59, 17 percent for 60 and over) and with its median neuroinvasive case age of 57 years. CONVERSION TO ABSOLUTE RISK, shown in full so it can be checked: with relative weights w = [1, 2, 5, 12, 27] and the Tunisian age shares s = human.ageStructure = [0.3124, 0.2877, 0.2558, 0.0881, 0.0562], the share-weighted mean of w is sum(w*s) = 4.7414. Scaling by k = human.pNeuro / 4.7414 = 0.0067 / 4.7414 = 1.4131e-3 gives the absolute probabilities above. CONSISTENCY CHECK: sum(neuroRiskByAge * ageStructure) = 0.0067000, which equals human.pNeuro exactly, so the age-structured model reproduces the overall 1 in 150 risk when averaged over the Tunisian population. If human.ageStructure or human.pNeuro is changed, THIS ARRAY MUST BE RECOMPUTED or the two will disagree. INDEPENDENT TUNISIAN SUPPORT for a steep gradient: in the 2012 Tunisian epidemic the median age of confirmed neuroinvasive cases was 53 years and 63.3 percent were over 40 (onmne2013). The cited report carries a published erratum (MMWR mm5923a4) which was not checked.",
+      "range": [
+        0.0014131,
+        0.0381533
+      ]
+    },
+    "human.incubationShape": {
+      "value": 4.0,
+      "unit": "dimensionless, shape parameter k of a gamma distributed incubation period",
+      "status": "ASSUMED",
+      "source": "cdc2026clinical",
+      "location": "Derived from the incubation range printed in the 'Signs and symptoms' section",
+      "note": "DERIVED FROM A CITED RANGE, no published distribution fit exists. CDC prints the incubation period as 'typically 2-6 days but ranges from 2-14 days'. The model uses a gamma distribution with mean human.incubation.mean = 4 days. For a gamma with shape k and mean mu, the standard deviation is mu/sqrt(k). WORKING: taking the printed typical window of 2 to 6 days as roughly plus or minus one standard deviation about the mean of 4 gives sd about 2 days, hence k = (mu/sd)^2 = (4/2)^2 = 4. CHECK against the printed full range: a gamma with k = 4 and mean 4 (scale 1) has its 2.5th and 97.5th percentiles at about 1.1 and 9.2 days and its 99.9th percentile at about 15 days, so the printed 14-day maximum sits in the far tail where it belongs, and essentially no mass falls below 1 day. A smaller k would make the distribution too wide (many same-day onsets), a larger k too narrow to reach 14 days. Sensitivity range 2 to 8.",
+      "range": [
+        2.0,
+        8.0
+      ]
+    },
+    "human.initialSeroprevalence": {
+      "value": 0.007,
+      "unit": "fraction of the human population already immune at the start of a run",
+      "status": "CITED",
+      "source": "bahri2011",
+      "location": "Resultats: 'faible a Bizerte (0,7 %)'; study of 1854 healthy subjects sampled January to December 2007, IgG by indirect ELISA",
+      "note": "DIRECTLY REGIONAL. Bahri et al. screened 1854 healthy Tunisians from three governorates for WNV IgG and found three distinct endemicity levels: Kairouan 27.7 percent (n = 758), Sfax 7.5 percent (n = 213), Bizerte 0.7 percent (n = 883). BIZERTE IS INSIDE THE SENTINEL REGION, so 0.007 is the right starting immunity for this model, and it is strikingly low: before the 2012 epidemic the northern Tunisian population was essentially fully susceptible, which is consistent with Bizerte never having been hit by the 1997 or 2003 outbreaks. This is the single most important reason the region can still support a large outbreak. The national figure of 12.5 percent would be wrong to use here. CAVEAT: sampled in 2007, before the 2012 and 2018 epidemics, both of which reached Bizerte (6 confirmed neuroinvasive cases in 2012, 3 in 2018), so present-day immunity is somewhat higher but still low. Kairouan's 27.7 percent is the upper end of the range.",
+      "range": [
+        0.007,
+        0.277
+      ]
+    },
+    "horse.initialSeroprevalence": {
+      "value": 0.25,
+      "unit": "fraction of the equid population already seropositive at the start of a run",
+      "status": "CITED",
+      "source": "dachraoui2025",
+      "location": "Abstract: 'Of the 20 samples tested in November 2023 by enzyme-linked immuno-sorbent assay (ELISA), five were positive, leading to a seroprevalence of 25%'",
+      "note": "REGIONALLY SPECIFIC. Dachraoui et al. tested 20 horses belonging to the Institut Pasteur de Tunis, that is horses kept in the Tunis governorate inside the Sentinel region, in November 2023 during the 2023 outbreak. ELISA gave 5 of 20 positive (25 percent); the more specific virus microneutralisation test, run with a Tunisian WNV lineage 1 strain isolated from Culex pipiens in 2014, confirmed only 2 of 20 (10 percent). The two tests disagree because ELISA cross-reacts with other flaviviruses, notably Usutu virus, which is enzootic in Tunisia. 0.25 is used as the central value because it is measured by the same assay class as the national survey it must be consistent with: Bargaoui et al. 2015 found 28 percent nationally (95 percent CI 22 to 34) in 1189 equids sampled in 2009 by ELISA with microneutralisation. The range runs from the MNT-confirmed 10 percent to the upper bound of the national confidence interval. No clinical equine cases were seen in the Dachraoui cohort and no viral RNA was detected, so these are historical exposures, not an active outbreak signal. See data/calibration/equine_serology.json for the full picture by governorate.",
+      "range": [
+        0.1,
+        0.34
+      ]
+    },
+    "bird.initialSeroprevalence": {
+      "value": 0.1,
+      "unit": "fraction of resident birds already immune at the start of a run",
+      "status": "ASSUMED",
+      "source": "komar2003",
+      "location": null,
+      "note": "ASSUMED. No serosurvey of resident wild birds exists for northern Tunisia. The nearest Tunisian evidence is from the far south: Hammouda et al. 2015 (Epidemiol Infect 143:3546-3549, doi 10.1017/S0950268814003860) found WNV exposure in resident house sparrows in southern Tunisian oases, and Ayadi et al. 2017 found exposure in laughing doves there, so resident passerines in Tunisia do carry antibodies, but neither gives a figure usable for the Medjerda and Tunis wetlands. 10 percent is assumed as a modest standing immunity for a short-lived population: with roughly 50 percent annual adult turnover (bird.mortality.natural) immunity cannot accumulate across many years, and each spring's fledgling cohort is fully susceptible. This parameter is a strong damper on outbreak size, so it should be varied in sensitivity runs. Setting it to 0 makes every season a first-epidemic season, which overstates amplification.",
+      "range": [
+        0.0,
+        0.35
+      ]
+    },
+    "env.lapseRate": {
+      "value": -6.5,
+      "unit": "degrees C per km of elevation gain",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "ICAO standard atmosphere environmental lapse rate. Not taken from a regional radiosonde study, so it is labelled ASSUMED. The region is nearly flat (most cells below 100 m; Jebel Ichkeul reaches about 510 m and the Mogods hills about 600 m), so a 6.5 C/km rate changes temperature by at most about 3 to 4 C in the highest cells and under 1 C across the Medjerda floodplain where almost all the population and larval habitat sit. Dry adiabatic (9.8) and moist adiabatic (about 5) bound the plausible range.",
+      "range": [
+        -9.8,
+        -5.0
+      ]
+    },
+    "env.rainWindowDays": {
+      "value": 14,
+      "unit": "days",
+      "status": "ASSUMED",
+      "source": "shocket2020",
+      "location": "Appendix 1 table 3 (MDR) used for the supporting calculation",
+      "note": "Fixed by the model spec as the rolling rain window R14. The choice is defensible because one Culex pipiens immature generation takes about this long: with the cited MDR Briere curve, at 25 C MDR is about 0.086 per day, that is roughly 12 days from egg to adult. A rain memory shorter than one immature generation would let habitat vanish before the larvae it created had emerged.",
+      "range": [
+        7,
+        30
+      ]
+    },
+    "env.tempWindowDays": {
+      "value": 7,
+      "unit": "days",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Length of the trailing mean temperature window used for the diapause exit rule in model spec section 4. Seven days smooths synoptic weather noise (a two or three day warm spell should not end diapause) while still tracking the spring warming trend. Matches the 7-day mean already named in the model spec."
+    },
+    "env.rainRef": {
+      "value": 25.0,
+      "unit": "mm of rain accumulated over env.rainWindowDays",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Reference 14-day rainfall at which the temporary habitat term reaches its nominal gain. Set to 25 mm, a typical wet-season fortnight total for the Tunis and Bizerte coast, whose annual rainfall is roughly 450 to 600 mm concentrated between September and April. This is a scaling constant, not a measurement: it only fixes the units of env.rainHabitatGain, and the two are jointly identifiable during calibration, so changing one can be absorbed by the other.",
+      "range": [
+        10.0,
+        50.0
+      ]
+    },
+    "env.rainHabitatGain": {
+      "value": 0.5,
+      "unit": "km2 of temporary larval habitat created per km2 of eligible land at R14 = env.rainRef",
+      "status": "ASSUMED",
+      "source": "cailly2012",
+      "location": null,
+      "note": "Rainfall-driven carrying capacity is the standard device in Culex abundance models of this family (Cailly et al. 2012 Ecological Modelling drive larval carrying capacity from rainfall and temperature; Tran et al. 2013 do the same for Aedes albopictus). Neither paper supplies a transferable coefficient for Tunisian land cover, so the gain is assumed. 0.5 means that after a reference fortnight of rain, half of the eligible cropland, irrigated and built-up area in a cell holds standing water suitable for Culex. Strongly interacting with mosq.K0, so calibrate the two together.",
+      "range": [
+        0.1,
+        1.0
+      ]
+    },
+    "env.urbanPermHabitat": {
+      "value": 0.01,
+      "unit": "km2 of permanent larval habitat per km2 of built-up land",
+      "status": "ASSUMED",
+      "source": "beji2017",
+      "location": null,
+      "note": "Represents cesspits, sewer catch basins, drains, cisterns and septic tanks, which hold water all year regardless of rain and are the classic Culex pipiens form molestus habitat. 0.01 means 1 percent of a built-up square kilometre is standing water of this kind, that is 10,000 m2 per km2, equivalent to roughly 3,000 cesspits or basins of 3 m2 each. Beji et al. 2017 confirm these belowground sites are real and productive in exactly this region: five of their 22 Tunisian sites were urban belowground (caves, Cite Nozha, Cite Olympique in greater Tunis), and molestus plus hybrids dominated them. The 1 percent figure itself is assumed, not measured.",
+      "range": [
+        0.002,
+        0.03
+      ]
+    },
+    "env.waterMarginFactor": {
+      "value": 0.15,
+      "unit": "fraction of min(open water area, land area) in a cell that acts as shoreline breeding habitat",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Culex pipiens does not breed in open deep water or in strongly saline water; it breeds at vegetated margins. The min(water, land) form peaks for cells that are half water and half land (true shoreline cells) and falls to zero for cells of open lagoon or dry land, which is the behaviour wanted around Ichkeul, Ghar el Melh, Sebkhet Ariana and the Lake of Tunis. 0.15 is assumed. Note that several of these water bodies are brackish to hypersaline sebkhas, where Aedes caspius rather than Cx. pipiens dominates (barhoumi2025 found Ae. caspius abundant at sebkha sites), so a high value here would overstate Cx. pipiens production.",
+      "range": [
+        0.05,
+        0.4
+      ]
+    },
+    "mosq.stage.eggFrac": {
+      "value": 0.138,
+      "unit": "fraction of total egg-to-adult development time spent in the egg stage",
+      "status": "CITED",
+      "source": "demeillon1967",
+      "location": "Abstract: 'At a temperature of 25.1 C +/- 0.7 C the mean incubation period is 27.11 +/- 0.57 hours'",
+      "note": "EGG STAGE. Derived from de Meillon, Sebastian and Khan 1967, who timed each immature stage of Culex pipiens fatigans (now Culex quinquefasciatus, the tropical sibling of Cx. pipiens) in the laboratory. Printed in the abstract: mean egg incubation 27.11 +/- 0.57 h at 25.1 C; female larval life 135.3 +/- 4.4 h (male 118.4); female pupal stage 34.16 +/- 0.74 h at 28.6 C (male 32.95). Using the female values (the model tracks females): total 196.57 h (about 8.2 days), so egg 0.138, larva 0.688, pupa 0.174 of egg-to-adult time, which sum to 1. REFERENCE TEMPERATURE about 25 to 29 C: the egg and pupal timings were at 25.1 C and 28.6 C respectively, and the abstract does not give the larval rearing temperature; the full scanned PDF could not be opened (PMC and Europe PMC both returned 403), so the fractions are computed from the abstract only. The model should apply these fractions to the total development time 1/MDR(T) from the cited Shocket curve, which assumes the split is roughly constant with temperature. CAVEATS: proxy species, and the absolute durations (about 8.2 days in total) are shorter than the Cx. pipiens MDR curve gives at 25 C (about 11.6 days), which is why only the PROPORTIONS are used. Loetti, Schweigmann and Burroni 2011 (J Nat Hist 45:2203-2213, doi 10.1080/00222933.2011.590946), the Cx. pipiens specific source suggested by the lead, is paywalled and could not be opened.",
+      "range": [
+        0.1,
+        0.18
+      ]
+    },
+    "mosq.stage.larvaFrac": {
+      "value": 0.688,
+      "unit": "fraction of total egg-to-adult development time spent across the four larval instars",
+      "status": "CITED",
+      "source": "demeillon1967",
+      "location": "Abstract: 'The duration of larval life is longer for the female (135.3 +/- 4.4 hours) than for the male (118.4 +/- 2.4 hours)'",
+      "note": "FOUR LARVAL INSTARS TOGETHER. Derived from de Meillon, Sebastian and Khan 1967, who timed each immature stage of Culex pipiens fatigans (now Culex quinquefasciatus, the tropical sibling of Cx. pipiens) in the laboratory. Printed in the abstract: mean egg incubation 27.11 +/- 0.57 h at 25.1 C; female larval life 135.3 +/- 4.4 h (male 118.4); female pupal stage 34.16 +/- 0.74 h at 28.6 C (male 32.95). Using the female values (the model tracks females): total 196.57 h (about 8.2 days), so egg 0.138, larva 0.688, pupa 0.174 of egg-to-adult time, which sum to 1. REFERENCE TEMPERATURE about 25 to 29 C: the egg and pupal timings were at 25.1 C and 28.6 C respectively, and the abstract does not give the larval rearing temperature; the full scanned PDF could not be opened (PMC and Europe PMC both returned 403), so the fractions are computed from the abstract only. The model should apply these fractions to the total development time 1/MDR(T) from the cited Shocket curve, which assumes the split is roughly constant with temperature. CAVEATS: proxy species, and the absolute durations (about 8.2 days in total) are shorter than the Cx. pipiens MDR curve gives at 25 C (about 11.6 days), which is why only the PROPORTIONS are used. Loetti, Schweigmann and Burroni 2011 (J Nat Hist 45:2203-2213, doi 10.1080/00222933.2011.590946), the Cx. pipiens specific source suggested by the lead, is paywalled and could not be opened. If per-instar resolution is needed, L4 is normally the longest instar; a split of roughly 0.15, 0.15, 0.22 and 0.48 of the larval period is ASSUMED, not cited.",
+      "range": [
+        0.62,
+        0.75
+      ]
+    },
+    "mosq.stage.pupaFrac": {
+      "value": 0.174,
+      "unit": "fraction of total egg-to-adult development time spent in the pupal stage",
+      "status": "CITED",
+      "source": "demeillon1967",
+      "location": "Abstract: 'Females spend a longer time in the pupal stage than males (34.16 +/- 0.74 hours and 32.95 +/- 0.75 hours, respectively, at 28.6 C +/- 0.8 C'",
+      "note": "PUPAL STAGE. Derived from de Meillon, Sebastian and Khan 1967, who timed each immature stage of Culex pipiens fatigans (now Culex quinquefasciatus, the tropical sibling of Cx. pipiens) in the laboratory. Printed in the abstract: mean egg incubation 27.11 +/- 0.57 h at 25.1 C; female larval life 135.3 +/- 4.4 h (male 118.4); female pupal stage 34.16 +/- 0.74 h at 28.6 C (male 32.95). Using the female values (the model tracks females): total 196.57 h (about 8.2 days), so egg 0.138, larva 0.688, pupa 0.174 of egg-to-adult time, which sum to 1. REFERENCE TEMPERATURE about 25 to 29 C: the egg and pupal timings were at 25.1 C and 28.6 C respectively, and the abstract does not give the larval rearing temperature; the full scanned PDF could not be opened (PMC and Europe PMC both returned 403), so the fractions are computed from the abstract only. The model should apply these fractions to the total development time 1/MDR(T) from the cited Shocket curve, which assumes the split is roughly constant with temperature. CAVEATS: proxy species, and the absolute durations (about 8.2 days in total) are shorter than the Cx. pipiens MDR curve gives at 25 C (about 11.6 days), which is why only the PROPORTIONS are used. Loetti, Schweigmann and Burroni 2011 (J Nat Hist 45:2203-2213, doi 10.1080/00222933.2011.590946), the Cx. pipiens specific source suggested by the lead, is paywalled and could not be opened.",
+      "range": [
+        0.12,
+        0.22
+      ]
+    },
+    "mosq.stage.eggMortShare": {
+      "value": 0.1,
+      "unit": "share of total immature mortality occurring in the egg stage",
+      "status": "ASSUMED",
+      "source": "shocket2020",
+      "location": null,
+      "note": "The three mortality shares sum to 1 and redistribute the single aquatic mortality rate mu_aq = -ln(pEA)*MDR across stages. The egg share is small because Culex pipiens lays rafts on the water surface and hatching success is high; separately, temperature-driven egg failure is already carried by the CITED egg viability curve mosq.trait.EV, so double counting must be avoided. Assumed, not measured: the stage-specific survival data in Loetti et al. 2011 could not be accessed.",
+      "range": [
+        0.05,
+        0.2
+      ]
+    },
+    "mosq.stage.larvaMortShare": {
+      "value": 0.75,
+      "unit": "share of total immature mortality occurring across the four larval instars",
+      "status": "ASSUMED",
+      "source": "djenontin2014",
+      "location": null,
+      "note": "Most immature loss is larval: the larval stages last longest (see mosq.stage.larvaFrac) and bear predation, competition, starvation and habitat drying. Indirect support that larvae are the vulnerable stage comes from djenontin2014 Table 3, where Bti knocked Culex early instars down by 92 percent at day 1 while pupae, which do not feed and so do not ingest the toxin, recovered more slowly but were never driven to zero. Assumed, not measured. Sums with the egg and pupal shares to exactly 1.",
+      "range": [
+        0.6,
+        0.85
+      ]
+    },
+    "mosq.stage.pupaMortShare": {
+      "value": 0.15,
+      "unit": "share of total immature mortality occurring in the pupal stage",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Pupae are short-lived and non-feeding, so they escape starvation and larvicide ingestion, but they must reach the surface to breathe and are still taken by predators. 0.15 is assumed. Sums with the egg and larval shares to exactly 1 (0.10 + 0.75 + 0.15 = 1.00).",
+      "range": [
+        0.05,
+        0.25
+      ]
+    },
+    "mosq.K0": {
+      "value": 5000000.0,
+      "unit": "larvae per km2 of larval habitat (H_i)",
+      "status": "CALIBRATED",
+      "source": null,
+      "location": null,
+      "note": "FREE PARAMETER, model spec section 10. Sets the absolute scale of the mosquito population and therefore the absolute number of human cases, so it must be fitted to the Tunisian case magnitudes in data/calibration/tunisia_wnv_cases.json rather than read from a paper. Initial guess 5e6 larvae per km2 of actual water surface, that is 5 larvae per m2 of habitat, a density that is modest for productive Culex habitat (urban catch basins routinely hold far more per unit area, open marsh margins far fewer). The wide range reflects genuine ignorance: vary it over two orders of magnitude during calibration.",
+      "range": [
+        100000.0,
+        100000000.0
+      ]
+    },
+    "mosq.dispersal.dailyFraction": {
+      "value": 0.1,
+      "unit": "fraction of adult females leaving their cell per day, spread over the 8 land neighbours",
+      "status": "CITED",
+      "source": "hamer2014",
+      "location": "Abstract and Author Summary: 'The mean dispersal distance was 1.15 km and maximum flight range was 2.48 km. Ninety percent of the female Culex mosquitoes stayed within 3 km of their larval habitat'",
+      "note": "CONVERSION, shown in full. Hamer et al. marked Culex pipiens larvae in nine Chicago catch basins with 15N and recaptured enriched adults out to 3 km; mean dispersal distance 1.15 km, maximum 2.48 km, 90 percent within 3 km. Treat movement as an unbiased 2-D random walk on the Sentinel grid, whose cell is d = 1.11 km (data-pipeline/region.json). After n days at a daily leaving probability q, the root-mean-square displacement is d*sqrt(q*n). Setting d*sqrt(q*L) equal to the observed mean 1.15 km gives q*L = (1.15/1.11)^2 = 1.07. The recaptured females were of unknown age, but a mean age at capture of about L = 10 days is reasonable for field Culex, giving q = 1.07/10 = 0.107, rounded to 0.10. Check: at q = 0.10 a female takes about one cell step in 10 days, an RMS displacement of about 1.11 km against the observed 1.15 km, and a few steps reach the observed 2.48 km maximum. SENSITIVITY: the answer scales as 1/L, so a lab-like 48 day lifespan would give q = 0.022 and a short 5 day field life would give q = 0.21; hence the wide range. CAVEAT: measured in suburban Chicago, not Tunisia.",
+      "range": [
+        0.02,
+        0.21
+      ]
+    },
+    "mosq.diapause.photoperiodIn": {
+      "value": 13.5,
+      "unit": "hours of daylight below which diapause induction begins after the summer solstice",
+      "status": "CITED",
+      "source": "field2022",
+      "location": "Results, semi-field experiments: diapause 'was readily detected in groups reared under 13.5 h of daylight and ~20 C'",
+      "note": "Field et al. reared Culex pipiens from first instar under natural light at weekly intervals and scored reproductive diapause by ovarian follicle size (50 micrometre threshold). Diapause was detected from a rearing onset as early as week 34 (late August) and was readily detected at 13.5 h daylight with about 20 C. Induction became strong (at least 50 percent of mosquitoes) only after week 38, when development occurred under about 12 h of daylight and an average 15 C. The paper also notes that under laboratory conditions day lengths under 15 h can elicit diapause at 18 to 22 C, and that about 100 percent of a colony enters diapause at 12 h and 18 C. 13.5 h is used as the induction threshold and 12 h as the point of near complete induction. CAVEAT: measured in Iowa (about 42 N); northern Tunisia is at about 37 N, where day length falls below 13.5 h in late August and below 12 h in late September, so the calendar timing shifts but the photoperiod cue itself should transfer.",
+      "range": [
+        12.0,
+        15.0
+      ]
+    },
+    "mosq.diapause.photoperiodOut": {
+      "value": 13.5,
+      "unit": "hours of daylight above which diapause ends after the spring equinox",
+      "status": "ASSUMED",
+      "source": "field2022",
+      "location": null,
+      "note": "Assumed symmetric with mosq.diapause.photoperiodIn because no spring termination photoperiod for Culex pipiens was found in an accessible primary source. Diapause termination is in reality driven more by temperature and by the exhaustion of lipid reserves than by photoperiod, and diapausing females typically resume blood feeding before day length recovers, so this threshold should be treated as a soft gate used together with mosq.diapause.tempOut rather than as a measured cue. At 37 N day length passes 13.5 h in early April.",
+      "range": [
+        12.0,
+        14.0
+      ]
+    },
+    "mosq.diapause.tempOut": {
+      "value": 10.0,
+      "unit": "degrees C, trailing 7-day mean air temperature above which diapause ends",
+      "status": "ASSUMED",
+      "source": "shocket2020",
+      "location": null,
+      "note": "Assumed. Chosen to sit just below the lower thermal limits of the cited Culex pipiens development traits, so that diapause cannot end before immature development is possible: the cited pEA curve has T0 = 7.8 C and the biting rate curve T0 = 9.4 C, so a 7-day mean of 10 C is the point at which a female emerging from a hibernaculum could actually blood feed and her offspring could develop. In northern Tunisia the 7-day mean passes 10 C in February, well before the photoperiod gate opens in April, so in this region mosq.diapause.photoperiodOut is the binding constraint and this value has little effect. Relevant mainly to climate what-if runs.",
+      "range": [
+        8.0,
+        14.0
+      ]
+    },
+    "mosq.diapause.mortality": {
+      "value": 0.01,
+      "unit": "per day mortality of diapausing adult females",
+      "status": "ASSUMED",
+      "source": "shocket2020",
+      "location": null,
+      "note": "Assumed. Implies about 70 percent mortality over a 120-day overwintering period, that is roughly 30 percent of diapausing females surviving to spring, which is the right order for a temperate Culex population that must rebuild from overwintered females each year. Cannot be taken from the cited lifespan curve mosq.trait.lf: that curve is for active, reproducing females and its authors explicitly warn it 'does not represent the real quantitative thermal responses below the coldest observations'. Diapausing Culex are physiologically distinct, with raised lipid reserves and a modified cuticle, and survive far longer than the active-adult curve predicts. Romiti et al. 2025 (doi 10.1186/s13071-025-06710-5) characterise Mediterranean Culex pipiens hibernacula in central Italy but give no daily mortality rate.",
+      "range": [
+        0.003,
+        0.03
+      ]
+    },
+    "mosq.diapause.fraction": {
+      "value": 0.5,
+      "unit": "fraction of the Culex pipiens population physiologically capable of reproductive diapause",
+      "status": "CITED",
+      "source": "beji2017",
+      "location": "Abstract and Results: 'Of all the tested larvae of Cx. pipiens, 33.5% were identified as pipiens, 30.8% were identified as molestus, and 35.6% were identified as hybrids'",
+      "note": "THIS MATTERS AND THE ANSWER IS NOT A CLEAN ONE. Form molestus does not undergo reproductive diapause, breeds all year in underground sites and is autogenous; form pipiens does diapause. Beji et al. sampled 22 Tunisian sites, several of them inside the Sentinel region (Utique, Cite Nozha, Chotrana, two caves and Cite Olympique in greater Tunis, plus Cap Serrat, Skhira, Manar and Zaarour around Bizerte) and found all three genotypes sympatric at every site: 33.5 percent pipiens, 30.8 percent molestus, 35.6 percent hybrids. So Tunisian Culex pipiens is NOT mostly molestus, but a third of it is, and another third are hybrids of unknown diapause phenotype. The value 0.50 counts the pipiens form as fully diapausing and hybrids as half diapausing: 0.335 + 0.5*0.356 = 0.513. The range spans the two defensible extremes, 0.335 (only pure pipiens diapause) to 0.692 (pipiens and all hybrids diapause). CONSEQUENCE FOR THE MODEL: a substantial non-diapausing fraction means winter transmission is not fully switched off and the virus has a plausible local overwintering route, which fits the Tunisian 2012 outbreak running to 21 December and cases with onset in January 2013 (monastiri2018). Beji et al. also found molestus and hybrids tied to urban and belowground sites and pipiens to rural aboveground sites, so in principle this fraction should vary by cell with built-up cover rather than being constant.",
+      "range": [
+        0.335,
+        0.692
+      ]
+    },
+    "mosq.diapause.rampDays": {
+      "value": 14,
+      "unit": "days over which the diapause activity switch alpha moves between 1 and 0",
+      "status": "ASSUMED",
+      "source": "field2022",
+      "location": null,
+      "note": "Assumed. A hard step would make the whole population enter or leave diapause on one day, which is wrong: field2022 observed diapause appearing from late August and only reaching 50 percent after week 38, roughly a month of gradual transition, and individual females differ in their response. A 14-day linear ramp is a compromise that keeps the switch smooth without washing out the seasonal signal. Interacts with mosq.diapause.fraction, which caps how far alpha can fall.",
+      "range": [
+        7,
+        30
+      ]
+    },
+    "host.weight.human": {
+      "value": 1.0,
+      "unit": "relative attractiveness per individual (reference value)",
+      "status": "ASSUMED",
+      "source": "rizzoli2015",
+      "location": null,
+      "note": "Reference value of 1.0 by definition; only the ratios between host.weight.* matter. The non-avian share of blood meals is split between humans, horses and other livestock in proportion to weight times abundance. Sanity check against rizzoli2015, where humans were 6.9 percent of all Culex pipiens blood meals and mammals 22.9 percent in total, so humans took roughly 30 percent of the mammalian meals in a peri-urban Italian landscape."
+    },
+    "host.weight.horse": {
+      "value": 4.0,
+      "unit": "relative attractiveness per individual, humans = 1",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Large-bodied hosts emit more carbon dioxide and heat and present far more skin surface, so per animal they attract more mosquitoes than a human. A horse is roughly 7 to 8 times human body mass; attractiveness scales sub-linearly with mass, so a factor of 4 rather than 8 is used. No Tunisian or Mediterranean host-choice experiment with horses was found. This weight matters for the modelled equine case count, which is a validation target through equine serology, so it should be revisited if the equine seroprevalence calibration misses.",
+      "range": [
+        2.0,
+        8.0
+      ]
+    },
+    "host.weight.livestock": {
+      "value": 3.0,
+      "unit": "relative attractiveness per individual, humans = 1",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, covering cattle, sheep and goats as one pooled class. Set slightly below the horse weight because the class is dominated by sheep and goats, which are much smaller than cattle. Livestock are a pure dilution term in this model: they absorb bites, cannot transmit onward, and so reduce force of infection on humans and horses. Tunisian ruminants do seroconvert to WNV (Ouni et al. 2025, Pathogens, show sheep, goats and camels work as sentinels), which confirms they are bitten but not that they amplify.",
+      "range": [
+        1.5,
+        6.0
+      ]
+    },
+    "bird.latentPeriod": {
+      "value": 1.0,
+      "unit": "days from infection to infectious viraemia",
+      "status": "CITED",
+      "source": "komar2003",
+      "location": "Table 2, 'Mean West Nile virus viremias ... for each of 7 days postinoculation by mosquito bite', House Sparrow row",
+      "note": "House sparrow (Passer domesticus) as the representative peridomestic reservoir. Komar et al. infected birds by infectious mosquito bite and detected viraemia in house sparrows already at day 1 post-inoculation (mean 7.8 log10 PFU/mL, range 3.9 to 8.6), rising to a peak of 10.3 log10 PFU/mL on days 3 and 4. Because sampling was daily, 1 day is an upper bound on the latent period; the true value is under 24 hours. Set to 1 day to match the model's daily time step.",
+      "range": [
+        0.5,
+        2.0
+      ]
+    },
+    "bird.infectiousPeriod": {
+      "value": 3.0,
+      "unit": "days of viraemia above the mosquito-infecting threshold",
+      "status": "CITED",
+      "source": "komar2003",
+      "location": "Table 10, 'West Nile virus reservoir competence index values', House Sparrow row, column 'Mean duration (days)'",
+      "note": "House sparrow. Komar et al. report mean duration of INFECTIOUS viraemia of 3 days, with susceptibility 1.0, mean infectiousness 0.53 and a reservoir competence index of 1.59 (fifth highest of the 25 species tested, behind blue jay, common grackle, house finch and American crow). The infectious threshold used was 10^5.0 PFU/mL serum, with infectiousness read off a Culex pipiens infection curve from Turell et al. The longer figure of 4.5 days (range 2 to 6) in their Table 2 is the duration of DETECTABLE viraemia, which is not the same thing and would overstate transmission. Use 3 days.",
+      "range": [
+        2.0,
+        4.5
+      ]
+    },
+    "bird.wnvMortality": {
+      "value": 0.5,
+      "unit": "fraction of infected birds that die",
+      "status": "CITED",
+      "source": "komar2003",
+      "location": "Table 4, 'Illness observed in eight species of birds exposed to West Nile virus by mosquito bite', House Sparrow row",
+      "note": "House sparrow: 3 fatal infections out of 6 mosquito-exposed birds (50 percent), deaths at days 3, 5 and 6 post-inoculation, mean 4.7 days. The authors state plainly that 'the mortality rates presented in this paper are preliminary because of small sample sizes, inadequate controls, and bias from the effects of captivity and handling', so this number carries real uncertainty, hence the wide range. For context in the same table, American crow mortality was 100 percent (8 of 8) and common grackle 33 percent (2 of 6). CAVEAT: measured with the New York 1999 strain (lineage 1); Tunisian strains are lineage 1a Mediterranean subtype (barhoumi2025, badr2025), and Mediterranean lineage 1 strains are generally less lethal to birds than the North American introduction.",
+      "range": [
+        0.2,
+        0.7
+      ]
+    },
+    "bird.mortality.natural": {
+      "value": 0.0019,
+      "unit": "per day background adult mortality",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Corresponds to an annual adult survival of exp(-0.0019*365) = 0.50, that is 50 percent annual survival, the standard order for a small passerine such as the house sparrow. Chosen so that it balances the assumed breeding input: with bird.breeding.fledglingsPerAdult of 1.5 recruiting once a year and half the adults dying each year, the population is roughly stationary over an annual cycle, which is what the model spec requires ('Natural mortality bird.mortality.natural balances the population over a year'). No North African house sparrow survival study was located.",
+      "range": [
+        0.001,
+        0.003
+      ]
+    },
+    "bird.breeding.start": {
+      "value": 75,
+      "unit": "day of year on which the breeding birth pulse starts",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, about 16 March. Mediterranean house sparrows begin laying in March, earlier than northern European populations. No Tunisian breeding phenology source was found. The exact date matters because the juvenile pulse supplies immunologically naive birds, and WNV amplification in the Mediterranean is strongest in late summer when those juveniles are abundant.",
+      "range": [
+        60,
+        105
+      ]
+    },
+    "bird.breeding.end": {
+      "value": 196,
+      "unit": "day of year on which the breeding birth pulse ends",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, about 15 July. House sparrows are multi-brooded and in a Mediterranean climate typically stop by mid-July as summer drought sets in. Gives a breeding season of about 120 days, allowing two to three broods, consistent with the assumed total of bird.breeding.fledglingsPerAdult.",
+      "range": [
+        180,
+        240
+      ]
+    },
+    "bird.breeding.fledglingsPerAdult": {
+      "value": 1.5,
+      "unit": "fledglings produced per adult bird per breeding season",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Per ADULT, not per pair, so a pair produces about 3 fledglings per season across all broods, which is low relative to raw clutch sizes (house sparrows lay 4 to 5 eggs, 2 to 3 broods) because it already nets out nestling and early fledgling losses. Set to balance bird.mortality.natural so the population returns to its starting size each year.",
+      "range": [
+        0.8,
+        2.5
+      ]
+    },
+    "bird.density.urban": {
+      "value": 400.0,
+      "unit": "birds per km2",
+      "status": "ASSUMED",
+      "source": "rizzoli2015",
+      "location": null,
+      "note": "Assumed. No North African or Tunisian breeding bird census was found, so all four bird.density.* values are modelling assumptions and should be treated as such in the UI. Urban and peri-urban habitat in the Mediterranean supports high densities of exactly the competent peridomestic species that matter here (house sparrow, Eurasian collared dove, common starling, blackbird, magpie), which rizzoli2015 identified as the dominant hosts of Culex pipiens blood meals in a WNV hotspot. Densities of several hundred birds per km2 are typical of such habitat. Only the RATIOS between the four habitat classes affect the spatial pattern of amplification; the absolute level is absorbed by mosq.K0 during calibration.",
+      "range": [
+        150.0,
+        900.0
+      ]
+    },
+    "bird.density.agricultural": {
+      "value": 150.0,
+      "unit": "birds per km2",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Set below urban density because intensive irrigated cropland in the lower Medjerda supports fewer birds per unit area than villages and suburbs, though more than bare ground. Field margins, orchards and farm buildings in the Medjerda valley concentrate sparrows and doves well above the open-field average, so this is a cell mean over a mixed landscape.",
+      "range": [
+        50.0,
+        400.0
+      ]
+    },
+    "bird.density.wetland": {
+      "value": 300.0,
+      "unit": "birds per km2",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Ichkeul, Ghar el Melh, Sebkhet Ariana and the Lake of Tunis hold very large numbers of waterbirds, and Lake Ichkeul is described as a stopover for hundreds of thousands of migrating birds a year. Set high, but deliberately BELOW what raw waterbird counts would suggest, for two reasons: most of those birds are ducks, geese, flamingos, waders and gulls, which komar2003 found to be weak WNV reservoirs (mallard competence index 0.48, American coot 0, versus house sparrow 1.59), and Culex pipiens feeds preferentially on passerines and columbids rather than on open-water species. The resident passerines of the reed and tamarisk fringe, not the waterfowl, are what this number should represent.",
+      "range": [
+        100.0,
+        600.0
+      ]
+    },
+    "bird.density.green": {
+      "value": 250.0,
+      "unit": "birds per km2 in tree, shrub and grass cover",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Covers the tree, shrub and herbaceous classes of ESA WorldCover, that is olive groves, orchards, maquis and the wooded slopes of the Mogods and Jebel Ichkeul. Set between the agricultural and urban values: woody cover supports more birds and more species than open cropland, but less than the food-rich peridomestic environment. Modulated further by NDVI in the model, so this is the value at typical greenness.",
+      "range": [
+        80.0,
+        500.0
+      ]
+    },
+    "bird.dispersal.dailyFraction": {
+      "value": 0.02,
+      "unit": "fraction of resident birds moving to a neighbouring cell per day",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, and deliberately small. This parameter represents only the local daily movement of RESIDENT birds between adjacent 1.1 km cells, not migration, which is handled entirely by the bird.migration.* agent layer. House sparrows are notably sedentary, with most individuals spending their lives within a few hundred metres of their natal site, so a 2 percent daily exchange across a 1.1 km boundary is already generous. Larger values would smear the spatial pattern of amplification and hide the wetland and peri-urban structure the model exists to show.",
+      "range": [
+        0.005,
+        0.08
+      ]
+    },
+    "bird.migration.springStart": {
+      "value": 60,
+      "unit": "day of year",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, about 1 March. NO CITABLE SOURCE OBTAINED: Ramsar and UNESCO pages for Ichkeul and published Cap Bon raptor counts could not be retrieved, so all four bird.migration season dates are assumed from the general western Palearctic trans-Saharan calendar rather than from Tunisian ringing or count data. Spring passage of trans-Saharan migrants across the Sicilian channel and Cap Bon runs broadly from late February to early May, peaking in late March and April. FLAGGED AS A PRIORITY GAP in docs/research/wnv-tunisia.md: a real Cap Bon or Ichkeul passage dataset would materially improve the introduction timing.",
+      "range": [
+        45,
+        75
+      ]
+    },
+    "bird.migration.springEnd": {
+      "value": 130,
+      "unit": "day of year",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, about 10 May. End of the spring trans-Saharan passage window. Same sourcing caveat as bird.migration.springStart. Spring arrivals matter less than autumn ones for WNV introduction in this system, because in March and April temperatures in northern Tunisia are still near or below the cited transmission threshold of 16.8 C (mosq.validation.R0peakT) so introduced virus cannot amplify.",
+      "range": [
+        115,
+        150
+      ]
+    },
+    "bird.migration.autumnStart": {
+      "value": 228,
+      "unit": "day of year",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, about 16 August. Autumn passage southward through Tunisia begins in August and runs into October. Same sourcing caveat as bird.migration.springStart. THIS IS THE EPIDEMIOLOGICALLY IMPORTANT WINDOW: it coincides with the hottest water temperatures, the peak of the Culex population and the observed onset of Tunisian human cases (2012 epidemic peak in week 40, 2018 peak in weeks 39 to 40, 2023 confirmed cases in weeks 37 to 42).",
+      "range": [
+        213,
+        245
+      ]
+    },
+    "bird.migration.autumnEnd": {
+      "value": 305,
+      "unit": "day of year",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed, about 1 November. End of the main autumn passage window. Same sourcing caveat as bird.migration.springStart. Note that Tunisian outbreaks have run well past this date: the 2012 epidemic produced cases with onset to 21 December and the last confirmed cases in January 2013 (monastiri2018, onmne2013), which the model must reproduce through local overwintering and residual adult activity rather than through continued migrant input.",
+      "range": [
+        290,
+        330
+      ]
+    },
+    "bird.migration.prevalence": {
+      "value": 0.01,
+      "unit": "fraction of arriving migrant bird agents that are infectious on arrival",
+      "status": "CALIBRATED",
+      "source": null,
+      "location": null,
+      "note": "FREE PARAMETER, model spec section 10, and the main switch controlling whether a season ignites. Initial guess 0.01 (1 percent of arriving migrants infectious). Grounding for the order of magnitude: barhoumi2025 found a minimum infection rate of 1.5 percent in Tunisian mosquito pools in a non-epidemic year, and monastiri2018 tested 70 bird sera in the Tunisian Sahel and found WNV RNA in exactly one (a domestic mallard), 0 of 47 migratory birds being positive, which sets a loose upper bound on migrant prevalence but on a sample far too small to estimate from. Calibrate against outbreak versus quiet years over 2010 to 2025. Note this parameter is only weakly identifiable on its own: it trades off directly against bird.migration.agentWeight and bird.migration.passagePerSeason, since only their product sets the number of infectious arrivals.",
+      "range": [
+        0.0005,
+        0.05
+      ]
+    },
+    "bird.migration.agentWeight": {
+      "value": 500.0,
+      "unit": "real birds represented by one migrant agent",
+      "status": "CALIBRATED",
+      "source": null,
+      "location": null,
+      "note": "FREE PARAMETER, model spec section 10. Sets how coarsely the migrant stream is discretised and therefore how lumpy introduction is: a large weight means few, large, high-variance introduction events, a small weight means a smooth drizzle of virus. Initial guess 500. Choose jointly with bird.migration.passagePerSeason so that the product (agents times weight) is a plausible number of real migrants through the region, and jointly with bird.migration.prevalence so that the expected number of infectious arrivals per season is sensible. Performance constraint: keep the agent count low enough that the agent layer stays interactive.",
+      "range": [
+        50.0,
+        5000.0
+      ]
+    },
+    "bird.migration.passagePerSeason": {
+      "value": 2000,
+      "unit": "migrant bird agents entering the region per passage season",
+      "status": "CALIBRATED",
+      "source": null,
+      "location": null,
+      "note": "FREE PARAMETER. With the initial bird.migration.agentWeight of 500 this represents 1,000,000 real migrant birds crossing the region in a passage season, which is the right order for a major North African flyway bottleneck holding Ramsar wetlands (Lake Ichkeul alone is described as a stopover for hundreds of thousands of migrating birds a year), but it is an order-of-magnitude guess and not a count. With the initial bird.migration.prevalence of 0.01 it implies about 20 infectious agents, that is 10,000 infectious bird arrivals, per season. Calibrate together with prevalence and agentWeight; only the product is identifiable from case data.",
+      "range": [
+        200,
+        20000
+      ]
+    },
+    "bird.migration.stopoverDays": {
+      "value": 5.0,
+      "unit": "days a migrant agent remains in the region before moving on",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Typical refuelling stopover for small trans-Saharan passerine migrants at a pre-Sahara or post-Sahara site is a few days to about a week, long enough to rebuild fat reserves. 5 days is used. This matters more than it looks: a migrant is only an effective virus importer while it is both viraemic and present, and the cited avian infectious period is about 3 days (bird.infectiousPeriod), so a stopover of 5 days means essentially the whole infectious window is spent inside the region. Shortening it below 3 days would sharply cut introduction efficiency. No Tunisian stopover-duration study was obtained.",
+      "range": [
+        2.0,
+        14.0
+      ]
+    },
+    "bird.migration.moveProb": {
+      "value": 0.3,
+      "unit": "probability per day that a staging migrant agent moves to another wetland stopover cell",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Controls how far an individual migrant spreads virus between the region's wetlands (Ichkeul, Ghar el Melh, Sebkhet Ariana, Lake of Tunis, Sebkhet Sijoumi) during its stopover. At 0.3 per day a migrant staging for the assumed 5 days makes about 1.5 inter-wetland moves, so introduction is spread across a small number of wetlands rather than concentrated in one or smeared over all. Purely a modelling choice.",
+      "range": [
+        0.05,
+        0.6
+      ]
+    },
+    "horse.vaccine.efficacy": {
+      "value": 0.9,
+      "unit": "fraction of vaccinated horses protected against clinical disease",
+      "status": "ASSUMED",
+      "source": "woah2018wnf",
+      "location": null,
+      "note": "ASSUMED, NOT VERIFIED. Licensed equine WNV vaccines (inactivated whole-virus and canarypox-vectored products) are widely reported to be highly protective, and the WOAH Terrestrial Manual chapter describes challenge-based efficacy testing in which protection is judged on prevention of viraemia and neurological signs, but the manufacturer challenge studies themselves could not be opened, so no specific percentage was read in a primary source. 0.9 is a conservative figure for a well-administered two-dose primary course with annual boosters. FLAGGED FOR HUMAN REVIEW: a veterinarian should replace this with a figure from the product literature before any vaccination scenario is presented as a result.",
+      "range": [
+        0.75,
+        0.98
+      ]
+    },
+    "horse.seroprevalence.tunisia": {
+      "value": 0.28,
+      "unit": "fraction of Tunisian equids with WNV antibodies",
+      "status": "CITED",
+      "source": "bargaoui2015",
+      "location": "Abstract: 'In total, 1189 sera were collected in 2009 during a cross-sectional survey ... The estimated overall seroprevalence rate was 28%, 95% confidence interval [22; 34]'",
+      "note": "VALIDATION TARGET (model spec section 10, target d). Nationwide cross-sectional survey of 1189 equid sera collected in 2009, tested for IgG by ELISA and confirmed by microneutralisation. Overall 28 percent (95 percent CI 22 to 34). Highest governorate rates as printed: Jendouba 74 percent, Monastir 64 percent, Kebili 58 percent, Tozeur 52 percent. The abstract calls Jendouba 'north-eastern' but Jendouba is in fact in the north WEST of Tunisia; the rate is recorded as printed and the geographical label is noted as an error in the source. Governorate-level detail and a second, regional survey are in data/calibration/equine_serology.json. The same study found higher seroprevalence associated with shorter distance to ornithological sites and wetlands, lower night-time temperature, and higher NDVI in late spring and late autumn, which is direct Tunisian evidence for the wetland and bird driven structure this model assumes.",
+      "range": [
+        0.22,
+        0.34
+      ]
+    },
+    "human.fever.duration": {
+      "value": 7.0,
+      "unit": "days of symptomatic West Nile fever illness",
+      "status": "ASSUMED",
+      "source": "barber2010",
+      "location": null,
+      "note": "Assumed. West Nile fever is usually described as lasting about a week, though fatigue often persists much longer. Indirect support from the cost side: barber2010 priced productivity loss for a West Nile fever case at about 955 United States dollars for patients under 60, which at their own valuation of a missed work day (191 dollars, their Table 3) corresponds to exactly 5 missed work days, that is about one calendar week. Used only for the cost and burden display, not for transmission, since humans are dead-end hosts.",
+      "range": [
+        3.0,
+        14.0
+      ]
+    },
+    "human.neuro.icuFraction": {
+      "value": 0.3,
+      "unit": "fraction of hospitalised neuroinvasive cases needing intensive care",
+      "status": "ASSUMED",
+      "source": "cdc2026clinical",
+      "location": null,
+      "note": "Assumed, no primary figure obtained. Anchored loosely between two cited facts: about 10 percent of neuroinvasive cases die (human.neuro.cfr) and essentially all of those would have passed through intensive care first, while the average hospital stay of 15 days (human.neuro.lengthOfStay) implies many non-fatal cases are also severely ill, with encephalitis and acute flaccid paralysis cases needing ventilation. A value of 0.3 places ICU demand at three times the death rate. Drives the hospital capacity display together with system.bedShareForOutbreak.",
+      "range": [
+        0.15,
+        0.5
+      ]
+    },
+    "surv.reporting.neuro": {
+      "value": 0.5,
+      "unit": "fraction of true neuroinvasive cases that reach the national surveillance system as confirmed or probable",
+      "status": "ASSUMED",
+      "source": "onmne2013",
+      "location": null,
+      "note": "Assumed, but anchored on observed Tunisian surveillance behaviour. Neuroinvasive West Nile disease requires hospitalisation and a lumbar puncture, so ascertainment is far better than for fever, but Tunisian confirmation is imperfect in a specific, documented way: in 2018, of 377 notified suspected cases only 49 were confirmed by RT-PCR and 65 more were classified probable, while 59 had isolated IgM and 15 were still pending (onmne2018bulletin), so a large group of genuinely suspect patients never reached a confirmed classification. Serological confirmation is also hampered by cross-reaction with Usutu virus, which circulates in Tunisia (barhoumi2025 state this explicitly and note they could not run neutralisation tests). 0.5 is a central guess spanning that loss. Calibrate against the case magnitudes in data/calibration/tunisia_wnv_cases.json.",
+      "range": [
+        0.2,
+        0.9
+      ]
+    },
+    "surv.reporting.fever": {
+      "value": 0.02,
+      "unit": "fraction of true West Nile fever cases that reach the surveillance system",
+      "status": "ASSUMED",
+      "source": "onmne2018dispositif",
+      "location": null,
+      "note": "Assumed, and deliberately very low. The Tunisian case definition for this surveillance system is built around clear cerebrospinal fluid taken after a febrile episode with neurological signs: a suspect case is 'toute personne presentant un LCR clair (non purulent) prelevé a la suite d'un etat febrile associé a des manifestations neurologiques de type meningite ou meningo-encephalite sans etiologie identifiee'. A patient with uncomplicated West Nile fever and no neurological signs therefore does not meet the definition at all and will almost never be tested. The 2023 bulletin shows isolated fever recorded in only 17.5 percent of notified cases, and those were patients already captured by the neurological pathway. 0.02 reflects near total invisibility of mild cases.",
+      "range": [
+        0.002,
+        0.1
+      ]
+    },
+    "surv.reporting.delayDays": {
+      "value": 18.0,
+      "unit": "days from symptom onset to laboratory confirmation",
+      "status": "CITED",
+      "source": "onmne2013",
+      "location": "Section C, 'Description des delais de signalement, de declaration et de confirmation des cas', and Table 4",
+      "note": "REAL TUNISIAN MEASUREMENT, from the 2012 epidemic. Median delay from symptom onset to confirmed diagnosis 18 days (mean 20.2, minimum 5, maximum 82). Broken down in the same table: onset to hospitalisation median 4.0 days (mean 5.7, range 0 to 45); hospitalisation to despatch of samples median 2.0 days (mean 4.0, range 0 to 30); receipt of sample to confirmation median 6.5 days (mean 7.1, range 2 to 28). This is the single most decision-relevant surveillance number in the model: any intervention set to 'start on detection' cannot begin until roughly three weeks after the first case fell ill, by which time the epidemic curve of 2012 had already begun climbing toward its week 40 peak.",
+      "range": [
+        5.0,
+        82.0
+      ]
+    },
+    "surv.deadBird.findProb": {
+      "value": 0.05,
+      "unit": "probability that a bird dying of WNV in a cell is found and reported",
+      "status": "ASSUMED",
+      "source": "eidson2001deadbird",
+      "location": null,
+      "note": "Assumed, and low. In New York State in 2000 only a small fraction of the dead crows people saw were ever submitted for testing: eidson2001deadbird note that 'only a small proportion of the ill or dead crows seen were submitted for possible necropsy and WN virus testing'. Reporting also depends entirely on a public that knows to report, and Tunisia has no established public dead bird reporting scheme at all, so in the baseline this should be near zero and only rise when the bird surveillance intervention is switched on. 0.05 represents an active scheme; use a much lower value for the no-intervention baseline.",
+      "range": [
+        0.005,
+        0.2
+      ]
+    },
+    "surv.deadBird.threshold": {
+      "value": 2.0,
+      "unit": "reported dead birds per cell per week needed to trigger a detection",
+      "status": "ASSUMED",
+      "source": "eidson2001crowdensity",
+      "location": null,
+      "note": "Assumed. Set low because the model's cells are small (1.1 km) and a single cell will rarely generate many reports. The cited study worked with dead crow DENSITY per square mile and found the signal in a steep rise rather than an absolute level: in Staten Island the weekly dead crow density climbed to a peak of 5.9 reported crows per square mile around the first human case. A threshold of 2 reports per 1.1 km cell per week is roughly comparable per unit area, but the mapping is approximate and this is a tuning knob for the early-warning scenario rather than a measured trigger.",
+      "range": [
+        1.0,
+        10.0
+      ]
+    },
+    "system.bedShareForOutbreak": {
+      "value": 0.05,
+      "unit": "fraction of all hospital beds realistically available for WNV neuroinvasive cases",
+      "status": "ASSUMED",
+      "source": "worldbank",
+      "location": null,
+      "note": "Assumed. Tunisia has about 1.82 hospital beds per 1000 people (system.hospitalBedsPer1000), and essentially all of them are occupied by routine medical and surgical demand. Only a small slice can absorb an arbovirus outbreak needing neurology and intensive care beds. 5 percent is a planning assumption, not a measured surge capacity figure. For the Sentinel region, with roughly 2.5 million people in greater Tunis and Bizerte, 1.82 beds per 1000 gives about 4,500 beds, of which 5 percent is about 225 beds notionally available. Against the largest Tunisian outbreak on record, 86 confirmed neuroinvasive cases nationwide in 2012 staying about 15 days each, capacity is clearly not the binding constraint in any realistic scenario, which is itself a finding worth showing.",
+      "range": [
+        0.01,
+        0.15
+      ]
+    },
+    "system.vetCapacityPerWeek": {
+      "value": 50,
+      "unit": "horse investigations or vaccinations the veterinary service can perform per week in the region",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. No published figure for Tunisian regional veterinary service throughput was found. The order of magnitude is set by noting that Tunisian equine WNV surveillance is passive and small in scale: badr2025 describe a NATIONWIDE passive surveillance programme that collected only 25 samples over six years (2018 to 2023), and dachraoui2025 tested 20 horses in total. A capacity of 50 horses per week in one region is therefore generous relative to what the system has historically done, and should be read as the ceiling of an activated response rather than routine activity.",
+      "range": [
+        10,
+        300
+      ]
+    },
+    "intervention.larviciding.efficacy": {
+      "value": 0.85,
+      "unit": "proportional reduction in immature density immediately after one Bti application",
+      "status": "CITED",
+      "source": "djenontin2014",
+      "location": "Table 3, Culex quinquefasciatus treatment columns (2 g/m2), density reduction row at days 1 and 2; and Discussion",
+      "note": "Field trial of Vectobac GR (Bacillus thuringiensis israelensis granules) at 2 g/m2 in urban cesspits in Cotonou, Benin, against Culex quinquefasciatus, the sibling species of Cx. pipiens and an equally good proxy for Culex breeding in organically enriched urban water. Total immature density reduction as printed: day 1 85 percent, day 2 86 percent, day 3 79 percent, day 7 66 percent, day 10 53 percent, day 13 29 percent, day 16 0 percent. By stage at day 1: early instars (L1+L2) 92 percent, late instars (L3+L4) 68 percent, pupae 88 percent. Late instars recover fastest (0 percent reduction by day 13), which matters because the model should not assume a uniform effect across mosq.stage.*. 0.85 is the day 1 to 2 total reduction.",
+      "range": [
+        0.68,
+        0.92
+      ]
+    },
+    "intervention.larviciding.residualDays": {
+      "value": 10,
+      "unit": "days over which one Bti application keeps immature density meaningfully suppressed",
+      "status": "CITED",
+      "source": "djenontin2014",
+      "location": "Table 3, Culex quinquefasciatus density reduction by day post-treatment; Abstract and Discussion",
+      "note": "From the same trial. Density reduction of the total Culex immature population stayed above 50 percent through day 10 (53 percent) and collapsed thereafter (29 percent at day 13, 0 percent at day 16), so 10 days is the usable residual. The stricter criterion of 80 percent reduction held only to day 2 or 3, and the authors' headline summary is that Vectobac GR was effective 'for 2 to 3 days against larvae and up to 10 days against pupae' in natural habitats. The model should therefore decay the efficacy over the 10 days rather than hold it flat and then stop. NOTE: the 28-day figure that appears elsewhere in the paper refers to simulated-field containers, not natural habitats, and must not be used here.",
+      "range": [
+        3,
+        14
+      ]
+    },
+    "intervention.drainage.habitatReduction": {
+      "value": 0.6,
+      "unit": "fraction of permanent larval habitat removed in treated cells",
+      "status": "ASSUMED",
+      "source": "onmne2023bulletin",
+      "location": null,
+      "note": "Assumed. Source of the realism, not of the number: the Tunisian 2023 entomological investigation around the Tozeur cases found that the oasis water drainage canals were themselves the origin of the larval habitat in Tozeur and Degueche towns, and that a productive Culex pipiens site sat beside the ONAS wastewater station, which is exactly the kind of engineered permanent habitat drainage works can remove. 0.6 assumes a well executed programme removes most but not all such habitat, since some cesspits, canals and wastewater infrastructure cannot be drained. No efficacy trial of source reduction against Culex in North Africa was located.",
+      "range": [
+        0.2,
+        0.9
+      ]
+    },
+    "intervention.messaging.biteReduction": {
+      "value": 0.2,
+      "unit": "proportional reduction in human biting exposure after a public messaging campaign",
+      "status": "ASSUMED",
+      "source": "monastiri2018",
+      "location": null,
+      "note": "ASSUMED, with a cited upper bound. monastiri2018 state in their Discussion that preventive measures, specifically 'wearing long-sleeve shirts and long pants, applying skin repellents and avoiding being outdoors at dusk', 'could reduce the risk of WNV infection by half'. That 50 percent is the effect of FULL personal protection by an individual who adopts it. The population-level effect of a campaign is much smaller because uptake is partial and imperfect: 0.2 assumes roughly 40 percent of people adopt measures that are about half effective in practice. Tunisia did run exactly such campaigns, with a television awareness spot and leaflets for health professionals, in both 2018 and 2023 (onmne2018bulletin, onmne2023bulletin), but neither reports an uptake survey or a measured effect, so the efficacy is not observable from the Tunisian record.",
+      "range": [
+        0.05,
+        0.5
+      ]
+    },
+    "intervention.messaging.delayDays": {
+      "value": 7,
+      "unit": "days between a campaign starting and its full effect on biting exposure",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "Assumed. Allows for broadcast production, distribution of leaflets and posters, and the lag before people actually change evening behaviour and buy repellent. A week is fast for a real public health campaign and should be treated as optimistic. Compounds with the cited surv.reporting.delayDays of 18 days: a campaign triggered on first detection does not reach full effect until about 25 days after the first case fell ill.",
+      "range": [
+        3,
+        21
+      ]
+    },
+    "intervention.bird_surveillance": {
+      "value": null,
+      "unit": "n/a, this intervention acts through other parameters",
+      "status": "ASSUMED",
+      "source": "eidson2001crowdensity",
+      "location": null,
+      "note": "POINTER, NOT A VALUE. Switching on bird surveillance has no direct effect of its own: it acts by raising surv.deadBird.findProb from the near-zero baseline (Tunisia has no routine public dead bird reporting scheme) to the active-scheme value, which then allows a detection to fire at surv.deadBird.threshold and brings the intervention trigger forward by up to surv.deadBird.leadTimeWeeks, a cited 2 weeks. The Tunisian integrated surveillance plan does already foresee avian surveillance alongside human, equine and entomological components (onmne2018dispositif), so this is a realistic lever rather than a hypothetical one."
+    },
+    "cost.larvicidingPerKm2PerApplication": {
+      "value": 1500.0,
+      "unit": "USD 2005 equivalent per km2 per application",
+      "status": "ASSUMED",
+      "source": "barber2010",
+      "location": null,
+      "note": "ASSUMED. The cited outbreak costing gives a total emergency vector control figure, not a unit area rate: the Sacramento emergency AERIAL ADULTICIDE spray cost about 660,000 United States dollars plus about 41,790 dollars of overtime, 701,790 dollars in total. That is adulticiding over a large area, not ground larviciding of specific breeding sites, so it cannot be converted directly. 1500 dollars per km2 per application is assumed, covering Bti granules at the cited 2 g/m2 field rate plus the labour to treat the scattered cesspits, canals and marsh margins that make up habitat in a Tunisian km2. Labelled in 2005 USD equivalent to stay consistent with the other cost.* entries. Tunisian labour costs are far lower, so this is likely an overestimate for Tunisia.",
+      "range": [
+        300.0,
+        6000.0
+      ]
+    },
+    "cost.drainagePerKm2": {
+      "value": 50000.0,
+      "unit": "USD 2005 equivalent per km2 treated, one-off capital cost",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "ASSUMED, no published figure found. Drainage and source reduction is civil engineering (regrading canals, sealing cesspits, fixing wastewater outfalls) rather than a recurring consumable, so unlike larviciding it is a one-off capital cost whose benefit persists for years. Set about 30 times the assumed cost of a single larviciding round to reflect that difference in kind. The number is a placeholder for the cost-effectiveness display and should not be quoted as a real engineering estimate.",
+      "range": [
+        10000.0,
+        300000.0
+      ]
+    },
+    "cost.horseVaccineDose": {
+      "value": 25.0,
+      "unit": "USD 2005 equivalent per dose administered",
+      "status": "ASSUMED",
+      "source": null,
+      "location": null,
+      "note": "ASSUMED, no manufacturer or Tunisian procurement price obtained. Covers the vaccine dose plus the veterinary visit. Note that the full primary course is two doses, so protecting one previously unvaccinated horse costs about twice this, and annual boosters are needed thereafter. Equine WNV vaccination is not part of routine Tunisian practice, so there is no national programme price to point to.",
+      "range": [
+        8.0,
+        80.0
+      ]
+    },
+    "cost.messagingCampaign": {
+      "value": 100000.0,
+      "unit": "USD 2005 equivalent, one regional campaign",
+      "status": "ASSUMED",
+      "source": "onmne2018bulletin",
+      "location": null,
+      "note": "ASSUMED, no budget figure published. Tunisia ran real campaigns of exactly this type in 2018 and 2023, comprising a television awareness spot produced with the media, plus leaflets and posters for the public and for health professionals, and awareness days for clinicians (onmne2018bulletin, onmne2023bulletin), but no cost was reported in either bulletin. 100,000 dollars is a placeholder for a regional campaign of that scale.",
+      "range": [
+        20000.0,
+        500000.0
+      ]
+    },
+    "wh.cns.invasionProb": {
+      "value": null,
+      "unit": "probability that a viraemic infection reaches the central nervous system",
+      "status": "ASSUMED",
+      "source": "cdc2026clinical",
+      "location": null,
+      "note": "NOT A FREE PARAMETER AND DELIBERATELY NULL. Per model spec section 8, the within-host model never decides the outcome: the body scale is handed an outcome already drawn by the population model from human.pNeuro, and then runs the within-host dynamics in the parameter regime matching that outcome. So the effective CNS invasion probability is human.pNeuro (0.0067, cited), modulated by human.neuroRiskByAge, and must not be set independently here or the two scales would contradict each other. This key exists only to make that design decision explicit and auditable."
+    },
+    "wh.cns.invasionDelayDays": {
+      "value": 4.0,
+      "unit": "days from the start of viraemia to central nervous system invasion",
+      "status": "ASSUMED",
+      "source": "banerjee2016",
+      "location": null,
+      "note": "ASSUMED. No quantitative human source for the timing of neuroinvasion was obtained; the murine source models serum viraemia only and contains no CNS compartment, so the entire CNS extension of the within-host model is an addition by this project and must be labelled ILLUSTRATIVE in the UI, as model spec section 9 requires. 4 days is chosen to sit just after the cited antibody onset time ti of about 3.6 days post infection, so that in the illustrative display neuroinvasion occurs while viraemia is still high but the adaptive response has begun, which is the qualitative picture of WNV encephalitis. It reproduces the right story shape; it is not a measurement.",
+      "range": [
+        2.0,
+        8.0
+      ]
+    }
+  }
+}

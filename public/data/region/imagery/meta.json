@@ -1,0 +1,249 @@
+{
+ "source": "sentinel2-l2a-earth-search",
+ "primary": {
+  "file": "region/imagery/s2_region.jpg",
+  "date": "2025-09-01",
+  "label": "summer, cloud free",
+  "width": 4800,
+  "height": 3200,
+  "bbox": [
+   9.4,
+   36.55,
+   10.6,
+   37.35
+  ],
+  "crs": "EPSG:4326",
+  "pixelDeg": 0.00024999999999999984,
+  "items": [
+   {
+    "id": "S2A_32SNF_20250901_0_L2A",
+    "datetime": "2025-09-01T10:20:56.384000+00:00",
+    "tile": "32SNF",
+    "platform": "sentinel-2a",
+    "cloud": 0.000382,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2A_32SPF_20250901_0_L2A",
+    "datetime": "2025-09-01T10:20:51.756000+00:00",
+    "tile": "32SPF",
+    "platform": "sentinel-2a",
+    "cloud": 0.003535,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2A_32SNG_20250901_0_L2A",
+    "datetime": "2025-09-01T10:20:42.091000+00:00",
+    "tile": "32SNG",
+    "platform": "sentinel-2a",
+    "cloud": 0.002784,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2A_32SPG_20250901_0_L2A",
+    "datetime": "2025-09-01T10:20:38.349000+00:00",
+    "tile": "32SPG",
+    "platform": "sentinel-2a",
+    "cloud": 0.000706,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2B_32SNF_20250901_1_L2A",
+    "datetime": "2025-09-01T10:10:45.843000+00:00",
+    "tile": "32SNF",
+    "platform": "sentinel-2b",
+    "cloud": 0.001367,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2B_32SPF_20250901_1_L2A",
+    "datetime": "2025-09-01T10:10:43.009000+00:00",
+    "tile": "32SPF",
+    "platform": "sentinel-2b",
+    "cloud": 0.014662,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2B_32SNG_20250901_1_L2A",
+    "datetime": "2025-09-01T10:10:31.276000+00:00",
+    "tile": "32SNG",
+    "platform": "sentinel-2b",
+    "cloud": 0.010534,
+    "baseline": "05.11"
+   },
+   {
+    "id": "S2B_32SPG_20250901_1_L2A",
+    "datetime": "2025-09-01T10:10:28.282000+00:00",
+    "tile": "32SPG",
+    "platform": "sentinel-2b",
+    "cloud": 0.002966,
+    "baseline": "05.11"
+   }
+  ],
+  "tiles": [
+   "32SNF",
+   "32SNG",
+   "32SPF",
+   "32SPG"
+  ],
+  "emptyPixels": 0,
+  "grading": {
+   "input": "Sentinel-2 L2A TCI (visual asset) uint8",
+   "greyWorldStrength": 0.25,
+   "landMedianRGB": [
+    208.0,
+    153.0,
+    104.0
+   ],
+   "channelGains": [
+    0.9382,
+    1.0131,
+    1.1157
+   ],
+   "blackPoint": 15.01,
+   "whitePoint": 278.93,
+   "gamma": 0.95,
+   "saturation": 0.95,
+   "formula": "x_c = TCI_c * gain_c; v = clip((x - black) / (white - black), 0, 1)^gamma; out = clip(luma + sat*(v - luma)); luma Rec.709",
+   "statisticsOver": "valid land pixels (WorldCover sea mask)"
+  },
+  "resampling": "bilinear from the 20 m overview of the TCI COGs, warped to EPSG:4326",
+  "mosaic": "pieces of the same date (adjacent S2A and S2B orbits) blended with a 240 px (about 6 km) smoothstep feather where they overlap",
+  "attribution": "Contains modified Copernicus Sentinel data 2025"
+ },
+ "spring": {
+  "file": "region/imagery/s2_region_spring.jpg",
+  "date": "2026-05-19",
+  "label": "spring, in-bbox cloud fraction 0.013 (SCL)",
+  "width": 4800,
+  "height": 3200,
+  "bbox": [
+   9.4,
+   36.55,
+   10.6,
+   37.35
+  ],
+  "crs": "EPSG:4326",
+  "pixelDeg": 0.00024999999999999984,
+  "items": [
+   {
+    "id": "S2A_32SNF_20260519_2_L2A",
+    "datetime": "2026-05-19T10:20:59.527000+00:00",
+    "tile": "32SNF",
+    "platform": "sentinel-2a",
+    "cloud": 0.135277,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2A_32SPF_20260519_2_L2A",
+    "datetime": "2026-05-19T10:20:56.787000+00:00",
+    "tile": "32SPF",
+    "platform": "sentinel-2a",
+    "cloud": 0.489763,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2A_32SNF_20260519_1_L2A",
+    "datetime": "2026-05-19T10:20:53.064000+00:00",
+    "tile": "32SNF",
+    "platform": "sentinel-2a",
+    "cloud": 2.223076,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2A_32SPF_20260519_1_L2A",
+    "datetime": "2026-05-19T10:20:50.747000+00:00",
+    "tile": "32SPF",
+    "platform": "sentinel-2a",
+    "cloud": 5.282615,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2A_32SNG_20260519_1_L2A",
+    "datetime": "2026-05-19T10:20:43.353000+00:00",
+    "tile": "32SNG",
+    "platform": "sentinel-2a",
+    "cloud": 0.521896,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2A_32SPG_20260519_1_L2A",
+    "datetime": "2026-05-19T10:20:39.612000+00:00",
+    "tile": "32SPG",
+    "platform": "sentinel-2a",
+    "cloud": 0.560581,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2B_32SNF_20260519_0_L2A",
+    "datetime": "2026-05-19T10:10:41.743000+00:00",
+    "tile": "32SNF",
+    "platform": "sentinel-2b",
+    "cloud": 0.603775,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2B_32SPF_20260519_0_L2A",
+    "datetime": "2026-05-19T10:10:38.911000+00:00",
+    "tile": "32SPF",
+    "platform": "sentinel-2b",
+    "cloud": 2.095292,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2B_32SNG_20260519_0_L2A",
+    "datetime": "2026-05-19T10:10:27.183000+00:00",
+    "tile": "32SNG",
+    "platform": "sentinel-2b",
+    "cloud": 0.39426,
+    "baseline": "05.12"
+   },
+   {
+    "id": "S2B_32SPG_20260519_0_L2A",
+    "datetime": "2026-05-19T10:10:24.182000+00:00",
+    "tile": "32SPG",
+    "platform": "sentinel-2b",
+    "cloud": 0.890236,
+    "baseline": "05.12"
+   }
+  ],
+  "tiles": [
+   "32SNF",
+   "32SNG",
+   "32SPF",
+   "32SPG"
+  ],
+  "emptyPixels": 0,
+  "grading": {
+   "input": "Sentinel-2 L2A TCI (visual asset) uint8",
+   "greyWorldStrength": 0.25,
+   "landMedianRGB": [
+    153.0,
+    116.0,
+    79.0
+   ],
+   "channelGains": [
+    0.9434,
+    1.011,
+    1.1129
+   ],
+   "blackPoint": 22.64,
+   "whitePoint": 282.68,
+   "gamma": 0.95,
+   "saturation": 0.95,
+   "formula": "x_c = TCI_c * gain_c; v = clip((x - black) / (white - black), 0, 1)^gamma; out = clip(luma + sat*(v - luma)); luma Rec.709",
+   "statisticsOver": "valid land pixels (WorldCover sea mask)"
+  },
+  "resampling": "bilinear from the 20 m overview of the TCI COGs, warped to EPSG:4326",
+  "mosaic": "pieces of the same date (adjacent S2A and S2B orbits) blended with a 240 px (about 6 km) smoothstep feather where they overlap",
+  "attribution": "Contains modified Copernicus Sentinel data 2026",
+  "bboxCloudFraction": 0.013308333333333333
+ },
+ "springCandidates": [
+  {
+   "date": "2026-05-19",
+   "tileMaxCloud": 5.282615,
+   "bboxCloudFraction": 0.013308333333333333
+  }
+ ]
+}

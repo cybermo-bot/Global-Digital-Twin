@@ -27,7 +27,7 @@ export function testParams(): ModelParams {
       dispersal: 0.05,
       diapause: { photoperiodIn: 13, photoperiodOut: 12, tempOut: 12, mortality: 0.01, fraction: 0.8, rampDays: 10 },
     },
-    env: { lapseRate: -0.0065, rainWindowDays: 14, rainRef: 20, rainHabitatGain: 0.05, tempWindowDays: 7, urbanPermHabitat: 0.01 },
+    env: { lapseRate: -0.0065, rainWindowDays: 14, rainRef: 20, rainHabitatGain: 0.05, tempWindowDays: 7, urbanPermHabitat: 0.01, waterMarginFactor: 0.2 },
     hostWeight: { human: 1, horse: 3, livestock: 1 },
     bird: {
       latentPeriod: 2,
@@ -50,7 +50,7 @@ export function testParams(): ModelParams {
       autumnEnd: 300,
       prevalence: 0.02,
       agentWeight: 50,
-      passagePerSeason: 20000,
+      passagePerSeason: 400,
       stopoverDays: 5,
       moveProb: 0.3,
     },

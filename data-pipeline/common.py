@@ -268,8 +268,17 @@ def write_json(path, obj, indent=None):
     path.parent.mkdir(parents=True, exist_ok=True)
     txt = json.dumps(obj, ensure_ascii=False, indent=indent, separators=None if indent else (",", ":"),
                      allow_nan=False)
-    path.write_text(txt, encoding="utf-8")
+    path.write_text(no_em_dash(txt), encoding="utf-8")
     return path
+
+
+EM_DASH = chr(0x2014)
+
+
+def no_em_dash(txt):
+    """Project rule: no em dash anywhere. Source strings (OSM names, dataset
+    titles) that contain one get a plain hyphen instead."""
+    return txt.replace(EM_DASH, "-")
 
 
 def read_json(path):
@@ -338,7 +347,7 @@ def upsert_dataset(entry):
     items = [x for x in items if x.get("id") != entry["id"]]
     items.append(entry)
     items.sort(key=lambda x: x["id"])
-    DATASETS_JSON.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+    DATASETS_JSON.write_text(no_em_dash(json.dumps(items, ensure_ascii=False, indent=2)), encoding="utf-8")
 
 
 # --------------------------------------------------------------------------

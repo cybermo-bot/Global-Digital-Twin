@@ -40,7 +40,7 @@ export class MigrantPool {
     nDays: number,
   ) {
     const nL = world.nLand;
-    const perSeason = Math.max(0, Math.round(P.migration.passagePerSeason / Math.max(1, P.migration.agentWeight)));
+    const perSeason = Math.max(0, Math.round(P.migration.passagePerSeason));
     this.n = perSeason * 2;
     this.arrive = new Int32Array(this.n);
     this.depart = new Int32Array(this.n);
