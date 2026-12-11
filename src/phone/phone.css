@@ -1,0 +1,56 @@
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--ground);
+  color: var(--text);
+  font-family: var(--font-ui);
+}
+#phone {
+  max-inline-size: 30rem;
+  margin: 0 auto;
+  padding: max(env(safe-area-inset-top), 32px) 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-block-size: 100dvh;
+}
+.wordmark {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.msg {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+.opts {
+  display: grid;
+  gap: 10px;
+}
+.opt {
+  font: inherit;
+  font-size: 1.05rem;
+  text-align: start;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 18px;
+  cursor: pointer;
+}
+.opt:active,
+.opt.on {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.opt:disabled {
+  opacity: 0.6;
+}
+.note {
+  margin-block-start: auto;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
